@@ -1,0 +1,2485 @@
+file,sheet,sheet_row,pair,title,model,variant,seed_id,value
+SourceData_S12.xlsx,d,2,allo,,hcDRQN,full,0,0.0006108941253092
+SourceData_S12.xlsx,d,3,allo,,hcDRQN,full,1,0.0006255047009746
+SourceData_S12.xlsx,d,4,allo,,hcDRQN,full,2,0.0006644384740681
+SourceData_S12.xlsx,d,5,allo,,hcDRQN,full,3,0.0006387144132965
+SourceData_S12.xlsx,d,6,allo,,hcDRQN,full,4,0.000655792206119
+SourceData_S12.xlsx,d,7,allo,,hcDRQN,full,5,0.0006477236327899
+SourceData_S12.xlsx,d,8,allo,,hcDRQN,full,6,0.0006191868089099
+SourceData_S12.xlsx,d,9,allo,,hcDRQN,full,7,0.0006468970498121
+SourceData_S12.xlsx,d,10,allo,,hcDRQN,full,8,0.0006267084530051
+SourceData_S12.xlsx,d,11,allo,,hcDRQN,full,9,0.0006265722159964
+SourceData_S12.xlsx,d,12,allo,,hcDRQN,full,10,0.0006364380114333
+SourceData_S12.xlsx,d,13,allo,,hcDRQN,full,11,0.000598271155198
+SourceData_S12.xlsx,d,14,allo,,hcDRQN,full,12,0.0006621867144058
+SourceData_S12.xlsx,d,15,allo,,hcDRQN,full,13,0.0006183725839604
+SourceData_S12.xlsx,d,16,allo,,hcDRQN,full,14,0.0006576742977759
+SourceData_S12.xlsx,d,17,allo,,hcDRQN,full,15,0.0006373587062443
+SourceData_S12.xlsx,d,18,allo,,hcDRQN,full,16,0.0006701786262869
+SourceData_S12.xlsx,d,19,allo,,hcDRQN,full,17,0.000618634074942
+SourceData_S12.xlsx,d,20,allo,,hcDRQN,full,18,0.0006268213381412
+SourceData_S12.xlsx,d,21,allo,,hcDRQN,full,19,0.0006420957204357
+SourceData_S12.xlsx,d,22,allo,,hcDRQN,full,20,0.0005822448462493
+SourceData_S12.xlsx,d,23,allo,,hcDRQN,full,21,0.0006536215655217
+SourceData_S12.xlsx,d,24,allo,,hcDRQN,full,22,0.0006704043054549
+SourceData_S12.xlsx,d,25,allo,,hcDRQN,full,23,0.0006606498017593
+SourceData_S12.xlsx,d,26,allo,,hcDRQN,full,24,0.0006519014139341
+SourceData_S12.xlsx,d,27,allo,,hcDRQN,full,25,0.0006307204947376
+SourceData_S12.xlsx,d,28,allo,,hcDRQN,full,26,0.0006642968434824
+SourceData_S12.xlsx,d,29,allo,,hcDRQN,full,27,0.0006594087794159999
+SourceData_S12.xlsx,d,30,allo,,hcDRQN,full,28,0.0006433855488936
+SourceData_S12.xlsx,d,31,allo,,hcDRQN,full,29,0.000634273401265
+SourceData_S12.xlsx,d,32,allo,,hcDRQN,full,30,0.0006256462550214
+SourceData_S12.xlsx,d,33,allo,,hcDRQN,full,31,0.0006052244463857
+SourceData_S12.xlsx,d,34,allo,,hcDRQN,full,32,0.0006629877042702
+SourceData_S12.xlsx,d,35,allo,,hcDRQN,full,33,0.0005830779108687
+SourceData_S12.xlsx,d,36,allo,,hcDRQN,full,34,0.0006254491896632
+SourceData_S12.xlsx,d,37,allo,,hcDRQN,full,35,0.0006380185073978
+SourceData_S12.xlsx,d,38,allo,,hcDRQN,full,36,0.0006543730932329
+SourceData_S12.xlsx,d,39,allo,,hcDRQN,full,37,0.0006755782918248
+SourceData_S12.xlsx,d,40,allo,,hcDRQN,full,38,0.0006575109721913001
+SourceData_S12.xlsx,d,41,allo,,hcDRQN,full,39,0.0006272980642744
+SourceData_S12.xlsx,d,42,allo,,hcDRQN,full,40,0.000651274929979
+SourceData_S12.xlsx,d,43,allo,,hcDRQN,full,41,0.0006044868305525
+SourceData_S12.xlsx,d,44,allo,,hcDRQN,full,42,0.0006677778909128
+SourceData_S12.xlsx,d,45,allo,,hcDRQN,full,43,0.0006304736494855
+SourceData_S12.xlsx,d,46,allo,,hcDRQN,full,44,0.0006183098117318
+SourceData_S12.xlsx,d,47,allo,,hcDRQN,full,45,0.0006191257537514
+SourceData_S12.xlsx,d,48,allo,,hcDRQN,full,46,0.0006327102383249
+SourceData_S12.xlsx,d,49,allo,,hcDRQN,full,47,0.0006249168710463
+SourceData_S12.xlsx,d,50,allo,,hcDRQN,full,48,0.0006879999669271
+SourceData_S12.xlsx,d,51,allo,,hcDRQN,full,49,0.0006172652362999
+SourceData_S12.xlsx,d,52,allo,,hcDQN,full,0,0.0232611207643861
+SourceData_S12.xlsx,d,53,allo,,hcDQN,full,1,0.0232539306592579
+SourceData_S12.xlsx,d,54,allo,,hcDQN,full,2,0.0232542812274977
+SourceData_S12.xlsx,d,55,allo,,hcDQN,full,3,0.0232969906485804
+SourceData_S12.xlsx,d,56,allo,,hcDQN,full,4,0.0224500052938361
+SourceData_S12.xlsx,d,57,allo,,hcDQN,full,5,0.0222893431230998
+SourceData_S12.xlsx,d,58,allo,,hcDQN,full,6,0.0218496041114303
+SourceData_S12.xlsx,d,59,allo,,hcDQN,full,7,0.0208620530359103
+SourceData_S12.xlsx,d,60,allo,,hcDQN,full,8,0.0235509101327317
+SourceData_S12.xlsx,d,61,allo,,hcDQN,full,9,0.024762556746794
+SourceData_S12.xlsx,d,62,allo,,hcDQN,full,10,0.0223529541125068
+SourceData_S12.xlsx,d,63,allo,,hcDQN,full,11,0.0223284537781205
+SourceData_S12.xlsx,d,64,allo,,hcDQN,full,12,0.0227104226824273
+SourceData_S12.xlsx,d,65,allo,,hcDQN,full,13,0.0224830119725662
+SourceData_S12.xlsx,d,66,allo,,hcDQN,full,14,0.0209439341046854
+SourceData_S12.xlsx,d,67,allo,,hcDQN,full,15,0.0253631693762505
+SourceData_S12.xlsx,d,68,allo,,hcDQN,full,16,0.0239022133406043
+SourceData_S12.xlsx,d,69,allo,,hcDQN,full,17,0.0220869667185759
+SourceData_S12.xlsx,d,70,allo,,hcDQN,full,18,0.023678476341891
+SourceData_S12.xlsx,d,71,allo,,hcDQN,full,19,0.022518005306351
+SourceData_S12.xlsx,d,72,allo,,hcDQN,full,20,0.0228758186083059
+SourceData_S12.xlsx,d,73,allo,,hcDQN,full,21,0.0237838423063724
+SourceData_S12.xlsx,d,74,allo,,hcDQN,full,22,0.0247130038464514
+SourceData_S12.xlsx,d,75,allo,,hcDQN,full,23,0.0256067641773073
+SourceData_S12.xlsx,d,76,allo,,hcDQN,full,24,0.0258976360882363
+SourceData_S12.xlsx,d,77,allo,,hcDQN,full,25,0.022817101227068
+SourceData_S12.xlsx,d,78,allo,,hcDQN,full,26,0.0224213168987876
+SourceData_S12.xlsx,d,79,allo,,hcDQN,full,27,0.0233667985871951
+SourceData_S12.xlsx,d,80,allo,,hcDQN,full,28,0.0234121455796699
+SourceData_S12.xlsx,d,81,allo,,hcDQN,full,29,0.0220514300915171
+SourceData_S12.xlsx,d,82,allo,,hcDQN,full,30,0.0222308678698647
+SourceData_S12.xlsx,d,83,allo,,hcDQN,full,31,0.0244926385715729
+SourceData_S12.xlsx,d,84,allo,,hcDQN,full,32,0.0257996586610611
+SourceData_S12.xlsx,d,85,allo,,hcDQN,full,33,0.0228523712431244
+SourceData_S12.xlsx,d,86,allo,,hcDQN,full,34,0.0221875019100511
+SourceData_S12.xlsx,d,87,allo,,hcDQN,full,35,0.0227626569979548
+SourceData_S12.xlsx,d,88,allo,,hcDQN,full,36,0.0216398396486403
+SourceData_S12.xlsx,d,89,allo,,hcDQN,full,37,0.0227792200912676
+SourceData_S12.xlsx,d,90,allo,,hcDQN,full,38,0.0238760962857889
+SourceData_S12.xlsx,d,91,allo,,hcDQN,full,39,0.0230813610129384
+SourceData_S12.xlsx,d,92,allo,,hcDQN,full,40,0.0251572547344784
+SourceData_S12.xlsx,d,93,allo,,hcDQN,full,41,0.023447710530641
+SourceData_S12.xlsx,d,94,allo,,hcDQN,full,42,0.0239686580018655
+SourceData_S12.xlsx,d,95,allo,,hcDQN,full,43,0.0229750130397376
+SourceData_S12.xlsx,d,96,allo,,hcDQN,full,44,0.0252851730166979
+SourceData_S12.xlsx,d,97,allo,,hcDQN,full,45,0.0212814041672562
+SourceData_S12.xlsx,d,98,allo,,hcDQN,full,46,0.0227307592908547
+SourceData_S12.xlsx,d,99,allo,,hcDQN,full,47,0.0213581615426323
+SourceData_S12.xlsx,d,100,allo,,hcDQN,full,48,0.0245131460218045
+SourceData_S12.xlsx,d,101,allo,,hcDQN,full,49,0.0245510835070922
+SourceData_S12.xlsx,d,102,ego,,hcDRQN,full,0,0.0050044688903524
+SourceData_S12.xlsx,d,103,ego,,hcDRQN,full,1,0.0057802041054248
+SourceData_S12.xlsx,d,104,ego,,hcDRQN,full,2,0.0050824409725626
+SourceData_S12.xlsx,d,105,ego,,hcDRQN,full,3,0.0046948680932378
+SourceData_S12.xlsx,d,106,ego,,hcDRQN,full,4,0.0050881711974603
+SourceData_S12.xlsx,d,107,ego,,hcDRQN,full,5,0.0053169881589409
+SourceData_S12.xlsx,d,108,ego,,hcDRQN,full,6,0.0051048759289563
+SourceData_S12.xlsx,d,109,ego,,hcDRQN,full,7,0.0059969534295241
+SourceData_S12.xlsx,d,110,ego,,hcDRQN,full,8,0.0054937563332244
+SourceData_S12.xlsx,d,111,ego,,hcDRQN,full,9,0.0058063129579677
+SourceData_S12.xlsx,d,112,ego,,hcDRQN,full,10,0.0056830613648876
+SourceData_S12.xlsx,d,113,ego,,hcDRQN,full,11,0.0045869559297198
+SourceData_S12.xlsx,d,114,ego,,hcDRQN,full,12,0.0050537164963962
+SourceData_S12.xlsx,d,115,ego,,hcDRQN,full,13,0.0042148748801658
+SourceData_S12.xlsx,d,116,ego,,hcDRQN,full,14,0.0049578547332798
+SourceData_S12.xlsx,d,117,ego,,hcDRQN,full,15,0.0055864348654875
+SourceData_S12.xlsx,d,118,ego,,hcDRQN,full,16,0.004887622813438
+SourceData_S12.xlsx,d,119,ego,,hcDRQN,full,17,0.0049613190760374
+SourceData_S12.xlsx,d,120,ego,,hcDRQN,full,18,0.005304896038814
+SourceData_S12.xlsx,d,121,ego,,hcDRQN,full,19,0.0054694659446125
+SourceData_S12.xlsx,d,122,ego,,hcDRQN,full,20,0.005061369084092
+SourceData_S12.xlsx,d,123,ego,,hcDRQN,full,21,0.0050972322844788
+SourceData_S12.xlsx,d,124,ego,,hcDRQN,full,22,0.0054771970302998
+SourceData_S12.xlsx,d,125,ego,,hcDRQN,full,23,0.0052791763732365
+SourceData_S12.xlsx,d,126,ego,,hcDRQN,full,24,0.0050867144673826
+SourceData_S12.xlsx,d,127,ego,,hcDRQN,full,25,0.0053007457082526
+SourceData_S12.xlsx,d,128,ego,,hcDRQN,full,26,0.0052156806530575
+SourceData_S12.xlsx,d,129,ego,,hcDRQN,full,27,0.0052793812865455
+SourceData_S12.xlsx,d,130,ego,,hcDRQN,full,28,0.0059026434756088
+SourceData_S12.xlsx,d,131,ego,,hcDRQN,full,29,0.0050796057341092
+SourceData_S12.xlsx,d,132,ego,,hcDRQN,full,30,0.0049959063366694
+SourceData_S12.xlsx,d,133,ego,,hcDRQN,full,31,0.0056929621123149
+SourceData_S12.xlsx,d,134,ego,,hcDRQN,full,32,0.0049366925207038
+SourceData_S12.xlsx,d,135,ego,,hcDRQN,full,33,0.0058022485239931
+SourceData_S12.xlsx,d,136,ego,,hcDRQN,full,34,0.0051192189700033
+SourceData_S12.xlsx,d,137,ego,,hcDRQN,full,35,0.0052148663397819
+SourceData_S12.xlsx,d,138,ego,,hcDRQN,full,36,0.0054503076536913
+SourceData_S12.xlsx,d,139,ego,,hcDRQN,full,37,0.0056214074669733
+SourceData_S12.xlsx,d,140,ego,,hcDRQN,full,38,0.0055442896514911
+SourceData_S12.xlsx,d,141,ego,,hcDRQN,full,39,0.0051158512422224
+SourceData_S12.xlsx,d,142,ego,,hcDRQN,full,40,0.005057759451292
+SourceData_S12.xlsx,d,143,ego,,hcDRQN,full,41,0.0053125105356085
+SourceData_S12.xlsx,d,144,ego,,hcDRQN,full,42,0.0052365908113548
+SourceData_S12.xlsx,d,145,ego,,hcDRQN,full,43,0.0049593262232596
+SourceData_S12.xlsx,d,146,ego,,hcDRQN,full,44,0.0053350828225254
+SourceData_S12.xlsx,d,147,ego,,hcDRQN,full,45,0.0055432622878885
+SourceData_S12.xlsx,d,148,ego,,hcDRQN,full,46,0.0052479340206326
+SourceData_S12.xlsx,d,149,ego,,hcDRQN,full,47,0.0057466202810631
+SourceData_S12.xlsx,d,150,ego,,hcDRQN,full,48,0.0053349308266301
+SourceData_S12.xlsx,d,151,ego,,hcDRQN,full,49,0.0051329163372886
+SourceData_S12.xlsx,d,152,ego,,hcDQN,full,0,0.0013779871906565
+SourceData_S12.xlsx,d,153,ego,,hcDQN,full,1,0.0013055349230173
+SourceData_S12.xlsx,d,154,ego,,hcDQN,full,2,0.0012538351403997
+SourceData_S12.xlsx,d,155,ego,,hcDQN,full,3,0.0014192771391567
+SourceData_S12.xlsx,d,156,ego,,hcDQN,full,4,0.0012733709156264
+SourceData_S12.xlsx,d,157,ego,,hcDQN,full,5,0.0013276788211129
+SourceData_S12.xlsx,d,158,ego,,hcDQN,full,6,0.001357204171326
+SourceData_S12.xlsx,d,159,ego,,hcDQN,full,7,0.0014092458621634
+SourceData_S12.xlsx,d,160,ego,,hcDQN,full,8,0.0014175910906633
+SourceData_S12.xlsx,d,161,ego,,hcDQN,full,9,0.0013729409200849
+SourceData_S12.xlsx,d,162,ego,,hcDQN,full,10,0.0011550841213881
+SourceData_S12.xlsx,d,163,ego,,hcDQN,full,11,0.0013443235951905
+SourceData_S12.xlsx,d,164,ego,,hcDQN,full,12,0.0012818975253276
+SourceData_S12.xlsx,d,165,ego,,hcDQN,full,13,0.0013547740996657
+SourceData_S12.xlsx,d,166,ego,,hcDQN,full,14,0.0014757618564321
+SourceData_S12.xlsx,d,167,ego,,hcDQN,full,15,0.0014552984657197
+SourceData_S12.xlsx,d,168,ego,,hcDQN,full,16,0.0013911665110285
+SourceData_S12.xlsx,d,169,ego,,hcDQN,full,17,0.0014224844594028
+SourceData_S12.xlsx,d,170,ego,,hcDQN,full,18,0.0012036800120974
+SourceData_S12.xlsx,d,171,ego,,hcDQN,full,19,0.001388372677007
+SourceData_S12.xlsx,d,172,ego,,hcDQN,full,20,0.0014355140752156
+SourceData_S12.xlsx,d,173,ego,,hcDQN,full,21,0.0012895135744283
+SourceData_S12.xlsx,d,174,ego,,hcDQN,full,22,0.0014114275150725
+SourceData_S12.xlsx,d,175,ego,,hcDQN,full,23,0.0013252063110425
+SourceData_S12.xlsx,d,176,ego,,hcDQN,full,24,0.0014767691705778
+SourceData_S12.xlsx,d,177,ego,,hcDQN,full,25,0.0014886095135846
+SourceData_S12.xlsx,d,178,ego,,hcDQN,full,26,0.0013083138316575
+SourceData_S12.xlsx,d,179,ego,,hcDQN,full,27,0.0015275064414128
+SourceData_S12.xlsx,d,180,ego,,hcDQN,full,28,0.0013461353717828
+SourceData_S12.xlsx,d,181,ego,,hcDQN,full,29,0.0015932324338956
+SourceData_S12.xlsx,d,182,ego,,hcDQN,full,30,0.0013130569982015
+SourceData_S12.xlsx,d,183,ego,,hcDQN,full,31,0.0013739868764629
+SourceData_S12.xlsx,d,184,ego,,hcDQN,full,32,0.0013903830014665
+SourceData_S12.xlsx,d,185,ego,,hcDQN,full,33,0.0012846124207933
+SourceData_S12.xlsx,d,186,ego,,hcDQN,full,34,0.0011776790029563
+SourceData_S12.xlsx,d,187,ego,,hcDQN,full,35,0.0012792571120423
+SourceData_S12.xlsx,d,188,ego,,hcDQN,full,36,0.0014854480758002
+SourceData_S12.xlsx,d,189,ego,,hcDQN,full,37,0.0013309293805331
+SourceData_S12.xlsx,d,190,ego,,hcDQN,full,38,0.001331144436055
+SourceData_S12.xlsx,d,191,ego,,hcDQN,full,39,0.0015334181968903
+SourceData_S12.xlsx,d,192,ego,,hcDQN,full,40,0.0014211434344242
+SourceData_S12.xlsx,d,193,ego,,hcDQN,full,41,0.0014440501947582
+SourceData_S12.xlsx,d,194,ego,,hcDQN,full,42,0.0014601947483851
+SourceData_S12.xlsx,d,195,ego,,hcDQN,full,43,0.0012674275231528
+SourceData_S12.xlsx,d,196,ego,,hcDQN,full,44,0.0013806766239087
+SourceData_S12.xlsx,d,197,ego,,hcDQN,full,45,0.0013834735189488
+SourceData_S12.xlsx,d,198,ego,,hcDQN,full,46,0.0013495602050054
+SourceData_S12.xlsx,d,199,ego,,hcDQN,full,47,0.0012470615691235
+SourceData_S12.xlsx,d,200,ego,,hcDQN,full,48,0.0014178783179236
+SourceData_S12.xlsx,d,201,ego,,hcDQN,full,49,0.0011850212485663
+SourceData_S12.xlsx,d,202,a1e1,,hcDRQN,full,0,0.0042585414936427
+SourceData_S12.xlsx,d,203,a1e1,,hcDRQN,full,1,0.004291268132792
+SourceData_S12.xlsx,d,204,a1e1,,hcDRQN,full,2,0.0043930404085802
+SourceData_S12.xlsx,d,205,a1e1,,hcDRQN,full,3,0.0047141416525153
+SourceData_S12.xlsx,d,206,a1e1,,hcDRQN,full,4,0.0049231116444494
+SourceData_S12.xlsx,d,207,a1e1,,hcDRQN,full,5,0.0049399234984577
+SourceData_S12.xlsx,d,208,a1e1,,hcDRQN,full,6,0.0047052166821723
+SourceData_S12.xlsx,d,209,a1e1,,hcDRQN,full,7,0.0046112952325318
+SourceData_S12.xlsx,d,210,a1e1,,hcDRQN,full,8,0.0038999660579029
+SourceData_S12.xlsx,d,211,a1e1,,hcDRQN,full,9,0.0047881961903874
+SourceData_S12.xlsx,d,212,a1e1,,hcDRQN,full,10,0.0051722257650563
+SourceData_S12.xlsx,d,213,a1e1,,hcDRQN,full,11,0.0046146728705528
+SourceData_S12.xlsx,d,214,a1e1,,hcDRQN,full,12,0.0045586024036184
+SourceData_S12.xlsx,d,215,a1e1,,hcDRQN,full,13,0.0046776567388587
+SourceData_S12.xlsx,d,216,a1e1,,hcDRQN,full,14,0.0046853261130883
+SourceData_S12.xlsx,d,217,a1e1,,hcDRQN,full,15,0.0045332051043793
+SourceData_S12.xlsx,d,218,a1e1,,hcDRQN,full,16,0.004402857692007
+SourceData_S12.xlsx,d,219,a1e1,,hcDRQN,full,17,0.0045913268071065
+SourceData_S12.xlsx,d,220,a1e1,,hcDRQN,full,18,0.0041471568680512
+SourceData_S12.xlsx,d,221,a1e1,,hcDRQN,full,19,0.0040163213223594
+SourceData_S12.xlsx,d,222,a1e1,,hcDRQN,full,20,0.0048473366549289
+SourceData_S12.xlsx,d,223,a1e1,,hcDRQN,full,21,0.0043812723112215
+SourceData_S12.xlsx,d,224,a1e1,,hcDRQN,full,22,0.0046820790078999
+SourceData_S12.xlsx,d,225,a1e1,,hcDRQN,full,23,0.0048969550465982
+SourceData_S12.xlsx,d,226,a1e1,,hcDRQN,full,24,0.0048112971743473
+SourceData_S12.xlsx,d,227,a1e1,,hcDRQN,full,25,0.0043568464964995
+SourceData_S12.xlsx,d,228,a1e1,,hcDRQN,full,26,0.004581845336365
+SourceData_S12.xlsx,d,229,a1e1,,hcDRQN,full,27,0.0041998619131711
+SourceData_S12.xlsx,d,230,a1e1,,hcDRQN,full,28,0.0044718430984895
+SourceData_S12.xlsx,d,231,a1e1,,hcDRQN,full,29,0.0047666473899642
+SourceData_S12.xlsx,d,232,a1e1,,hcDRQN,full,30,0.0045068425946911
+SourceData_S12.xlsx,d,233,a1e1,,hcDRQN,full,31,0.0037680587186653
+SourceData_S12.xlsx,d,234,a1e1,,hcDRQN,full,32,0.0039218179064314
+SourceData_S12.xlsx,d,235,a1e1,,hcDRQN,full,33,0.0042932544980716
+SourceData_S12.xlsx,d,236,a1e1,,hcDRQN,full,34,0.0048402401317432
+SourceData_S12.xlsx,d,237,a1e1,,hcDRQN,full,35,0.0045496464727167
+SourceData_S12.xlsx,d,238,a1e1,,hcDRQN,full,36,0.0045348338414972
+SourceData_S12.xlsx,d,239,a1e1,,hcDRQN,full,37,0.004161459592798
+SourceData_S12.xlsx,d,240,a1e1,,hcDRQN,full,38,0.0045361555598873
+SourceData_S12.xlsx,d,241,a1e1,,hcDRQN,full,39,0.0039156919646098
+SourceData_S12.xlsx,d,242,a1e1,,hcDRQN,full,40,0.0045862211025322
+SourceData_S12.xlsx,d,243,a1e1,,hcDRQN,full,41,0.004800781907326
+SourceData_S12.xlsx,d,244,a1e1,,hcDRQN,full,42,0.0042891545265338
+SourceData_S12.xlsx,d,245,a1e1,,hcDRQN,full,43,0.0047764808934145
+SourceData_S12.xlsx,d,246,a1e1,,hcDRQN,full,44,0.0043141851659477
+SourceData_S12.xlsx,d,247,a1e1,,hcDRQN,full,45,0.0045363972015152
+SourceData_S12.xlsx,d,248,a1e1,,hcDRQN,full,46,0.0044638072543976
+SourceData_S12.xlsx,d,249,a1e1,,hcDRQN,full,47,0.004522687573559
+SourceData_S12.xlsx,d,250,a1e1,,hcDRQN,full,48,0.0048898730580372
+SourceData_S12.xlsx,d,251,a1e1,,hcDRQN,full,49,0.0047244220666092
+SourceData_S12.xlsx,d,252,a1e1,,hcDQN,full,0,0.0175903302533713
+SourceData_S12.xlsx,d,253,a1e1,,hcDQN,full,1,0.0147301115478467
+SourceData_S12.xlsx,d,254,a1e1,,hcDQN,full,2,0.0197452157672097
+SourceData_S12.xlsx,d,255,a1e1,,hcDQN,full,3,0.0195658473671798
+SourceData_S12.xlsx,d,256,a1e1,,hcDQN,full,4,0.0187458417553667
+SourceData_S12.xlsx,d,257,a1e1,,hcDQN,full,5,0.0177541273030416
+SourceData_S12.xlsx,d,258,a1e1,,hcDQN,full,6,0.0207093894564097
+SourceData_S12.xlsx,d,259,a1e1,,hcDQN,full,7,0.0160699569075249
+SourceData_S12.xlsx,d,260,a1e1,,hcDQN,full,8,0.0174441745972168
+SourceData_S12.xlsx,d,261,a1e1,,hcDQN,full,9,0.0165096515509575
+SourceData_S12.xlsx,d,262,a1e1,,hcDQN,full,10,0.0190278505835366
+SourceData_S12.xlsx,d,263,a1e1,,hcDQN,full,11,0.0178797160914708
+SourceData_S12.xlsx,d,264,a1e1,,hcDQN,full,12,0.02141207322365
+SourceData_S12.xlsx,d,265,a1e1,,hcDQN,full,13,0.018543436320918
+SourceData_S12.xlsx,d,266,a1e1,,hcDQN,full,14,0.01819178999449
+SourceData_S12.xlsx,d,267,a1e1,,hcDQN,full,15,0.0193038268439269
+SourceData_S12.xlsx,d,268,a1e1,,hcDQN,full,16,0.0175156807658038
+SourceData_S12.xlsx,d,269,a1e1,,hcDQN,full,17,0.017033716969014
+SourceData_S12.xlsx,d,270,a1e1,,hcDQN,full,18,0.0192521728579897
+SourceData_S12.xlsx,d,271,a1e1,,hcDQN,full,19,0.0178489166158217
+SourceData_S12.xlsx,d,272,a1e1,,hcDQN,full,20,0.0198564474426172
+SourceData_S12.xlsx,d,273,a1e1,,hcDQN,full,21,0.0189777961808214
+SourceData_S12.xlsx,d,274,a1e1,,hcDQN,full,22,0.0186785713373259
+SourceData_S12.xlsx,d,275,a1e1,,hcDQN,full,23,0.0186128354674649
+SourceData_S12.xlsx,d,276,a1e1,,hcDQN,full,24,0.0184007615151684
+SourceData_S12.xlsx,d,277,a1e1,,hcDQN,full,25,0.019077486069025
+SourceData_S12.xlsx,d,278,a1e1,,hcDQN,full,26,0.0179747029520908
+SourceData_S12.xlsx,d,279,a1e1,,hcDQN,full,27,0.015836324639763
+SourceData_S12.xlsx,d,280,a1e1,,hcDQN,full,28,0.0186256477270577
+SourceData_S12.xlsx,d,281,a1e1,,hcDQN,full,29,0.0178878632628843
+SourceData_S12.xlsx,d,282,a1e1,,hcDQN,full,30,0.016632193325826
+SourceData_S12.xlsx,d,283,a1e1,,hcDQN,full,31,0.0195888353244068
+SourceData_S12.xlsx,d,284,a1e1,,hcDQN,full,32,0.0179979713096712
+SourceData_S12.xlsx,d,285,a1e1,,hcDQN,full,33,0.0161274799544192
+SourceData_S12.xlsx,d,286,a1e1,,hcDQN,full,34,0.0184165818122285
+SourceData_S12.xlsx,d,287,a1e1,,hcDQN,full,35,0.0175943805683701
+SourceData_S12.xlsx,d,288,a1e1,,hcDQN,full,36,0.0161873461370712
+SourceData_S12.xlsx,d,289,a1e1,,hcDQN,full,37,0.0189468357859447
+SourceData_S12.xlsx,d,290,a1e1,,hcDQN,full,38,0.0170794178501757
+SourceData_S12.xlsx,d,291,a1e1,,hcDQN,full,39,0.0195034440627792
+SourceData_S12.xlsx,d,292,a1e1,,hcDQN,full,40,0.0172891745204798
+SourceData_S12.xlsx,d,293,a1e1,,hcDQN,full,41,0.0198579162311692
+SourceData_S12.xlsx,d,294,a1e1,,hcDQN,full,42,0.0191020081704642
+SourceData_S12.xlsx,d,295,a1e1,,hcDQN,full,43,0.0186678674691162
+SourceData_S12.xlsx,d,296,a1e1,,hcDQN,full,44,0.0174832880029466
+SourceData_S12.xlsx,d,297,a1e1,,hcDQN,full,45,0.0197589290580414
+SourceData_S12.xlsx,d,298,a1e1,,hcDQN,full,46,0.0192090752144786
+SourceData_S12.xlsx,d,299,a1e1,,hcDQN,full,47,0.0180224272243446
+SourceData_S12.xlsx,d,300,a1e1,,hcDQN,full,48,0.0193147030541128
+SourceData_S12.xlsx,d,301,a1e1,,hcDQN,full,49,0.017113644650455
+SourceData_S12.xlsx,d,302,a1e2,,hcDRQN,full,0,0.0012560580874678
+SourceData_S12.xlsx,d,303,a1e2,,hcDRQN,full,1,0.0013757676082627
+SourceData_S12.xlsx,d,304,a1e2,,hcDRQN,full,2,0.0013926174489234
+SourceData_S12.xlsx,d,305,a1e2,,hcDRQN,full,3,0.001428684971378
+SourceData_S12.xlsx,d,306,a1e2,,hcDRQN,full,4,0.0013920038433366
+SourceData_S12.xlsx,d,307,a1e2,,hcDRQN,full,5,0.0015108507981137
+SourceData_S12.xlsx,d,308,a1e2,,hcDRQN,full,6,0.0012549726144151
+SourceData_S12.xlsx,d,309,a1e2,,hcDRQN,full,7,0.0014428798542554
+SourceData_S12.xlsx,d,310,a1e2,,hcDRQN,full,8,0.001408238352652
+SourceData_S12.xlsx,d,311,a1e2,,hcDRQN,full,9,0.001522526323076
+SourceData_S12.xlsx,d,312,a1e2,,hcDRQN,full,10,0.0013980559511282
+SourceData_S12.xlsx,d,313,a1e2,,hcDRQN,full,11,0.0014174031553449
+SourceData_S12.xlsx,d,314,a1e2,,hcDRQN,full,12,0.0015634747427493
+SourceData_S12.xlsx,d,315,a1e2,,hcDRQN,full,13,0.0014659245749136
+SourceData_S12.xlsx,d,316,a1e2,,hcDRQN,full,14,0.0014469466103862
+SourceData_S12.xlsx,d,317,a1e2,,hcDRQN,full,15,0.0013459901640445
+SourceData_S12.xlsx,d,318,a1e2,,hcDRQN,full,16,0.0013994746414454
+SourceData_S12.xlsx,d,319,a1e2,,hcDRQN,full,17,0.0012183875845096
+SourceData_S12.xlsx,d,320,a1e2,,hcDRQN,full,18,0.001300136977383
+SourceData_S12.xlsx,d,321,a1e2,,hcDRQN,full,19,0.0014508322299095
+SourceData_S12.xlsx,d,322,a1e2,,hcDRQN,full,20,0.0012055739686613
+SourceData_S12.xlsx,d,323,a1e2,,hcDRQN,full,21,0.0013948186819359
+SourceData_S12.xlsx,d,324,a1e2,,hcDRQN,full,22,0.0013872311758186
+SourceData_S12.xlsx,d,325,a1e2,,hcDRQN,full,23,0.0014247619292116
+SourceData_S12.xlsx,d,326,a1e2,,hcDRQN,full,24,0.0012139513084525
+SourceData_S12.xlsx,d,327,a1e2,,hcDRQN,full,25,0.0011801306380691
+SourceData_S12.xlsx,d,328,a1e2,,hcDRQN,full,26,0.0014975928377629
+SourceData_S12.xlsx,d,329,a1e2,,hcDRQN,full,27,0.0013966208772244
+SourceData_S12.xlsx,d,330,a1e2,,hcDRQN,full,28,0.0014268911962983
+SourceData_S12.xlsx,d,331,a1e2,,hcDRQN,full,29,0.0015488519741051
+SourceData_S12.xlsx,d,332,a1e2,,hcDRQN,full,30,0.001403001438629
+SourceData_S12.xlsx,d,333,a1e2,,hcDRQN,full,31,0.0011868744977494
+SourceData_S12.xlsx,d,334,a1e2,,hcDRQN,full,32,0.0013538796284342
+SourceData_S12.xlsx,d,335,a1e2,,hcDRQN,full,33,0.0014681569616888
+SourceData_S12.xlsx,d,336,a1e2,,hcDRQN,full,34,0.0013424239758773
+SourceData_S12.xlsx,d,337,a1e2,,hcDRQN,full,35,0.0013548113121719
+SourceData_S12.xlsx,d,338,a1e2,,hcDRQN,full,36,0.001324617489032
+SourceData_S12.xlsx,d,339,a1e2,,hcDRQN,full,37,0.0015338143837028
+SourceData_S12.xlsx,d,340,a1e2,,hcDRQN,full,38,0.001511112493865
+SourceData_S12.xlsx,d,341,a1e2,,hcDRQN,full,39,0.0012024772258693
+SourceData_S12.xlsx,d,342,a1e2,,hcDRQN,full,40,0.0015779307620524
+SourceData_S12.xlsx,d,343,a1e2,,hcDRQN,full,41,0.001307177109568
+SourceData_S12.xlsx,d,344,a1e2,,hcDRQN,full,42,0.0015904003116662
+SourceData_S12.xlsx,d,345,a1e2,,hcDRQN,full,43,0.0012526040320458
+SourceData_S12.xlsx,d,346,a1e2,,hcDRQN,full,44,0.0014967896551273
+SourceData_S12.xlsx,d,347,a1e2,,hcDRQN,full,45,0.0013281684913384
+SourceData_S12.xlsx,d,348,a1e2,,hcDRQN,full,46,0.0013696866465008
+SourceData_S12.xlsx,d,349,a1e2,,hcDRQN,full,47,0.0014747277231134
+SourceData_S12.xlsx,d,350,a1e2,,hcDRQN,full,48,0.0013106572121833
+SourceData_S12.xlsx,d,351,a1e2,,hcDRQN,full,49,0.0014173029664477
+SourceData_S12.xlsx,d,352,a1e2,,hcDQN,full,0,0.0203340805206028
+SourceData_S12.xlsx,d,353,a1e2,,hcDQN,full,1,0.0214392650693928
+SourceData_S12.xlsx,d,354,a1e2,,hcDQN,full,2,0.0216585897222682
+SourceData_S12.xlsx,d,355,a1e2,,hcDQN,full,3,0.0222992867825801
+SourceData_S12.xlsx,d,356,a1e2,,hcDQN,full,4,0.0203295862002757
+SourceData_S12.xlsx,d,357,a1e2,,hcDQN,full,5,0.0204607018712371
+SourceData_S12.xlsx,d,358,a1e2,,hcDQN,full,6,0.0192385794853524
+SourceData_S12.xlsx,d,359,a1e2,,hcDQN,full,7,0.018990622579215
+SourceData_S12.xlsx,d,360,a1e2,,hcDQN,full,8,0.0182974913605995
+SourceData_S12.xlsx,d,361,a1e2,,hcDQN,full,9,0.0196666348774367
+SourceData_S12.xlsx,d,362,a1e2,,hcDQN,full,10,0.0201451793656805
+SourceData_S12.xlsx,d,363,a1e2,,hcDQN,full,11,0.0199748810812386
+SourceData_S12.xlsx,d,364,a1e2,,hcDQN,full,12,0.0206665329189297
+SourceData_S12.xlsx,d,365,a1e2,,hcDQN,full,13,0.0182536917020081
+SourceData_S12.xlsx,d,366,a1e2,,hcDQN,full,14,0.0221162023716001
+SourceData_S12.xlsx,d,367,a1e2,,hcDQN,full,15,0.0203336364946473
+SourceData_S12.xlsx,d,368,a1e2,,hcDQN,full,16,0.0213166391062463
+SourceData_S12.xlsx,d,369,a1e2,,hcDQN,full,17,0.0203813281393465
+SourceData_S12.xlsx,d,370,a1e2,,hcDQN,full,18,0.0188535277005697
+SourceData_S12.xlsx,d,371,a1e2,,hcDQN,full,19,0.0195421089205085
+SourceData_S12.xlsx,d,372,a1e2,,hcDQN,full,20,0.0158251351916954
+SourceData_S12.xlsx,d,373,a1e2,,hcDQN,full,21,0.020217019094914
+SourceData_S12.xlsx,d,374,a1e2,,hcDQN,full,22,0.019862933420867
+SourceData_S12.xlsx,d,375,a1e2,,hcDQN,full,23,0.0214664612411713
+SourceData_S12.xlsx,d,376,a1e2,,hcDQN,full,24,0.017753790845744
+SourceData_S12.xlsx,d,377,a1e2,,hcDQN,full,25,0.0198513298914819
+SourceData_S12.xlsx,d,378,a1e2,,hcDQN,full,26,0.0195676910883383
+SourceData_S12.xlsx,d,379,a1e2,,hcDQN,full,27,0.0183699978578609
+SourceData_S12.xlsx,d,380,a1e2,,hcDQN,full,28,0.0181136824143344
+SourceData_S12.xlsx,d,381,a1e2,,hcDQN,full,29,0.0184796422407737
+SourceData_S12.xlsx,d,382,a1e2,,hcDQN,full,30,0.0211799406872375
+SourceData_S12.xlsx,d,383,a1e2,,hcDQN,full,31,0.0211817005458289
+SourceData_S12.xlsx,d,384,a1e2,,hcDQN,full,32,0.0181489631845999
+SourceData_S12.xlsx,d,385,a1e2,,hcDQN,full,33,0.0197411037172562
+SourceData_S12.xlsx,d,386,a1e2,,hcDQN,full,34,0.0205415665469442
+SourceData_S12.xlsx,d,387,a1e2,,hcDQN,full,35,0.0203568340185471
+SourceData_S12.xlsx,d,388,a1e2,,hcDQN,full,36,0.0180507606385556
+SourceData_S12.xlsx,d,389,a1e2,,hcDQN,full,37,0.0191972126835164
+SourceData_S12.xlsx,d,390,a1e2,,hcDQN,full,38,0.01815422826101
+SourceData_S12.xlsx,d,391,a1e2,,hcDQN,full,39,0.0212206108035536
+SourceData_S12.xlsx,d,392,a1e2,,hcDQN,full,40,0.0231950013333327
+SourceData_S12.xlsx,d,393,a1e2,,hcDQN,full,41,0.0198872367644279
+SourceData_S12.xlsx,d,394,a1e2,,hcDQN,full,42,0.017266447515879
+SourceData_S12.xlsx,d,395,a1e2,,hcDQN,full,43,0.0209732038503942
+SourceData_S12.xlsx,d,396,a1e2,,hcDQN,full,44,0.0218964062860601
+SourceData_S12.xlsx,d,397,a1e2,,hcDQN,full,45,0.0217986633217992
+SourceData_S12.xlsx,d,398,a1e2,,hcDQN,full,46,0.020155480824224
+SourceData_S12.xlsx,d,399,a1e2,,hcDQN,full,47,0.0206121279543679
+SourceData_S12.xlsx,d,400,a1e2,,hcDQN,full,48,0.020068213058841
+SourceData_S12.xlsx,d,401,a1e2,,hcDQN,full,49,0.0208506470673281
+SourceData_S12.xlsx,d,402,a2e1,,hcDRQN,full,0,0.0059043517652148
+SourceData_S12.xlsx,d,403,a2e1,,hcDRQN,full,1,0.0053174009262326
+SourceData_S12.xlsx,d,404,a2e1,,hcDRQN,full,2,0.0053752547043203
+SourceData_S12.xlsx,d,405,a2e1,,hcDRQN,full,3,0.005460038660946
+SourceData_S12.xlsx,d,406,a2e1,,hcDRQN,full,4,0.0054986044344804
+SourceData_S12.xlsx,d,407,a2e1,,hcDRQN,full,5,0.0056447472999693
+SourceData_S12.xlsx,d,408,a2e1,,hcDRQN,full,6,0.0059657290479004
+SourceData_S12.xlsx,d,409,a2e1,,hcDRQN,full,7,0.0051259077333316
+SourceData_S12.xlsx,d,410,a2e1,,hcDRQN,full,8,0.0058964189709255
+SourceData_S12.xlsx,d,411,a2e1,,hcDRQN,full,9,0.0055101317265029
+SourceData_S12.xlsx,d,412,a2e1,,hcDRQN,full,10,0.0045858582965722
+SourceData_S12.xlsx,d,413,a2e1,,hcDRQN,full,11,0.0054402865518514
+SourceData_S12.xlsx,d,414,a2e1,,hcDRQN,full,12,0.0054838572226837
+SourceData_S12.xlsx,d,415,a2e1,,hcDRQN,full,13,0.0057681909229595
+SourceData_S12.xlsx,d,416,a2e1,,hcDRQN,full,14,0.0057825095749208
+SourceData_S12.xlsx,d,417,a2e1,,hcDRQN,full,15,0.0055761494898975
+SourceData_S12.xlsx,d,418,a2e1,,hcDRQN,full,16,0.0052963237374272
+SourceData_S12.xlsx,d,419,a2e1,,hcDRQN,full,17,0.0059082830925428
+SourceData_S12.xlsx,d,420,a2e1,,hcDRQN,full,18,0.0053438734724739
+SourceData_S12.xlsx,d,421,a2e1,,hcDRQN,full,19,0.0051668118900775
+SourceData_S12.xlsx,d,422,a2e1,,hcDRQN,full,20,0.0053562143433806
+SourceData_S12.xlsx,d,423,a2e1,,hcDRQN,full,21,0.0053918430010016
+SourceData_S12.xlsx,d,424,a2e1,,hcDRQN,full,22,0.0055388382896258
+SourceData_S12.xlsx,d,425,a2e1,,hcDRQN,full,23,0.0054232340851245
+SourceData_S12.xlsx,d,426,a2e1,,hcDRQN,full,24,0.0054521774440723
+SourceData_S12.xlsx,d,427,a2e1,,hcDRQN,full,25,0.0058351672677454
+SourceData_S12.xlsx,d,428,a2e1,,hcDRQN,full,26,0.0058541703279045
+SourceData_S12.xlsx,d,429,a2e1,,hcDRQN,full,27,0.0057628728076928
+SourceData_S12.xlsx,d,430,a2e1,,hcDRQN,full,28,0.0054711976666673
+SourceData_S12.xlsx,d,431,a2e1,,hcDRQN,full,29,0.0053472923301573
+SourceData_S12.xlsx,d,432,a2e1,,hcDRQN,full,30,0.0054980938701307
+SourceData_S12.xlsx,d,433,a2e1,,hcDRQN,full,31,0.0055275555113937
+SourceData_S12.xlsx,d,434,a2e1,,hcDRQN,full,32,0.005869734583784
+SourceData_S12.xlsx,d,435,a2e1,,hcDRQN,full,33,0.0054813184710761
+SourceData_S12.xlsx,d,436,a2e1,,hcDRQN,full,34,0.0051611758179865
+SourceData_S12.xlsx,d,437,a2e1,,hcDRQN,full,35,0.0052884178698186
+SourceData_S12.xlsx,d,438,a2e1,,hcDRQN,full,36,0.0061892653504253
+SourceData_S12.xlsx,d,439,a2e1,,hcDRQN,full,37,0.0052553870294923
+SourceData_S12.xlsx,d,440,a2e1,,hcDRQN,full,38,0.005140719479415
+SourceData_S12.xlsx,d,441,a2e1,,hcDRQN,full,39,0.0054773529176927
+SourceData_S12.xlsx,d,442,a2e1,,hcDRQN,full,40,0.0061881848179283
+SourceData_S12.xlsx,d,443,a2e1,,hcDRQN,full,41,0.0056117498107272
+SourceData_S12.xlsx,d,444,a2e1,,hcDRQN,full,42,0.005679693711057
+SourceData_S12.xlsx,d,445,a2e1,,hcDRQN,full,43,0.0050324132299508
+SourceData_S12.xlsx,d,446,a2e1,,hcDRQN,full,44,0.0050593321617981
+SourceData_S12.xlsx,d,447,a2e1,,hcDRQN,full,45,0.0055775328461221
+SourceData_S12.xlsx,d,448,a2e1,,hcDRQN,full,46,0.0054198896100485
+SourceData_S12.xlsx,d,449,a2e1,,hcDRQN,full,47,0.0057132876474408
+SourceData_S12.xlsx,d,450,a2e1,,hcDRQN,full,48,0.0051965826638876
+SourceData_S12.xlsx,d,451,a2e1,,hcDRQN,full,49,0.0059430092285655
+SourceData_S12.xlsx,d,452,a2e1,,hcDQN,full,0,0.0004311080832084
+SourceData_S12.xlsx,d,453,a2e1,,hcDQN,full,1,0.0003953615433568
+SourceData_S12.xlsx,d,454,a2e1,,hcDQN,full,2,0.0004174176621108
+SourceData_S12.xlsx,d,455,a2e1,,hcDQN,full,3,0.00041096392613
+SourceData_S12.xlsx,d,456,a2e1,,hcDQN,full,4,0.0004321558791942
+SourceData_S12.xlsx,d,457,a2e1,,hcDQN,full,5,0.0004171800212408
+SourceData_S12.xlsx,d,458,a2e1,,hcDQN,full,6,0.0004261329981564
+SourceData_S12.xlsx,d,459,a2e1,,hcDQN,full,7,0.0004134618364529
+SourceData_S12.xlsx,d,460,a2e1,,hcDQN,full,8,0.0004182675367081
+SourceData_S12.xlsx,d,461,a2e1,,hcDQN,full,9,0.0004406509781739
+SourceData_S12.xlsx,d,462,a2e1,,hcDQN,full,10,0.0004399560083687
+SourceData_S12.xlsx,d,463,a2e1,,hcDQN,full,11,0.0003935211707208
+SourceData_S12.xlsx,d,464,a2e1,,hcDQN,full,12,0.0004190928307551
+SourceData_S12.xlsx,d,465,a2e1,,hcDQN,full,13,0.0004173702974009
+SourceData_S12.xlsx,d,466,a2e1,,hcDQN,full,14,0.0004011846177874
+SourceData_S12.xlsx,d,467,a2e1,,hcDQN,full,15,0.0004049480807145
+SourceData_S12.xlsx,d,468,a2e1,,hcDQN,full,16,0.0004166767393274
+SourceData_S12.xlsx,d,469,a2e1,,hcDQN,full,17,0.0004261668553612
+SourceData_S12.xlsx,d,470,a2e1,,hcDQN,full,18,0.0004208389317918
+SourceData_S12.xlsx,d,471,a2e1,,hcDQN,full,19,0.0004092468528956
+SourceData_S12.xlsx,d,472,a2e1,,hcDQN,full,20,0.0004013399352849
+SourceData_S12.xlsx,d,473,a2e1,,hcDQN,full,21,0.0003886367315751
+SourceData_S12.xlsx,d,474,a2e1,,hcDQN,full,22,0.0004333547136275
+SourceData_S12.xlsx,d,475,a2e1,,hcDQN,full,23,0.0004075482352873
+SourceData_S12.xlsx,d,476,a2e1,,hcDQN,full,24,0.0004038228432657
+SourceData_S12.xlsx,d,477,a2e1,,hcDQN,full,25,0.0004185560070918
+SourceData_S12.xlsx,d,478,a2e1,,hcDQN,full,26,0.0004133433718447
+SourceData_S12.xlsx,d,479,a2e1,,hcDQN,full,27,0.0004141955306665
+SourceData_S12.xlsx,d,480,a2e1,,hcDQN,full,28,0.000422488872143
+SourceData_S12.xlsx,d,481,a2e1,,hcDQN,full,29,0.0004084162832715
+SourceData_S12.xlsx,d,482,a2e1,,hcDQN,full,30,0.0004013827050065
+SourceData_S12.xlsx,d,483,a2e1,,hcDQN,full,31,0.0004126462085859
+SourceData_S12.xlsx,d,484,a2e1,,hcDQN,full,32,0.0004152077763305
+SourceData_S12.xlsx,d,485,a2e1,,hcDQN,full,33,0.0004010043217693
+SourceData_S12.xlsx,d,486,a2e1,,hcDQN,full,34,0.0004007988089425
+SourceData_S12.xlsx,d,487,a2e1,,hcDQN,full,35,0.0004015095712931
+SourceData_S12.xlsx,d,488,a2e1,,hcDQN,full,36,0.0004244415272739
+SourceData_S12.xlsx,d,489,a2e1,,hcDQN,full,37,0.0004314396322384
+SourceData_S12.xlsx,d,490,a2e1,,hcDQN,full,38,0.0004300743076374
+SourceData_S12.xlsx,d,491,a2e1,,hcDQN,full,39,0.000403162010016
+SourceData_S12.xlsx,d,492,a2e1,,hcDQN,full,40,0.0004058626106891
+SourceData_S12.xlsx,d,493,a2e1,,hcDQN,full,41,0.0003986808294722
+SourceData_S12.xlsx,d,494,a2e1,,hcDQN,full,42,0.000437005657976
+SourceData_S12.xlsx,d,495,a2e1,,hcDQN,full,43,0.0004084407792805
+SourceData_S12.xlsx,d,496,a2e1,,hcDQN,full,44,0.0004139384287235
+SourceData_S12.xlsx,d,497,a2e1,,hcDQN,full,45,0.000408542868303
+SourceData_S12.xlsx,d,498,a2e1,,hcDQN,full,46,0.0004164619458803
+SourceData_S12.xlsx,d,499,a2e1,,hcDQN,full,47,0.000401494357206
+SourceData_S12.xlsx,d,500,a2e1,,hcDQN,full,48,0.0004067651024393
+SourceData_S12.xlsx,d,501,a2e1,,hcDQN,full,49,0.0004031744622852
+SourceData_S12.xlsx,d,502,a2e2,,hcDRQN,full,0,0.0006392221261642
+SourceData_S12.xlsx,d,503,a2e2,,hcDRQN,full,1,0.0007284032308370999
+SourceData_S12.xlsx,d,504,a2e2,,hcDRQN,full,2,0.0007448649039178
+SourceData_S12.xlsx,d,505,a2e2,,hcDRQN,full,3,0.000752761750184
+SourceData_S12.xlsx,d,506,a2e2,,hcDRQN,full,4,0.0007728163004998
+SourceData_S12.xlsx,d,507,a2e2,,hcDRQN,full,5,0.0007520726593852999
+SourceData_S12.xlsx,d,508,a2e2,,hcDRQN,full,6,0.0007172803646887
+SourceData_S12.xlsx,d,509,a2e2,,hcDRQN,full,7,0.0007382250551242
+SourceData_S12.xlsx,d,510,a2e2,,hcDRQN,full,8,0.0007016588506581
+SourceData_S12.xlsx,d,511,a2e2,,hcDRQN,full,9,0.0007467252000137
+SourceData_S12.xlsx,d,512,a2e2,,hcDRQN,full,10,0.00070995952251
+SourceData_S12.xlsx,d,513,a2e2,,hcDRQN,full,11,0.0006405868658001
+SourceData_S12.xlsx,d,514,a2e2,,hcDRQN,full,12,0.0007186662859601
+SourceData_S12.xlsx,d,515,a2e2,,hcDRQN,full,13,0.0007218240804072
+SourceData_S12.xlsx,d,516,a2e2,,hcDRQN,full,14,0.0006797357032845
+SourceData_S12.xlsx,d,517,a2e2,,hcDRQN,full,15,0.0007358827998779
+SourceData_S12.xlsx,d,518,a2e2,,hcDRQN,full,16,0.0007601497684854
+SourceData_S12.xlsx,d,519,a2e2,,hcDRQN,full,17,0.0006803825425959
+SourceData_S12.xlsx,d,520,a2e2,,hcDRQN,full,18,0.0007454758672517
+SourceData_S12.xlsx,d,521,a2e2,,hcDRQN,full,19,0.0007492691631535
+SourceData_S12.xlsx,d,522,a2e2,,hcDRQN,full,20,0.0006873858334061999
+SourceData_S12.xlsx,d,523,a2e2,,hcDRQN,full,21,0.0007046558180163999
+SourceData_S12.xlsx,d,524,a2e2,,hcDRQN,full,22,0.0006825238804388
+SourceData_S12.xlsx,d,525,a2e2,,hcDRQN,full,23,0.0007000387831712
+SourceData_S12.xlsx,d,526,a2e2,,hcDRQN,full,24,0.0007180379482312
+SourceData_S12.xlsx,d,527,a2e2,,hcDRQN,full,25,0.0007594425247684
+SourceData_S12.xlsx,d,528,a2e2,,hcDRQN,full,26,0.0006979893042119
+SourceData_S12.xlsx,d,529,a2e2,,hcDRQN,full,27,0.0006668137084254
+SourceData_S12.xlsx,d,530,a2e2,,hcDRQN,full,28,0.0006126919274183999
+SourceData_S12.xlsx,d,531,a2e2,,hcDRQN,full,29,0.0006969496431352
+SourceData_S12.xlsx,d,532,a2e2,,hcDRQN,full,30,0.0006750257544808
+SourceData_S12.xlsx,d,533,a2e2,,hcDRQN,full,31,0.0007260579982563
+SourceData_S12.xlsx,d,534,a2e2,,hcDRQN,full,32,0.0007275501937564
+SourceData_S12.xlsx,d,535,a2e2,,hcDRQN,full,33,0.0006657150943846
+SourceData_S12.xlsx,d,536,a2e2,,hcDRQN,full,34,0.0007320738478753
+SourceData_S12.xlsx,d,537,a2e2,,hcDRQN,full,35,0.0007125370212988
+SourceData_S12.xlsx,d,538,a2e2,,hcDRQN,full,36,0.0007111208304213
+SourceData_S12.xlsx,d,539,a2e2,,hcDRQN,full,37,0.0007020177940185
+SourceData_S12.xlsx,d,540,a2e2,,hcDRQN,full,38,0.0007524360037775
+SourceData_S12.xlsx,d,541,a2e2,,hcDRQN,full,39,0.0007399817407594
+SourceData_S12.xlsx,d,542,a2e2,,hcDRQN,full,40,0.0007261137929179
+SourceData_S12.xlsx,d,543,a2e2,,hcDRQN,full,41,0.0007589219043836999
+SourceData_S12.xlsx,d,544,a2e2,,hcDRQN,full,42,0.0007209225546379
+SourceData_S12.xlsx,d,545,a2e2,,hcDRQN,full,43,0.0007244616057321
+SourceData_S12.xlsx,d,546,a2e2,,hcDRQN,full,44,0.0007379639256672
+SourceData_S12.xlsx,d,547,a2e2,,hcDRQN,full,45,0.0007105346302242001
+SourceData_S12.xlsx,d,548,a2e2,,hcDRQN,full,46,0.0006788194891197
+SourceData_S12.xlsx,d,549,a2e2,,hcDRQN,full,47,0.0007797400943287
+SourceData_S12.xlsx,d,550,a2e2,,hcDRQN,full,48,0.0007518439249506
+SourceData_S12.xlsx,d,551,a2e2,,hcDRQN,full,49,0.0006755025707871
+SourceData_S12.xlsx,d,552,a2e2,,hcDQN,full,0,0.0010208459905854
+SourceData_S12.xlsx,d,553,a2e2,,hcDQN,full,1,0.0010151041162379
+SourceData_S12.xlsx,d,554,a2e2,,hcDQN,full,2,0.0009832027335593
+SourceData_S12.xlsx,d,555,a2e2,,hcDQN,full,3,0.0011145471745311
+SourceData_S12.xlsx,d,556,a2e2,,hcDQN,full,4,0.0011939536694616
+SourceData_S12.xlsx,d,557,a2e2,,hcDQN,full,5,0.0011162926428409
+SourceData_S12.xlsx,d,558,a2e2,,hcDQN,full,6,0.0011979266292316
+SourceData_S12.xlsx,d,559,a2e2,,hcDQN,full,7,0.0010601941562159
+SourceData_S12.xlsx,d,560,a2e2,,hcDQN,full,8,0.0011076428163049
+SourceData_S12.xlsx,d,561,a2e2,,hcDQN,full,9,0.0010247883821615
+SourceData_S12.xlsx,d,562,a2e2,,hcDQN,full,10,0.0010908246663331
+SourceData_S12.xlsx,d,563,a2e2,,hcDQN,full,11,0.0011641392024945
+SourceData_S12.xlsx,d,564,a2e2,,hcDQN,full,12,0.0011390269844923
+SourceData_S12.xlsx,d,565,a2e2,,hcDQN,full,13,0.0011603956202932
+SourceData_S12.xlsx,d,566,a2e2,,hcDQN,full,14,0.0010609297555979
+SourceData_S12.xlsx,d,567,a2e2,,hcDQN,full,15,0.0011528951086041
+SourceData_S12.xlsx,d,568,a2e2,,hcDQN,full,16,0.0011903371122751
+SourceData_S12.xlsx,d,569,a2e2,,hcDQN,full,17,0.0011285807716031
+SourceData_S12.xlsx,d,570,a2e2,,hcDQN,full,18,0.0009925053839836
+SourceData_S12.xlsx,d,571,a2e2,,hcDQN,full,19,0.0011089927248399
+SourceData_S12.xlsx,d,572,a2e2,,hcDQN,full,20,0.0011063419935449
+SourceData_S12.xlsx,d,573,a2e2,,hcDQN,full,21,0.0010425170820897
+SourceData_S12.xlsx,d,574,a2e2,,hcDQN,full,22,0.0010175319614493
+SourceData_S12.xlsx,d,575,a2e2,,hcDQN,full,23,0.0010327466942315
+SourceData_S12.xlsx,d,576,a2e2,,hcDQN,full,24,0.0011693504251137
+SourceData_S12.xlsx,d,577,a2e2,,hcDQN,full,25,0.0010985916523443
+SourceData_S12.xlsx,d,578,a2e2,,hcDQN,full,26,0.0012057094255963
+SourceData_S12.xlsx,d,579,a2e2,,hcDQN,full,27,0.0009641657204582001
+SourceData_S12.xlsx,d,580,a2e2,,hcDQN,full,28,0.001118755026011
+SourceData_S12.xlsx,d,581,a2e2,,hcDQN,full,29,0.0012007816786174
+SourceData_S12.xlsx,d,582,a2e2,,hcDQN,full,30,0.0012168868365827
+SourceData_S12.xlsx,d,583,a2e2,,hcDQN,full,31,0.0010517771587194
+SourceData_S12.xlsx,d,584,a2e2,,hcDQN,full,32,0.0012001669806028
+SourceData_S12.xlsx,d,585,a2e2,,hcDQN,full,33,0.0011655229710313
+SourceData_S12.xlsx,d,586,a2e2,,hcDQN,full,34,0.001171679748362
+SourceData_S12.xlsx,d,587,a2e2,,hcDQN,full,35,0.0011042399448756
+SourceData_S12.xlsx,d,588,a2e2,,hcDQN,full,36,0.0011596873962628
+SourceData_S12.xlsx,d,589,a2e2,,hcDQN,full,37,0.0011530687770938
+SourceData_S12.xlsx,d,590,a2e2,,hcDQN,full,38,0.0010473704073985
+SourceData_S12.xlsx,d,591,a2e2,,hcDQN,full,39,0.0009011320069668999
+SourceData_S12.xlsx,d,592,a2e2,,hcDQN,full,40,0.0011688733211704
+SourceData_S12.xlsx,d,593,a2e2,,hcDQN,full,41,0.0011636182099474
+SourceData_S12.xlsx,d,594,a2e2,,hcDQN,full,42,0.0011417420937831
+SourceData_S12.xlsx,d,595,a2e2,,hcDQN,full,43,0.0010618673362752
+SourceData_S12.xlsx,d,596,a2e2,,hcDQN,full,44,0.0010617525334764
+SourceData_S12.xlsx,d,597,a2e2,,hcDQN,full,45,0.0009804316917821001
+SourceData_S12.xlsx,d,598,a2e2,,hcDQN,full,46,0.0012031145362223
+SourceData_S12.xlsx,d,599,a2e2,,hcDQN,full,47,0.0010842447711633
+SourceData_S12.xlsx,d,600,a2e2,,hcDQN,full,48,0.0011489735915548
+SourceData_S12.xlsx,d,601,a2e2,,hcDQN,full,49,0.0010660178863979
+SourceData_S12.xlsx,d,602,overall,,hcDRQN,full,0,0.0006108941253092
+SourceData_S12.xlsx,d,603,overall,,hcDRQN,full,1,0.0006255047009746
+SourceData_S12.xlsx,d,604,overall,,hcDRQN,full,2,0.0006644384740681
+SourceData_S12.xlsx,d,605,overall,,hcDRQN,full,3,0.0006387144132965
+SourceData_S12.xlsx,d,606,overall,,hcDRQN,full,4,0.000655792206119
+SourceData_S12.xlsx,d,607,overall,,hcDRQN,full,5,0.0006477236327899
+SourceData_S12.xlsx,d,608,overall,,hcDRQN,full,6,0.0006191868089099
+SourceData_S12.xlsx,d,609,overall,,hcDRQN,full,7,0.0006468970498121
+SourceData_S12.xlsx,d,610,overall,,hcDRQN,full,8,0.0006267084530051
+SourceData_S12.xlsx,d,611,overall,,hcDRQN,full,9,0.0006265722159964
+SourceData_S12.xlsx,d,612,overall,,hcDRQN,full,10,0.0006364380114333
+SourceData_S12.xlsx,d,613,overall,,hcDRQN,full,11,0.000598271155198
+SourceData_S12.xlsx,d,614,overall,,hcDRQN,full,12,0.0006621867144058
+SourceData_S12.xlsx,d,615,overall,,hcDRQN,full,13,0.0006183725839604
+SourceData_S12.xlsx,d,616,overall,,hcDRQN,full,14,0.0006576742977759
+SourceData_S12.xlsx,d,617,overall,,hcDRQN,full,15,0.0006373587062443
+SourceData_S12.xlsx,d,618,overall,,hcDRQN,full,16,0.0006701786262869
+SourceData_S12.xlsx,d,619,overall,,hcDRQN,full,17,0.000618634074942
+SourceData_S12.xlsx,d,620,overall,,hcDRQN,full,18,0.0006268213381412
+SourceData_S12.xlsx,d,621,overall,,hcDRQN,full,19,0.0006420957204357
+SourceData_S12.xlsx,d,622,overall,,hcDRQN,full,20,0.0005822448462493
+SourceData_S12.xlsx,d,623,overall,,hcDRQN,full,21,0.0006536215655217
+SourceData_S12.xlsx,d,624,overall,,hcDRQN,full,22,0.0006704043054549
+SourceData_S12.xlsx,d,625,overall,,hcDRQN,full,23,0.0006606498017593
+SourceData_S12.xlsx,d,626,overall,,hcDRQN,full,24,0.0006519014139341
+SourceData_S12.xlsx,d,627,overall,,hcDRQN,full,25,0.0006307204947376
+SourceData_S12.xlsx,d,628,overall,,hcDRQN,full,26,0.0006642968434824
+SourceData_S12.xlsx,d,629,overall,,hcDRQN,full,27,0.0006594087794159999
+SourceData_S12.xlsx,d,630,overall,,hcDRQN,full,28,0.0006433855488936
+SourceData_S12.xlsx,d,631,overall,,hcDRQN,full,29,0.000634273401265
+SourceData_S12.xlsx,d,632,overall,,hcDRQN,full,30,0.0006256462550214
+SourceData_S12.xlsx,d,633,overall,,hcDRQN,full,31,0.0006052244463857
+SourceData_S12.xlsx,d,634,overall,,hcDRQN,full,32,0.0006629877042702
+SourceData_S12.xlsx,d,635,overall,,hcDRQN,full,33,0.0005830779108687
+SourceData_S12.xlsx,d,636,overall,,hcDRQN,full,34,0.0006254491896632
+SourceData_S12.xlsx,d,637,overall,,hcDRQN,full,35,0.0006380185073978
+SourceData_S12.xlsx,d,638,overall,,hcDRQN,full,36,0.0006543730932329
+SourceData_S12.xlsx,d,639,overall,,hcDRQN,full,37,0.0006755782918248
+SourceData_S12.xlsx,d,640,overall,,hcDRQN,full,38,0.0006575109721913001
+SourceData_S12.xlsx,d,641,overall,,hcDRQN,full,39,0.0006272980642744
+SourceData_S12.xlsx,d,642,overall,,hcDRQN,full,40,0.000651274929979
+SourceData_S12.xlsx,d,643,overall,,hcDRQN,full,41,0.0006044868305525
+SourceData_S12.xlsx,d,644,overall,,hcDRQN,full,42,0.0006677778909128
+SourceData_S12.xlsx,d,645,overall,,hcDRQN,full,43,0.0006304736494855
+SourceData_S12.xlsx,d,646,overall,,hcDRQN,full,44,0.0006183098117318
+SourceData_S12.xlsx,d,647,overall,,hcDRQN,full,45,0.0006191257537514
+SourceData_S12.xlsx,d,648,overall,,hcDRQN,full,46,0.0006327102383249
+SourceData_S12.xlsx,d,649,overall,,hcDRQN,full,47,0.0006249168710463
+SourceData_S12.xlsx,d,650,overall,,hcDRQN,full,48,0.0006879999669271
+SourceData_S12.xlsx,d,651,overall,,hcDRQN,full,49,0.0006172652362999
+SourceData_S12.xlsx,d,652,overall,,hcDRQN,full,50,0.0050044688903524
+SourceData_S12.xlsx,d,653,overall,,hcDRQN,full,51,0.0057802041054248
+SourceData_S12.xlsx,d,654,overall,,hcDRQN,full,52,0.0050824409725626
+SourceData_S12.xlsx,d,655,overall,,hcDRQN,full,53,0.0046948680932378
+SourceData_S12.xlsx,d,656,overall,,hcDRQN,full,54,0.0050881711974603
+SourceData_S12.xlsx,d,657,overall,,hcDRQN,full,55,0.0053169881589409
+SourceData_S12.xlsx,d,658,overall,,hcDRQN,full,56,0.0051048759289563
+SourceData_S12.xlsx,d,659,overall,,hcDRQN,full,57,0.0059969534295241
+SourceData_S12.xlsx,d,660,overall,,hcDRQN,full,58,0.0054937563332244
+SourceData_S12.xlsx,d,661,overall,,hcDRQN,full,59,0.0058063129579677
+SourceData_S12.xlsx,d,662,overall,,hcDRQN,full,60,0.0056830613648876
+SourceData_S12.xlsx,d,663,overall,,hcDRQN,full,61,0.0045869559297198
+SourceData_S12.xlsx,d,664,overall,,hcDRQN,full,62,0.0050537164963962
+SourceData_S12.xlsx,d,665,overall,,hcDRQN,full,63,0.0042148748801658
+SourceData_S12.xlsx,d,666,overall,,hcDRQN,full,64,0.0049578547332798
+SourceData_S12.xlsx,d,667,overall,,hcDRQN,full,65,0.0055864348654875
+SourceData_S12.xlsx,d,668,overall,,hcDRQN,full,66,0.004887622813438
+SourceData_S12.xlsx,d,669,overall,,hcDRQN,full,67,0.0049613190760374
+SourceData_S12.xlsx,d,670,overall,,hcDRQN,full,68,0.005304896038814
+SourceData_S12.xlsx,d,671,overall,,hcDRQN,full,69,0.0054694659446125
+SourceData_S12.xlsx,d,672,overall,,hcDRQN,full,70,0.005061369084092
+SourceData_S12.xlsx,d,673,overall,,hcDRQN,full,71,0.0050972322844788
+SourceData_S12.xlsx,d,674,overall,,hcDRQN,full,72,0.0054771970302998
+SourceData_S12.xlsx,d,675,overall,,hcDRQN,full,73,0.0052791763732365
+SourceData_S12.xlsx,d,676,overall,,hcDRQN,full,74,0.0050867144673826
+SourceData_S12.xlsx,d,677,overall,,hcDRQN,full,75,0.0053007457082526
+SourceData_S12.xlsx,d,678,overall,,hcDRQN,full,76,0.0052156806530575
+SourceData_S12.xlsx,d,679,overall,,hcDRQN,full,77,0.0052793812865455
+SourceData_S12.xlsx,d,680,overall,,hcDRQN,full,78,0.0059026434756088
+SourceData_S12.xlsx,d,681,overall,,hcDRQN,full,79,0.0050796057341092
+SourceData_S12.xlsx,d,682,overall,,hcDRQN,full,80,0.0049959063366694
+SourceData_S12.xlsx,d,683,overall,,hcDRQN,full,81,0.0056929621123149
+SourceData_S12.xlsx,d,684,overall,,hcDRQN,full,82,0.0049366925207038
+SourceData_S12.xlsx,d,685,overall,,hcDRQN,full,83,0.0058022485239931
+SourceData_S12.xlsx,d,686,overall,,hcDRQN,full,84,0.0051192189700033
+SourceData_S12.xlsx,d,687,overall,,hcDRQN,full,85,0.0052148663397819
+SourceData_S12.xlsx,d,688,overall,,hcDRQN,full,86,0.0054503076536913
+SourceData_S12.xlsx,d,689,overall,,hcDRQN,full,87,0.0056214074669733
+SourceData_S12.xlsx,d,690,overall,,hcDRQN,full,88,0.0055442896514911
+SourceData_S12.xlsx,d,691,overall,,hcDRQN,full,89,0.0051158512422224
+SourceData_S12.xlsx,d,692,overall,,hcDRQN,full,90,0.005057759451292
+SourceData_S12.xlsx,d,693,overall,,hcDRQN,full,91,0.0053125105356085
+SourceData_S12.xlsx,d,694,overall,,hcDRQN,full,92,0.0052365908113548
+SourceData_S12.xlsx,d,695,overall,,hcDRQN,full,93,0.0049593262232596
+SourceData_S12.xlsx,d,696,overall,,hcDRQN,full,94,0.0053350828225254
+SourceData_S12.xlsx,d,697,overall,,hcDRQN,full,95,0.0055432622878885
+SourceData_S12.xlsx,d,698,overall,,hcDRQN,full,96,0.0052479340206326
+SourceData_S12.xlsx,d,699,overall,,hcDRQN,full,97,0.0057466202810631
+SourceData_S12.xlsx,d,700,overall,,hcDRQN,full,98,0.0053349308266301
+SourceData_S12.xlsx,d,701,overall,,hcDRQN,full,99,0.0051329163372886
+SourceData_S12.xlsx,d,702,overall,,hcDRQN,full,100,0.0042585414936427
+SourceData_S12.xlsx,d,703,overall,,hcDRQN,full,101,0.004291268132792
+SourceData_S12.xlsx,d,704,overall,,hcDRQN,full,102,0.0043930404085802
+SourceData_S12.xlsx,d,705,overall,,hcDRQN,full,103,0.0047141416525153
+SourceData_S12.xlsx,d,706,overall,,hcDRQN,full,104,0.0049231116444494
+SourceData_S12.xlsx,d,707,overall,,hcDRQN,full,105,0.0049399234984577
+SourceData_S12.xlsx,d,708,overall,,hcDRQN,full,106,0.0047052166821723
+SourceData_S12.xlsx,d,709,overall,,hcDRQN,full,107,0.0046112952325318
+SourceData_S12.xlsx,d,710,overall,,hcDRQN,full,108,0.0038999660579029
+SourceData_S12.xlsx,d,711,overall,,hcDRQN,full,109,0.0047881961903874
+SourceData_S12.xlsx,d,712,overall,,hcDRQN,full,110,0.0051722257650563
+SourceData_S12.xlsx,d,713,overall,,hcDRQN,full,111,0.0046146728705528
+SourceData_S12.xlsx,d,714,overall,,hcDRQN,full,112,0.0045586024036184
+SourceData_S12.xlsx,d,715,overall,,hcDRQN,full,113,0.0046776567388587
+SourceData_S12.xlsx,d,716,overall,,hcDRQN,full,114,0.0046853261130883
+SourceData_S12.xlsx,d,717,overall,,hcDRQN,full,115,0.0045332051043793
+SourceData_S12.xlsx,d,718,overall,,hcDRQN,full,116,0.004402857692007
+SourceData_S12.xlsx,d,719,overall,,hcDRQN,full,117,0.0045913268071065
+SourceData_S12.xlsx,d,720,overall,,hcDRQN,full,118,0.0041471568680512
+SourceData_S12.xlsx,d,721,overall,,hcDRQN,full,119,0.0040163213223594
+SourceData_S12.xlsx,d,722,overall,,hcDRQN,full,120,0.0048473366549289
+SourceData_S12.xlsx,d,723,overall,,hcDRQN,full,121,0.0043812723112215
+SourceData_S12.xlsx,d,724,overall,,hcDRQN,full,122,0.0046820790078999
+SourceData_S12.xlsx,d,725,overall,,hcDRQN,full,123,0.0048969550465982
+SourceData_S12.xlsx,d,726,overall,,hcDRQN,full,124,0.0048112971743473
+SourceData_S12.xlsx,d,727,overall,,hcDRQN,full,125,0.0043568464964995
+SourceData_S12.xlsx,d,728,overall,,hcDRQN,full,126,0.004581845336365
+SourceData_S12.xlsx,d,729,overall,,hcDRQN,full,127,0.0041998619131711
+SourceData_S12.xlsx,d,730,overall,,hcDRQN,full,128,0.0044718430984895
+SourceData_S12.xlsx,d,731,overall,,hcDRQN,full,129,0.0047666473899642
+SourceData_S12.xlsx,d,732,overall,,hcDRQN,full,130,0.0045068425946911
+SourceData_S12.xlsx,d,733,overall,,hcDRQN,full,131,0.0037680587186653
+SourceData_S12.xlsx,d,734,overall,,hcDRQN,full,132,0.0039218179064314
+SourceData_S12.xlsx,d,735,overall,,hcDRQN,full,133,0.0042932544980716
+SourceData_S12.xlsx,d,736,overall,,hcDRQN,full,134,0.0048402401317432
+SourceData_S12.xlsx,d,737,overall,,hcDRQN,full,135,0.0045496464727167
+SourceData_S12.xlsx,d,738,overall,,hcDRQN,full,136,0.0045348338414972
+SourceData_S12.xlsx,d,739,overall,,hcDRQN,full,137,0.004161459592798
+SourceData_S12.xlsx,d,740,overall,,hcDRQN,full,138,0.0045361555598873
+SourceData_S12.xlsx,d,741,overall,,hcDRQN,full,139,0.0039156919646098
+SourceData_S12.xlsx,d,742,overall,,hcDRQN,full,140,0.0045862211025322
+SourceData_S12.xlsx,d,743,overall,,hcDRQN,full,141,0.004800781907326
+SourceData_S12.xlsx,d,744,overall,,hcDRQN,full,142,0.0042891545265338
+SourceData_S12.xlsx,d,745,overall,,hcDRQN,full,143,0.0047764808934145
+SourceData_S12.xlsx,d,746,overall,,hcDRQN,full,144,0.0043141851659477
+SourceData_S12.xlsx,d,747,overall,,hcDRQN,full,145,0.0045363972015152
+SourceData_S12.xlsx,d,748,overall,,hcDRQN,full,146,0.0044638072543976
+SourceData_S12.xlsx,d,749,overall,,hcDRQN,full,147,0.004522687573559
+SourceData_S12.xlsx,d,750,overall,,hcDRQN,full,148,0.0048898730580372
+SourceData_S12.xlsx,d,751,overall,,hcDRQN,full,149,0.0047244220666092
+SourceData_S12.xlsx,d,752,overall,,hcDRQN,full,150,0.0012560580874678
+SourceData_S12.xlsx,d,753,overall,,hcDRQN,full,151,0.0013757676082627
+SourceData_S12.xlsx,d,754,overall,,hcDRQN,full,152,0.0013926174489234
+SourceData_S12.xlsx,d,755,overall,,hcDRQN,full,153,0.001428684971378
+SourceData_S12.xlsx,d,756,overall,,hcDRQN,full,154,0.0013920038433366
+SourceData_S12.xlsx,d,757,overall,,hcDRQN,full,155,0.0015108507981137
+SourceData_S12.xlsx,d,758,overall,,hcDRQN,full,156,0.0012549726144151
+SourceData_S12.xlsx,d,759,overall,,hcDRQN,full,157,0.0014428798542554
+SourceData_S12.xlsx,d,760,overall,,hcDRQN,full,158,0.001408238352652
+SourceData_S12.xlsx,d,761,overall,,hcDRQN,full,159,0.001522526323076
+SourceData_S12.xlsx,d,762,overall,,hcDRQN,full,160,0.0013980559511282
+SourceData_S12.xlsx,d,763,overall,,hcDRQN,full,161,0.0014174031553449
+SourceData_S12.xlsx,d,764,overall,,hcDRQN,full,162,0.0015634747427493
+SourceData_S12.xlsx,d,765,overall,,hcDRQN,full,163,0.0014659245749136
+SourceData_S12.xlsx,d,766,overall,,hcDRQN,full,164,0.0014469466103862
+SourceData_S12.xlsx,d,767,overall,,hcDRQN,full,165,0.0013459901640445
+SourceData_S12.xlsx,d,768,overall,,hcDRQN,full,166,0.0013994746414454
+SourceData_S12.xlsx,d,769,overall,,hcDRQN,full,167,0.0012183875845096
+SourceData_S12.xlsx,d,770,overall,,hcDRQN,full,168,0.001300136977383
+SourceData_S12.xlsx,d,771,overall,,hcDRQN,full,169,0.0014508322299095
+SourceData_S12.xlsx,d,772,overall,,hcDRQN,full,170,0.0012055739686613
+SourceData_S12.xlsx,d,773,overall,,hcDRQN,full,171,0.0013948186819359
+SourceData_S12.xlsx,d,774,overall,,hcDRQN,full,172,0.0013872311758186
+SourceData_S12.xlsx,d,775,overall,,hcDRQN,full,173,0.0014247619292116
+SourceData_S12.xlsx,d,776,overall,,hcDRQN,full,174,0.0012139513084525
+SourceData_S12.xlsx,d,777,overall,,hcDRQN,full,175,0.0011801306380691
+SourceData_S12.xlsx,d,778,overall,,hcDRQN,full,176,0.0014975928377629
+SourceData_S12.xlsx,d,779,overall,,hcDRQN,full,177,0.0013966208772244
+SourceData_S12.xlsx,d,780,overall,,hcDRQN,full,178,0.0014268911962983
+SourceData_S12.xlsx,d,781,overall,,hcDRQN,full,179,0.0015488519741051
+SourceData_S12.xlsx,d,782,overall,,hcDRQN,full,180,0.001403001438629
+SourceData_S12.xlsx,d,783,overall,,hcDRQN,full,181,0.0011868744977494
+SourceData_S12.xlsx,d,784,overall,,hcDRQN,full,182,0.0013538796284342
+SourceData_S12.xlsx,d,785,overall,,hcDRQN,full,183,0.0014681569616888
+SourceData_S12.xlsx,d,786,overall,,hcDRQN,full,184,0.0013424239758773
+SourceData_S12.xlsx,d,787,overall,,hcDRQN,full,185,0.0013548113121719
+SourceData_S12.xlsx,d,788,overall,,hcDRQN,full,186,0.001324617489032
+SourceData_S12.xlsx,d,789,overall,,hcDRQN,full,187,0.0015338143837028
+SourceData_S12.xlsx,d,790,overall,,hcDRQN,full,188,0.001511112493865
+SourceData_S12.xlsx,d,791,overall,,hcDRQN,full,189,0.0012024772258693
+SourceData_S12.xlsx,d,792,overall,,hcDRQN,full,190,0.0015779307620524
+SourceData_S12.xlsx,d,793,overall,,hcDRQN,full,191,0.001307177109568
+SourceData_S12.xlsx,d,794,overall,,hcDRQN,full,192,0.0015904003116662
+SourceData_S12.xlsx,d,795,overall,,hcDRQN,full,193,0.0012526040320458
+SourceData_S12.xlsx,d,796,overall,,hcDRQN,full,194,0.0014967896551273
+SourceData_S12.xlsx,d,797,overall,,hcDRQN,full,195,0.0013281684913384
+SourceData_S12.xlsx,d,798,overall,,hcDRQN,full,196,0.0013696866465008
+SourceData_S12.xlsx,d,799,overall,,hcDRQN,full,197,0.0014747277231134
+SourceData_S12.xlsx,d,800,overall,,hcDRQN,full,198,0.0013106572121833
+SourceData_S12.xlsx,d,801,overall,,hcDRQN,full,199,0.0014173029664477
+SourceData_S12.xlsx,d,802,overall,,hcDRQN,full,200,0.0059043517652148
+SourceData_S12.xlsx,d,803,overall,,hcDRQN,full,201,0.0053174009262326
+SourceData_S12.xlsx,d,804,overall,,hcDRQN,full,202,0.0053752547043203
+SourceData_S12.xlsx,d,805,overall,,hcDRQN,full,203,0.005460038660946
+SourceData_S12.xlsx,d,806,overall,,hcDRQN,full,204,0.0054986044344804
+SourceData_S12.xlsx,d,807,overall,,hcDRQN,full,205,0.0056447472999693
+SourceData_S12.xlsx,d,808,overall,,hcDRQN,full,206,0.0059657290479004
+SourceData_S12.xlsx,d,809,overall,,hcDRQN,full,207,0.0051259077333316
+SourceData_S12.xlsx,d,810,overall,,hcDRQN,full,208,0.0058964189709255
+SourceData_S12.xlsx,d,811,overall,,hcDRQN,full,209,0.0055101317265029
+SourceData_S12.xlsx,d,812,overall,,hcDRQN,full,210,0.0045858582965722
+SourceData_S12.xlsx,d,813,overall,,hcDRQN,full,211,0.0054402865518514
+SourceData_S12.xlsx,d,814,overall,,hcDRQN,full,212,0.0054838572226837
+SourceData_S12.xlsx,d,815,overall,,hcDRQN,full,213,0.0057681909229595
+SourceData_S12.xlsx,d,816,overall,,hcDRQN,full,214,0.0057825095749208
+SourceData_S12.xlsx,d,817,overall,,hcDRQN,full,215,0.0055761494898975
+SourceData_S12.xlsx,d,818,overall,,hcDRQN,full,216,0.0052963237374272
+SourceData_S12.xlsx,d,819,overall,,hcDRQN,full,217,0.0059082830925428
+SourceData_S12.xlsx,d,820,overall,,hcDRQN,full,218,0.0053438734724739
+SourceData_S12.xlsx,d,821,overall,,hcDRQN,full,219,0.0051668118900775
+SourceData_S12.xlsx,d,822,overall,,hcDRQN,full,220,0.0053562143433806
+SourceData_S12.xlsx,d,823,overall,,hcDRQN,full,221,0.0053918430010016
+SourceData_S12.xlsx,d,824,overall,,hcDRQN,full,222,0.0055388382896258
+SourceData_S12.xlsx,d,825,overall,,hcDRQN,full,223,0.0054232340851245
+SourceData_S12.xlsx,d,826,overall,,hcDRQN,full,224,0.0054521774440723
+SourceData_S12.xlsx,d,827,overall,,hcDRQN,full,225,0.0058351672677454
+SourceData_S12.xlsx,d,828,overall,,hcDRQN,full,226,0.0058541703279045
+SourceData_S12.xlsx,d,829,overall,,hcDRQN,full,227,0.0057628728076928
+SourceData_S12.xlsx,d,830,overall,,hcDRQN,full,228,0.0054711976666673
+SourceData_S12.xlsx,d,831,overall,,hcDRQN,full,229,0.0053472923301573
+SourceData_S12.xlsx,d,832,overall,,hcDRQN,full,230,0.0054980938701307
+SourceData_S12.xlsx,d,833,overall,,hcDRQN,full,231,0.0055275555113937
+SourceData_S12.xlsx,d,834,overall,,hcDRQN,full,232,0.005869734583784
+SourceData_S12.xlsx,d,835,overall,,hcDRQN,full,233,0.0054813184710761
+SourceData_S12.xlsx,d,836,overall,,hcDRQN,full,234,0.0051611758179865
+SourceData_S12.xlsx,d,837,overall,,hcDRQN,full,235,0.0052884178698186
+SourceData_S12.xlsx,d,838,overall,,hcDRQN,full,236,0.0061892653504253
+SourceData_S12.xlsx,d,839,overall,,hcDRQN,full,237,0.0052553870294923
+SourceData_S12.xlsx,d,840,overall,,hcDRQN,full,238,0.005140719479415
+SourceData_S12.xlsx,d,841,overall,,hcDRQN,full,239,0.0054773529176927
+SourceData_S12.xlsx,d,842,overall,,hcDRQN,full,240,0.0061881848179283
+SourceData_S12.xlsx,d,843,overall,,hcDRQN,full,241,0.0056117498107272
+SourceData_S12.xlsx,d,844,overall,,hcDRQN,full,242,0.005679693711057
+SourceData_S12.xlsx,d,845,overall,,hcDRQN,full,243,0.0050324132299508
+SourceData_S12.xlsx,d,846,overall,,hcDRQN,full,244,0.0050593321617981
+SourceData_S12.xlsx,d,847,overall,,hcDRQN,full,245,0.0055775328461221
+SourceData_S12.xlsx,d,848,overall,,hcDRQN,full,246,0.0054198896100485
+SourceData_S12.xlsx,d,849,overall,,hcDRQN,full,247,0.0057132876474408
+SourceData_S12.xlsx,d,850,overall,,hcDRQN,full,248,0.0051965826638876
+SourceData_S12.xlsx,d,851,overall,,hcDRQN,full,249,0.0059430092285655
+SourceData_S12.xlsx,d,852,overall,,hcDRQN,full,250,0.0006392221261642
+SourceData_S12.xlsx,d,853,overall,,hcDRQN,full,251,0.0007284032308370999
+SourceData_S12.xlsx,d,854,overall,,hcDRQN,full,252,0.0007448649039178
+SourceData_S12.xlsx,d,855,overall,,hcDRQN,full,253,0.000752761750184
+SourceData_S12.xlsx,d,856,overall,,hcDRQN,full,254,0.0007728163004998
+SourceData_S12.xlsx,d,857,overall,,hcDRQN,full,255,0.0007520726593852999
+SourceData_S12.xlsx,d,858,overall,,hcDRQN,full,256,0.0007172803646887
+SourceData_S12.xlsx,d,859,overall,,hcDRQN,full,257,0.0007382250551242
+SourceData_S12.xlsx,d,860,overall,,hcDRQN,full,258,0.0007016588506581
+SourceData_S12.xlsx,d,861,overall,,hcDRQN,full,259,0.0007467252000137
+SourceData_S12.xlsx,d,862,overall,,hcDRQN,full,260,0.00070995952251
+SourceData_S12.xlsx,d,863,overall,,hcDRQN,full,261,0.0006405868658001
+SourceData_S12.xlsx,d,864,overall,,hcDRQN,full,262,0.0007186662859601
+SourceData_S12.xlsx,d,865,overall,,hcDRQN,full,263,0.0007218240804072
+SourceData_S12.xlsx,d,866,overall,,hcDRQN,full,264,0.0006797357032845
+SourceData_S12.xlsx,d,867,overall,,hcDRQN,full,265,0.0007358827998779
+SourceData_S12.xlsx,d,868,overall,,hcDRQN,full,266,0.0007601497684854
+SourceData_S12.xlsx,d,869,overall,,hcDRQN,full,267,0.0006803825425959
+SourceData_S12.xlsx,d,870,overall,,hcDRQN,full,268,0.0007454758672517
+SourceData_S12.xlsx,d,871,overall,,hcDRQN,full,269,0.0007492691631535
+SourceData_S12.xlsx,d,872,overall,,hcDRQN,full,270,0.0006873858334061999
+SourceData_S12.xlsx,d,873,overall,,hcDRQN,full,271,0.0007046558180163999
+SourceData_S12.xlsx,d,874,overall,,hcDRQN,full,272,0.0006825238804388
+SourceData_S12.xlsx,d,875,overall,,hcDRQN,full,273,0.0007000387831712
+SourceData_S12.xlsx,d,876,overall,,hcDRQN,full,274,0.0007180379482312
+SourceData_S12.xlsx,d,877,overall,,hcDRQN,full,275,0.0007594425247684
+SourceData_S12.xlsx,d,878,overall,,hcDRQN,full,276,0.0006979893042119
+SourceData_S12.xlsx,d,879,overall,,hcDRQN,full,277,0.0006668137084254
+SourceData_S12.xlsx,d,880,overall,,hcDRQN,full,278,0.0006126919274183999
+SourceData_S12.xlsx,d,881,overall,,hcDRQN,full,279,0.0006969496431352
+SourceData_S12.xlsx,d,882,overall,,hcDRQN,full,280,0.0006750257544808
+SourceData_S12.xlsx,d,883,overall,,hcDRQN,full,281,0.0007260579982563
+SourceData_S12.xlsx,d,884,overall,,hcDRQN,full,282,0.0007275501937564
+SourceData_S12.xlsx,d,885,overall,,hcDRQN,full,283,0.0006657150943846
+SourceData_S12.xlsx,d,886,overall,,hcDRQN,full,284,0.0007320738478753
+SourceData_S12.xlsx,d,887,overall,,hcDRQN,full,285,0.0007125370212988
+SourceData_S12.xlsx,d,888,overall,,hcDRQN,full,286,0.0007111208304213
+SourceData_S12.xlsx,d,889,overall,,hcDRQN,full,287,0.0007020177940185
+SourceData_S12.xlsx,d,890,overall,,hcDRQN,full,288,0.0007524360037775
+SourceData_S12.xlsx,d,891,overall,,hcDRQN,full,289,0.0007399817407594
+SourceData_S12.xlsx,d,892,overall,,hcDRQN,full,290,0.0007261137929179
+SourceData_S12.xlsx,d,893,overall,,hcDRQN,full,291,0.0007589219043836999
+SourceData_S12.xlsx,d,894,overall,,hcDRQN,full,292,0.0007209225546379
+SourceData_S12.xlsx,d,895,overall,,hcDRQN,full,293,0.0007244616057321
+SourceData_S12.xlsx,d,896,overall,,hcDRQN,full,294,0.0007379639256672
+SourceData_S12.xlsx,d,897,overall,,hcDRQN,full,295,0.0007105346302242001
+SourceData_S12.xlsx,d,898,overall,,hcDRQN,full,296,0.0006788194891197
+SourceData_S12.xlsx,d,899,overall,,hcDRQN,full,297,0.0007797400943287
+SourceData_S12.xlsx,d,900,overall,,hcDRQN,full,298,0.0007518439249506
+SourceData_S12.xlsx,d,901,overall,,hcDRQN,full,299,0.0006755025707871
+SourceData_S12.xlsx,d,902,overall,,hcDQN,full,0,0.0232611207643861
+SourceData_S12.xlsx,d,903,overall,,hcDQN,full,1,0.0232539306592579
+SourceData_S12.xlsx,d,904,overall,,hcDQN,full,2,0.0232542812274977
+SourceData_S12.xlsx,d,905,overall,,hcDQN,full,3,0.0232969906485804
+SourceData_S12.xlsx,d,906,overall,,hcDQN,full,4,0.0224500052938361
+SourceData_S12.xlsx,d,907,overall,,hcDQN,full,5,0.0222893431230998
+SourceData_S12.xlsx,d,908,overall,,hcDQN,full,6,0.0218496041114303
+SourceData_S12.xlsx,d,909,overall,,hcDQN,full,7,0.0208620530359103
+SourceData_S12.xlsx,d,910,overall,,hcDQN,full,8,0.0235509101327317
+SourceData_S12.xlsx,d,911,overall,,hcDQN,full,9,0.024762556746794
+SourceData_S12.xlsx,d,912,overall,,hcDQN,full,10,0.0223529541125068
+SourceData_S12.xlsx,d,913,overall,,hcDQN,full,11,0.0223284537781205
+SourceData_S12.xlsx,d,914,overall,,hcDQN,full,12,0.0227104226824273
+SourceData_S12.xlsx,d,915,overall,,hcDQN,full,13,0.0224830119725662
+SourceData_S12.xlsx,d,916,overall,,hcDQN,full,14,0.0209439341046854
+SourceData_S12.xlsx,d,917,overall,,hcDQN,full,15,0.0253631693762505
+SourceData_S12.xlsx,d,918,overall,,hcDQN,full,16,0.0239022133406043
+SourceData_S12.xlsx,d,919,overall,,hcDQN,full,17,0.0220869667185759
+SourceData_S12.xlsx,d,920,overall,,hcDQN,full,18,0.023678476341891
+SourceData_S12.xlsx,d,921,overall,,hcDQN,full,19,0.022518005306351
+SourceData_S12.xlsx,d,922,overall,,hcDQN,full,20,0.0228758186083059
+SourceData_S12.xlsx,d,923,overall,,hcDQN,full,21,0.0237838423063724
+SourceData_S12.xlsx,d,924,overall,,hcDQN,full,22,0.0247130038464514
+SourceData_S12.xlsx,d,925,overall,,hcDQN,full,23,0.0256067641773073
+SourceData_S12.xlsx,d,926,overall,,hcDQN,full,24,0.0258976360882363
+SourceData_S12.xlsx,d,927,overall,,hcDQN,full,25,0.022817101227068
+SourceData_S12.xlsx,d,928,overall,,hcDQN,full,26,0.0224213168987876
+SourceData_S12.xlsx,d,929,overall,,hcDQN,full,27,0.0233667985871951
+SourceData_S12.xlsx,d,930,overall,,hcDQN,full,28,0.0234121455796699
+SourceData_S12.xlsx,d,931,overall,,hcDQN,full,29,0.0220514300915171
+SourceData_S12.xlsx,d,932,overall,,hcDQN,full,30,0.0222308678698647
+SourceData_S12.xlsx,d,933,overall,,hcDQN,full,31,0.0244926385715729
+SourceData_S12.xlsx,d,934,overall,,hcDQN,full,32,0.0257996586610611
+SourceData_S12.xlsx,d,935,overall,,hcDQN,full,33,0.0228523712431244
+SourceData_S12.xlsx,d,936,overall,,hcDQN,full,34,0.0221875019100511
+SourceData_S12.xlsx,d,937,overall,,hcDQN,full,35,0.0227626569979548
+SourceData_S12.xlsx,d,938,overall,,hcDQN,full,36,0.0216398396486403
+SourceData_S12.xlsx,d,939,overall,,hcDQN,full,37,0.0227792200912676
+SourceData_S12.xlsx,d,940,overall,,hcDQN,full,38,0.0238760962857889
+SourceData_S12.xlsx,d,941,overall,,hcDQN,full,39,0.0230813610129384
+SourceData_S12.xlsx,d,942,overall,,hcDQN,full,40,0.0251572547344784
+SourceData_S12.xlsx,d,943,overall,,hcDQN,full,41,0.023447710530641
+SourceData_S12.xlsx,d,944,overall,,hcDQN,full,42,0.0239686580018655
+SourceData_S12.xlsx,d,945,overall,,hcDQN,full,43,0.0229750130397376
+SourceData_S12.xlsx,d,946,overall,,hcDQN,full,44,0.0252851730166979
+SourceData_S12.xlsx,d,947,overall,,hcDQN,full,45,0.0212814041672562
+SourceData_S12.xlsx,d,948,overall,,hcDQN,full,46,0.0227307592908547
+SourceData_S12.xlsx,d,949,overall,,hcDQN,full,47,0.0213581615426323
+SourceData_S12.xlsx,d,950,overall,,hcDQN,full,48,0.0245131460218045
+SourceData_S12.xlsx,d,951,overall,,hcDQN,full,49,0.0245510835070922
+SourceData_S12.xlsx,d,952,overall,,hcDQN,full,50,0.0013779871906565
+SourceData_S12.xlsx,d,953,overall,,hcDQN,full,51,0.0013055349230173
+SourceData_S12.xlsx,d,954,overall,,hcDQN,full,52,0.0012538351403997
+SourceData_S12.xlsx,d,955,overall,,hcDQN,full,53,0.0014192771391567
+SourceData_S12.xlsx,d,956,overall,,hcDQN,full,54,0.0012733709156264
+SourceData_S12.xlsx,d,957,overall,,hcDQN,full,55,0.0013276788211129
+SourceData_S12.xlsx,d,958,overall,,hcDQN,full,56,0.001357204171326
+SourceData_S12.xlsx,d,959,overall,,hcDQN,full,57,0.0014092458621634
+SourceData_S12.xlsx,d,960,overall,,hcDQN,full,58,0.0014175910906633
+SourceData_S12.xlsx,d,961,overall,,hcDQN,full,59,0.0013729409200849
+SourceData_S12.xlsx,d,962,overall,,hcDQN,full,60,0.0011550841213881
+SourceData_S12.xlsx,d,963,overall,,hcDQN,full,61,0.0013443235951905
+SourceData_S12.xlsx,d,964,overall,,hcDQN,full,62,0.0012818975253276
+SourceData_S12.xlsx,d,965,overall,,hcDQN,full,63,0.0013547740996657
+SourceData_S12.xlsx,d,966,overall,,hcDQN,full,64,0.0014757618564321
+SourceData_S12.xlsx,d,967,overall,,hcDQN,full,65,0.0014552984657197
+SourceData_S12.xlsx,d,968,overall,,hcDQN,full,66,0.0013911665110285
+SourceData_S12.xlsx,d,969,overall,,hcDQN,full,67,0.0014224844594028
+SourceData_S12.xlsx,d,970,overall,,hcDQN,full,68,0.0012036800120974
+SourceData_S12.xlsx,d,971,overall,,hcDQN,full,69,0.001388372677007
+SourceData_S12.xlsx,d,972,overall,,hcDQN,full,70,0.0014355140752156
+SourceData_S12.xlsx,d,973,overall,,hcDQN,full,71,0.0012895135744283
+SourceData_S12.xlsx,d,974,overall,,hcDQN,full,72,0.0014114275150725
+SourceData_S12.xlsx,d,975,overall,,hcDQN,full,73,0.0013252063110425
+SourceData_S12.xlsx,d,976,overall,,hcDQN,full,74,0.0014767691705778
+SourceData_S12.xlsx,d,977,overall,,hcDQN,full,75,0.0014886095135846
+SourceData_S12.xlsx,d,978,overall,,hcDQN,full,76,0.0013083138316575
+SourceData_S12.xlsx,d,979,overall,,hcDQN,full,77,0.0015275064414128
+SourceData_S12.xlsx,d,980,overall,,hcDQN,full,78,0.0013461353717828
+SourceData_S12.xlsx,d,981,overall,,hcDQN,full,79,0.0015932324338956
+SourceData_S12.xlsx,d,982,overall,,hcDQN,full,80,0.0013130569982015
+SourceData_S12.xlsx,d,983,overall,,hcDQN,full,81,0.0013739868764629
+SourceData_S12.xlsx,d,984,overall,,hcDQN,full,82,0.0013903830014665
+SourceData_S12.xlsx,d,985,overall,,hcDQN,full,83,0.0012846124207933
+SourceData_S12.xlsx,d,986,overall,,hcDQN,full,84,0.0011776790029563
+SourceData_S12.xlsx,d,987,overall,,hcDQN,full,85,0.0012792571120423
+SourceData_S12.xlsx,d,988,overall,,hcDQN,full,86,0.0014854480758002
+SourceData_S12.xlsx,d,989,overall,,hcDQN,full,87,0.0013309293805331
+SourceData_S12.xlsx,d,990,overall,,hcDQN,full,88,0.001331144436055
+SourceData_S12.xlsx,d,991,overall,,hcDQN,full,89,0.0015334181968903
+SourceData_S12.xlsx,d,992,overall,,hcDQN,full,90,0.0014211434344242
+SourceData_S12.xlsx,d,993,overall,,hcDQN,full,91,0.0014440501947582
+SourceData_S12.xlsx,d,994,overall,,hcDQN,full,92,0.0014601947483851
+SourceData_S12.xlsx,d,995,overall,,hcDQN,full,93,0.0012674275231528
+SourceData_S12.xlsx,d,996,overall,,hcDQN,full,94,0.0013806766239087
+SourceData_S12.xlsx,d,997,overall,,hcDQN,full,95,0.0013834735189488
+SourceData_S12.xlsx,d,998,overall,,hcDQN,full,96,0.0013495602050054
+SourceData_S12.xlsx,d,999,overall,,hcDQN,full,97,0.0012470615691235
+SourceData_S12.xlsx,d,1000,overall,,hcDQN,full,98,0.0014178783179236
+SourceData_S12.xlsx,d,1001,overall,,hcDQN,full,99,0.0011850212485663
+SourceData_S12.xlsx,d,1002,overall,,hcDQN,full,100,0.0175903302533713
+SourceData_S12.xlsx,d,1003,overall,,hcDQN,full,101,0.0147301115478467
+SourceData_S12.xlsx,d,1004,overall,,hcDQN,full,102,0.0197452157672097
+SourceData_S12.xlsx,d,1005,overall,,hcDQN,full,103,0.0195658473671798
+SourceData_S12.xlsx,d,1006,overall,,hcDQN,full,104,0.0187458417553667
+SourceData_S12.xlsx,d,1007,overall,,hcDQN,full,105,0.0177541273030416
+SourceData_S12.xlsx,d,1008,overall,,hcDQN,full,106,0.0207093894564097
+SourceData_S12.xlsx,d,1009,overall,,hcDQN,full,107,0.0160699569075249
+SourceData_S12.xlsx,d,1010,overall,,hcDQN,full,108,0.0174441745972168
+SourceData_S12.xlsx,d,1011,overall,,hcDQN,full,109,0.0165096515509575
+SourceData_S12.xlsx,d,1012,overall,,hcDQN,full,110,0.0190278505835366
+SourceData_S12.xlsx,d,1013,overall,,hcDQN,full,111,0.0178797160914708
+SourceData_S12.xlsx,d,1014,overall,,hcDQN,full,112,0.02141207322365
+SourceData_S12.xlsx,d,1015,overall,,hcDQN,full,113,0.018543436320918
+SourceData_S12.xlsx,d,1016,overall,,hcDQN,full,114,0.01819178999449
+SourceData_S12.xlsx,d,1017,overall,,hcDQN,full,115,0.0193038268439269
+SourceData_S12.xlsx,d,1018,overall,,hcDQN,full,116,0.0175156807658038
+SourceData_S12.xlsx,d,1019,overall,,hcDQN,full,117,0.017033716969014
+SourceData_S12.xlsx,d,1020,overall,,hcDQN,full,118,0.0192521728579897
+SourceData_S12.xlsx,d,1021,overall,,hcDQN,full,119,0.0178489166158217
+SourceData_S12.xlsx,d,1022,overall,,hcDQN,full,120,0.0198564474426172
+SourceData_S12.xlsx,d,1023,overall,,hcDQN,full,121,0.0189777961808214
+SourceData_S12.xlsx,d,1024,overall,,hcDQN,full,122,0.0186785713373259
+SourceData_S12.xlsx,d,1025,overall,,hcDQN,full,123,0.0186128354674649
+SourceData_S12.xlsx,d,1026,overall,,hcDQN,full,124,0.0184007615151684
+SourceData_S12.xlsx,d,1027,overall,,hcDQN,full,125,0.019077486069025
+SourceData_S12.xlsx,d,1028,overall,,hcDQN,full,126,0.0179747029520908
+SourceData_S12.xlsx,d,1029,overall,,hcDQN,full,127,0.015836324639763
+SourceData_S12.xlsx,d,1030,overall,,hcDQN,full,128,0.0186256477270577
+SourceData_S12.xlsx,d,1031,overall,,hcDQN,full,129,0.0178878632628843
+SourceData_S12.xlsx,d,1032,overall,,hcDQN,full,130,0.016632193325826
+SourceData_S12.xlsx,d,1033,overall,,hcDQN,full,131,0.0195888353244068
+SourceData_S12.xlsx,d,1034,overall,,hcDQN,full,132,0.0179979713096712
+SourceData_S12.xlsx,d,1035,overall,,hcDQN,full,133,0.0161274799544192
+SourceData_S12.xlsx,d,1036,overall,,hcDQN,full,134,0.0184165818122285
+SourceData_S12.xlsx,d,1037,overall,,hcDQN,full,135,0.0175943805683701
+SourceData_S12.xlsx,d,1038,overall,,hcDQN,full,136,0.0161873461370712
+SourceData_S12.xlsx,d,1039,overall,,hcDQN,full,137,0.0189468357859447
+SourceData_S12.xlsx,d,1040,overall,,hcDQN,full,138,0.0170794178501757
+SourceData_S12.xlsx,d,1041,overall,,hcDQN,full,139,0.0195034440627792
+SourceData_S12.xlsx,d,1042,overall,,hcDQN,full,140,0.0172891745204798
+SourceData_S12.xlsx,d,1043,overall,,hcDQN,full,141,0.0198579162311692
+SourceData_S12.xlsx,d,1044,overall,,hcDQN,full,142,0.0191020081704642
+SourceData_S12.xlsx,d,1045,overall,,hcDQN,full,143,0.0186678674691162
+SourceData_S12.xlsx,d,1046,overall,,hcDQN,full,144,0.0174832880029466
+SourceData_S12.xlsx,d,1047,overall,,hcDQN,full,145,0.0197589290580414
+SourceData_S12.xlsx,d,1048,overall,,hcDQN,full,146,0.0192090752144786
+SourceData_S12.xlsx,d,1049,overall,,hcDQN,full,147,0.0180224272243446
+SourceData_S12.xlsx,d,1050,overall,,hcDQN,full,148,0.0193147030541128
+SourceData_S12.xlsx,d,1051,overall,,hcDQN,full,149,0.017113644650455
+SourceData_S12.xlsx,d,1052,overall,,hcDQN,full,150,0.0203340805206028
+SourceData_S12.xlsx,d,1053,overall,,hcDQN,full,151,0.0214392650693928
+SourceData_S12.xlsx,d,1054,overall,,hcDQN,full,152,0.0216585897222682
+SourceData_S12.xlsx,d,1055,overall,,hcDQN,full,153,0.0222992867825801
+SourceData_S12.xlsx,d,1056,overall,,hcDQN,full,154,0.0203295862002757
+SourceData_S12.xlsx,d,1057,overall,,hcDQN,full,155,0.0204607018712371
+SourceData_S12.xlsx,d,1058,overall,,hcDQN,full,156,0.0192385794853524
+SourceData_S12.xlsx,d,1059,overall,,hcDQN,full,157,0.018990622579215
+SourceData_S12.xlsx,d,1060,overall,,hcDQN,full,158,0.0182974913605995
+SourceData_S12.xlsx,d,1061,overall,,hcDQN,full,159,0.0196666348774367
+SourceData_S12.xlsx,d,1062,overall,,hcDQN,full,160,0.0201451793656805
+SourceData_S12.xlsx,d,1063,overall,,hcDQN,full,161,0.0199748810812386
+SourceData_S12.xlsx,d,1064,overall,,hcDQN,full,162,0.0206665329189297
+SourceData_S12.xlsx,d,1065,overall,,hcDQN,full,163,0.0182536917020081
+SourceData_S12.xlsx,d,1066,overall,,hcDQN,full,164,0.0221162023716001
+SourceData_S12.xlsx,d,1067,overall,,hcDQN,full,165,0.0203336364946473
+SourceData_S12.xlsx,d,1068,overall,,hcDQN,full,166,0.0213166391062463
+SourceData_S12.xlsx,d,1069,overall,,hcDQN,full,167,0.0203813281393465
+SourceData_S12.xlsx,d,1070,overall,,hcDQN,full,168,0.0188535277005697
+SourceData_S12.xlsx,d,1071,overall,,hcDQN,full,169,0.0195421089205085
+SourceData_S12.xlsx,d,1072,overall,,hcDQN,full,170,0.0158251351916954
+SourceData_S12.xlsx,d,1073,overall,,hcDQN,full,171,0.020217019094914
+SourceData_S12.xlsx,d,1074,overall,,hcDQN,full,172,0.019862933420867
+SourceData_S12.xlsx,d,1075,overall,,hcDQN,full,173,0.0214664612411713
+SourceData_S12.xlsx,d,1076,overall,,hcDQN,full,174,0.017753790845744
+SourceData_S12.xlsx,d,1077,overall,,hcDQN,full,175,0.0198513298914819
+SourceData_S12.xlsx,d,1078,overall,,hcDQN,full,176,0.0195676910883383
+SourceData_S12.xlsx,d,1079,overall,,hcDQN,full,177,0.0183699978578609
+SourceData_S12.xlsx,d,1080,overall,,hcDQN,full,178,0.0181136824143344
+SourceData_S12.xlsx,d,1081,overall,,hcDQN,full,179,0.0184796422407737
+SourceData_S12.xlsx,d,1082,overall,,hcDQN,full,180,0.0211799406872375
+SourceData_S12.xlsx,d,1083,overall,,hcDQN,full,181,0.0211817005458289
+SourceData_S12.xlsx,d,1084,overall,,hcDQN,full,182,0.0181489631845999
+SourceData_S12.xlsx,d,1085,overall,,hcDQN,full,183,0.0197411037172562
+SourceData_S12.xlsx,d,1086,overall,,hcDQN,full,184,0.0205415665469442
+SourceData_S12.xlsx,d,1087,overall,,hcDQN,full,185,0.0203568340185471
+SourceData_S12.xlsx,d,1088,overall,,hcDQN,full,186,0.0180507606385556
+SourceData_S12.xlsx,d,1089,overall,,hcDQN,full,187,0.0191972126835164
+SourceData_S12.xlsx,d,1090,overall,,hcDQN,full,188,0.01815422826101
+SourceData_S12.xlsx,d,1091,overall,,hcDQN,full,189,0.0212206108035536
+SourceData_S12.xlsx,d,1092,overall,,hcDQN,full,190,0.0231950013333327
+SourceData_S12.xlsx,d,1093,overall,,hcDQN,full,191,0.0198872367644279
+SourceData_S12.xlsx,d,1094,overall,,hcDQN,full,192,0.017266447515879
+SourceData_S12.xlsx,d,1095,overall,,hcDQN,full,193,0.0209732038503942
+SourceData_S12.xlsx,d,1096,overall,,hcDQN,full,194,0.0218964062860601
+SourceData_S12.xlsx,d,1097,overall,,hcDQN,full,195,0.0217986633217992
+SourceData_S12.xlsx,d,1098,overall,,hcDQN,full,196,0.020155480824224
+SourceData_S12.xlsx,d,1099,overall,,hcDQN,full,197,0.0206121279543679
+SourceData_S12.xlsx,d,1100,overall,,hcDQN,full,198,0.020068213058841
+SourceData_S12.xlsx,d,1101,overall,,hcDQN,full,199,0.0208506470673281
+SourceData_S12.xlsx,d,1102,overall,,hcDQN,full,200,0.0004311080832084
+SourceData_S12.xlsx,d,1103,overall,,hcDQN,full,201,0.0003953615433568
+SourceData_S12.xlsx,d,1104,overall,,hcDQN,full,202,0.0004174176621108
+SourceData_S12.xlsx,d,1105,overall,,hcDQN,full,203,0.00041096392613
+SourceData_S12.xlsx,d,1106,overall,,hcDQN,full,204,0.0004321558791942
+SourceData_S12.xlsx,d,1107,overall,,hcDQN,full,205,0.0004171800212408
+SourceData_S12.xlsx,d,1108,overall,,hcDQN,full,206,0.0004261329981564
+SourceData_S12.xlsx,d,1109,overall,,hcDQN,full,207,0.0004134618364529
+SourceData_S12.xlsx,d,1110,overall,,hcDQN,full,208,0.0004182675367081
+SourceData_S12.xlsx,d,1111,overall,,hcDQN,full,209,0.0004406509781739
+SourceData_S12.xlsx,d,1112,overall,,hcDQN,full,210,0.0004399560083687
+SourceData_S12.xlsx,d,1113,overall,,hcDQN,full,211,0.0003935211707208
+SourceData_S12.xlsx,d,1114,overall,,hcDQN,full,212,0.0004190928307551
+SourceData_S12.xlsx,d,1115,overall,,hcDQN,full,213,0.0004173702974009
+SourceData_S12.xlsx,d,1116,overall,,hcDQN,full,214,0.0004011846177874
+SourceData_S12.xlsx,d,1117,overall,,hcDQN,full,215,0.0004049480807145
+SourceData_S12.xlsx,d,1118,overall,,hcDQN,full,216,0.0004166767393274
+SourceData_S12.xlsx,d,1119,overall,,hcDQN,full,217,0.0004261668553612
+SourceData_S12.xlsx,d,1120,overall,,hcDQN,full,218,0.0004208389317918
+SourceData_S12.xlsx,d,1121,overall,,hcDQN,full,219,0.0004092468528956
+SourceData_S12.xlsx,d,1122,overall,,hcDQN,full,220,0.0004013399352849
+SourceData_S12.xlsx,d,1123,overall,,hcDQN,full,221,0.0003886367315751
+SourceData_S12.xlsx,d,1124,overall,,hcDQN,full,222,0.0004333547136275
+SourceData_S12.xlsx,d,1125,overall,,hcDQN,full,223,0.0004075482352873
+SourceData_S12.xlsx,d,1126,overall,,hcDQN,full,224,0.0004038228432657
+SourceData_S12.xlsx,d,1127,overall,,hcDQN,full,225,0.0004185560070918
+SourceData_S12.xlsx,d,1128,overall,,hcDQN,full,226,0.0004133433718447
+SourceData_S12.xlsx,d,1129,overall,,hcDQN,full,227,0.0004141955306665
+SourceData_S12.xlsx,d,1130,overall,,hcDQN,full,228,0.000422488872143
+SourceData_S12.xlsx,d,1131,overall,,hcDQN,full,229,0.0004084162832715
+SourceData_S12.xlsx,d,1132,overall,,hcDQN,full,230,0.0004013827050065
+SourceData_S12.xlsx,d,1133,overall,,hcDQN,full,231,0.0004126462085859
+SourceData_S12.xlsx,d,1134,overall,,hcDQN,full,232,0.0004152077763305
+SourceData_S12.xlsx,d,1135,overall,,hcDQN,full,233,0.0004010043217693
+SourceData_S12.xlsx,d,1136,overall,,hcDQN,full,234,0.0004007988089425
+SourceData_S12.xlsx,d,1137,overall,,hcDQN,full,235,0.0004015095712931
+SourceData_S12.xlsx,d,1138,overall,,hcDQN,full,236,0.0004244415272739
+SourceData_S12.xlsx,d,1139,overall,,hcDQN,full,237,0.0004314396322384
+SourceData_S12.xlsx,d,1140,overall,,hcDQN,full,238,0.0004300743076374
+SourceData_S12.xlsx,d,1141,overall,,hcDQN,full,239,0.000403162010016
+SourceData_S12.xlsx,d,1142,overall,,hcDQN,full,240,0.0004058626106891
+SourceData_S12.xlsx,d,1143,overall,,hcDQN,full,241,0.0003986808294722
+SourceData_S12.xlsx,d,1144,overall,,hcDQN,full,242,0.000437005657976
+SourceData_S12.xlsx,d,1145,overall,,hcDQN,full,243,0.0004084407792805
+SourceData_S12.xlsx,d,1146,overall,,hcDQN,full,244,0.0004139384287235
+SourceData_S12.xlsx,d,1147,overall,,hcDQN,full,245,0.000408542868303
+SourceData_S12.xlsx,d,1148,overall,,hcDQN,full,246,0.0004164619458803
+SourceData_S12.xlsx,d,1149,overall,,hcDQN,full,247,0.000401494357206
+SourceData_S12.xlsx,d,1150,overall,,hcDQN,full,248,0.0004067651024393
+SourceData_S12.xlsx,d,1151,overall,,hcDQN,full,249,0.0004031744622852
+SourceData_S12.xlsx,d,1152,overall,,hcDQN,full,250,0.0010208459905854
+SourceData_S12.xlsx,d,1153,overall,,hcDQN,full,251,0.0010151041162379
+SourceData_S12.xlsx,d,1154,overall,,hcDQN,full,252,0.0009832027335593
+SourceData_S12.xlsx,d,1155,overall,,hcDQN,full,253,0.0011145471745311
+SourceData_S12.xlsx,d,1156,overall,,hcDQN,full,254,0.0011939536694616
+SourceData_S12.xlsx,d,1157,overall,,hcDQN,full,255,0.0011162926428409
+SourceData_S12.xlsx,d,1158,overall,,hcDQN,full,256,0.0011979266292316
+SourceData_S12.xlsx,d,1159,overall,,hcDQN,full,257,0.0010601941562159
+SourceData_S12.xlsx,d,1160,overall,,hcDQN,full,258,0.0011076428163049
+SourceData_S12.xlsx,d,1161,overall,,hcDQN,full,259,0.0010247883821615
+SourceData_S12.xlsx,d,1162,overall,,hcDQN,full,260,0.0010908246663331
+SourceData_S12.xlsx,d,1163,overall,,hcDQN,full,261,0.0011641392024945
+SourceData_S12.xlsx,d,1164,overall,,hcDQN,full,262,0.0011390269844923
+SourceData_S12.xlsx,d,1165,overall,,hcDQN,full,263,0.0011603956202932
+SourceData_S12.xlsx,d,1166,overall,,hcDQN,full,264,0.0010609297555979
+SourceData_S12.xlsx,d,1167,overall,,hcDQN,full,265,0.0011528951086041
+SourceData_S12.xlsx,d,1168,overall,,hcDQN,full,266,0.0011903371122751
+SourceData_S12.xlsx,d,1169,overall,,hcDQN,full,267,0.0011285807716031
+SourceData_S12.xlsx,d,1170,overall,,hcDQN,full,268,0.0009925053839836
+SourceData_S12.xlsx,d,1171,overall,,hcDQN,full,269,0.0011089927248399
+SourceData_S12.xlsx,d,1172,overall,,hcDQN,full,270,0.0011063419935449
+SourceData_S12.xlsx,d,1173,overall,,hcDQN,full,271,0.0010425170820897
+SourceData_S12.xlsx,d,1174,overall,,hcDQN,full,272,0.0010175319614493
+SourceData_S12.xlsx,d,1175,overall,,hcDQN,full,273,0.0010327466942315
+SourceData_S12.xlsx,d,1176,overall,,hcDQN,full,274,0.0011693504251137
+SourceData_S12.xlsx,d,1177,overall,,hcDQN,full,275,0.0010985916523443
+SourceData_S12.xlsx,d,1178,overall,,hcDQN,full,276,0.0012057094255963
+SourceData_S12.xlsx,d,1179,overall,,hcDQN,full,277,0.0009641657204582001
+SourceData_S12.xlsx,d,1180,overall,,hcDQN,full,278,0.001118755026011
+SourceData_S12.xlsx,d,1181,overall,,hcDQN,full,279,0.0012007816786174
+SourceData_S12.xlsx,d,1182,overall,,hcDQN,full,280,0.0012168868365827
+SourceData_S12.xlsx,d,1183,overall,,hcDQN,full,281,0.0010517771587194
+SourceData_S12.xlsx,d,1184,overall,,hcDQN,full,282,0.0012001669806028
+SourceData_S12.xlsx,d,1185,overall,,hcDQN,full,283,0.0011655229710313
+SourceData_S12.xlsx,d,1186,overall,,hcDQN,full,284,0.001171679748362
+SourceData_S12.xlsx,d,1187,overall,,hcDQN,full,285,0.0011042399448756
+SourceData_S12.xlsx,d,1188,overall,,hcDQN,full,286,0.0011596873962628
+SourceData_S12.xlsx,d,1189,overall,,hcDQN,full,287,0.0011530687770938
+SourceData_S12.xlsx,d,1190,overall,,hcDQN,full,288,0.0010473704073985
+SourceData_S12.xlsx,d,1191,overall,,hcDQN,full,289,0.0009011320069668999
+SourceData_S12.xlsx,d,1192,overall,,hcDQN,full,290,0.0011688733211704
+SourceData_S12.xlsx,d,1193,overall,,hcDQN,full,291,0.0011636182099474
+SourceData_S12.xlsx,d,1194,overall,,hcDQN,full,292,0.0011417420937831
+SourceData_S12.xlsx,d,1195,overall,,hcDQN,full,293,0.0010618673362752
+SourceData_S12.xlsx,d,1196,overall,,hcDQN,full,294,0.0010617525334764
+SourceData_S12.xlsx,d,1197,overall,,hcDQN,full,295,0.0009804316917821001
+SourceData_S12.xlsx,d,1198,overall,,hcDQN,full,296,0.0012031145362223
+SourceData_S12.xlsx,d,1199,overall,,hcDQN,full,297,0.0010842447711633
+SourceData_S12.xlsx,d,1200,overall,,hcDQN,full,298,0.0011489735915548
+SourceData_S12.xlsx,d,1201,overall,,hcDQN,full,299,0.0010660178863979
+SourceData_S12.xlsx,e,22,allo,Allo N vs Allo S,Animal,animal,0,3.742577352549581E-07
+SourceData_S12.xlsx,e,23,allo,Allo N vs Allo S,Animal,animal,1,0.001199261439894887
+SourceData_S12.xlsx,e,24,allo,Allo N vs Allo S,Animal,animal,2,0.01250545535501047
+SourceData_S12.xlsx,e,25,allo,Allo N vs Allo S,Animal,animal,3,0.00840667407275191
+SourceData_S12.xlsx,e,26,allo,Allo N vs Allo S,Animal,animal,4,0.0007638540122727322
+SourceData_S12.xlsx,e,27,allo,Allo N vs Allo S,Animal,animal,5,3.23601194572098E-05
+SourceData_S12.xlsx,e,28,allo,Allo N vs Allo S,Animal,animal,6,4.856901661650408E-21
+SourceData_S12.xlsx,e,29,allo,Allo N vs Allo S,hcDRQN,full,0,0.0006108941253092
+SourceData_S12.xlsx,e,30,allo,Allo N vs Allo S,hcDRQN,full,1,0.0006255047009746
+SourceData_S12.xlsx,e,31,allo,Allo N vs Allo S,hcDRQN,full,2,0.0006644384740681
+SourceData_S12.xlsx,e,32,allo,Allo N vs Allo S,hcDRQN,full,3,0.0006387144132965
+SourceData_S12.xlsx,e,33,allo,Allo N vs Allo S,hcDRQN,full,4,0.000655792206119
+SourceData_S12.xlsx,e,34,allo,Allo N vs Allo S,hcDRQN,full,5,0.0006477236327899
+SourceData_S12.xlsx,e,35,allo,Allo N vs Allo S,hcDRQN,full,6,0.0006191868089099
+SourceData_S12.xlsx,e,36,allo,Allo N vs Allo S,hcDRQN,full,7,0.0006468970498121
+SourceData_S12.xlsx,e,37,allo,Allo N vs Allo S,hcDRQN,full,8,0.0006267084530051
+SourceData_S12.xlsx,e,38,allo,Allo N vs Allo S,hcDRQN,full,9,0.0006265722159964
+SourceData_S12.xlsx,e,39,allo,Allo N vs Allo S,hcDRQN,full,10,0.0006364380114333
+SourceData_S12.xlsx,e,40,allo,Allo N vs Allo S,hcDRQN,full,11,0.000598271155198
+SourceData_S12.xlsx,e,41,allo,Allo N vs Allo S,hcDRQN,full,12,0.0006621867144058
+SourceData_S12.xlsx,e,42,allo,Allo N vs Allo S,hcDRQN,full,13,0.0006183725839604
+SourceData_S12.xlsx,e,43,allo,Allo N vs Allo S,hcDRQN,full,14,0.0006576742977759
+SourceData_S12.xlsx,e,44,allo,Allo N vs Allo S,hcDRQN,full,15,0.0006373587062443
+SourceData_S12.xlsx,e,45,allo,Allo N vs Allo S,hcDRQN,full,16,0.0006701786262869
+SourceData_S12.xlsx,e,46,allo,Allo N vs Allo S,hcDRQN,full,17,0.000618634074942
+SourceData_S12.xlsx,e,47,allo,Allo N vs Allo S,hcDRQN,full,18,0.0006268213381412
+SourceData_S12.xlsx,e,48,allo,Allo N vs Allo S,hcDRQN,full,19,0.0006420957204357
+SourceData_S12.xlsx,e,49,allo,Allo N vs Allo S,hcDRQN,full,20,0.0005822448462493
+SourceData_S12.xlsx,e,50,allo,Allo N vs Allo S,hcDRQN,full,21,0.0006536215655217
+SourceData_S12.xlsx,e,51,allo,Allo N vs Allo S,hcDRQN,full,22,0.0006704043054549
+SourceData_S12.xlsx,e,52,allo,Allo N vs Allo S,hcDRQN,full,23,0.0006606498017593
+SourceData_S12.xlsx,e,53,allo,Allo N vs Allo S,hcDRQN,full,24,0.0006519014139341
+SourceData_S12.xlsx,e,54,allo,Allo N vs Allo S,hcDRQN,full,25,0.0006307204947376
+SourceData_S12.xlsx,e,55,allo,Allo N vs Allo S,hcDRQN,full,26,0.0006642968434824
+SourceData_S12.xlsx,e,56,allo,Allo N vs Allo S,hcDRQN,full,27,0.0006594087794159999
+SourceData_S12.xlsx,e,57,allo,Allo N vs Allo S,hcDRQN,full,28,0.0006433855488936
+SourceData_S12.xlsx,e,58,allo,Allo N vs Allo S,hcDRQN,full,29,0.000634273401265
+SourceData_S12.xlsx,e,59,allo,Allo N vs Allo S,hcDRQN,full,30,0.0006256462550214
+SourceData_S12.xlsx,e,60,allo,Allo N vs Allo S,hcDRQN,full,31,0.0006052244463857
+SourceData_S12.xlsx,e,61,allo,Allo N vs Allo S,hcDRQN,full,32,0.0006629877042702
+SourceData_S12.xlsx,e,62,allo,Allo N vs Allo S,hcDRQN,full,33,0.0005830779108687
+SourceData_S12.xlsx,e,63,allo,Allo N vs Allo S,hcDRQN,full,34,0.0006254491896632
+SourceData_S12.xlsx,e,64,allo,Allo N vs Allo S,hcDRQN,full,35,0.0006380185073978
+SourceData_S12.xlsx,e,65,allo,Allo N vs Allo S,hcDRQN,full,36,0.0006543730932329
+SourceData_S12.xlsx,e,66,allo,Allo N vs Allo S,hcDRQN,full,37,0.0006755782918248
+SourceData_S12.xlsx,e,67,allo,Allo N vs Allo S,hcDRQN,full,38,0.0006575109721913001
+SourceData_S12.xlsx,e,68,allo,Allo N vs Allo S,hcDRQN,full,39,0.0006272980642744
+SourceData_S12.xlsx,e,69,allo,Allo N vs Allo S,hcDRQN,full,40,0.000651274929979
+SourceData_S12.xlsx,e,70,allo,Allo N vs Allo S,hcDRQN,full,41,0.0006044868305525
+SourceData_S12.xlsx,e,71,allo,Allo N vs Allo S,hcDRQN,full,42,0.0006677778909128
+SourceData_S12.xlsx,e,72,allo,Allo N vs Allo S,hcDRQN,full,43,0.0006304736494855
+SourceData_S12.xlsx,e,73,allo,Allo N vs Allo S,hcDRQN,full,44,0.0006183098117318
+SourceData_S12.xlsx,e,74,allo,Allo N vs Allo S,hcDRQN,full,45,0.0006191257537514
+SourceData_S12.xlsx,e,75,allo,Allo N vs Allo S,hcDRQN,full,46,0.0006327102383249
+SourceData_S12.xlsx,e,76,allo,Allo N vs Allo S,hcDRQN,full,47,0.0006249168710463
+SourceData_S12.xlsx,e,77,allo,Allo N vs Allo S,hcDRQN,full,48,0.0006879999669271
+SourceData_S12.xlsx,e,78,allo,Allo N vs Allo S,hcDRQN,full,49,0.0006172652362999
+SourceData_S12.xlsx,e,79,allo,Allo N vs Allo S,hcDQN,full,0,0.0232611207643861
+SourceData_S12.xlsx,e,80,allo,Allo N vs Allo S,hcDQN,full,1,0.0232539306592579
+SourceData_S12.xlsx,e,81,allo,Allo N vs Allo S,hcDQN,full,2,0.0232542812274977
+SourceData_S12.xlsx,e,82,allo,Allo N vs Allo S,hcDQN,full,3,0.0232969906485804
+SourceData_S12.xlsx,e,83,allo,Allo N vs Allo S,hcDQN,full,4,0.0224500052938361
+SourceData_S12.xlsx,e,84,allo,Allo N vs Allo S,hcDQN,full,5,0.0222893431230998
+SourceData_S12.xlsx,e,85,allo,Allo N vs Allo S,hcDQN,full,6,0.0218496041114303
+SourceData_S12.xlsx,e,86,allo,Allo N vs Allo S,hcDQN,full,7,0.0208620530359103
+SourceData_S12.xlsx,e,87,allo,Allo N vs Allo S,hcDQN,full,8,0.0235509101327317
+SourceData_S12.xlsx,e,88,allo,Allo N vs Allo S,hcDQN,full,9,0.024762556746794
+SourceData_S12.xlsx,e,89,allo,Allo N vs Allo S,hcDQN,full,10,0.0223529541125068
+SourceData_S12.xlsx,e,90,allo,Allo N vs Allo S,hcDQN,full,11,0.0223284537781205
+SourceData_S12.xlsx,e,91,allo,Allo N vs Allo S,hcDQN,full,12,0.0227104226824273
+SourceData_S12.xlsx,e,92,allo,Allo N vs Allo S,hcDQN,full,13,0.0224830119725662
+SourceData_S12.xlsx,e,93,allo,Allo N vs Allo S,hcDQN,full,14,0.0209439341046854
+SourceData_S12.xlsx,e,94,allo,Allo N vs Allo S,hcDQN,full,15,0.0253631693762505
+SourceData_S12.xlsx,e,95,allo,Allo N vs Allo S,hcDQN,full,16,0.0239022133406043
+SourceData_S12.xlsx,e,96,allo,Allo N vs Allo S,hcDQN,full,17,0.0220869667185759
+SourceData_S12.xlsx,e,97,allo,Allo N vs Allo S,hcDQN,full,18,0.023678476341891
+SourceData_S12.xlsx,e,98,allo,Allo N vs Allo S,hcDQN,full,19,0.022518005306351
+SourceData_S12.xlsx,e,99,allo,Allo N vs Allo S,hcDQN,full,20,0.0228758186083059
+SourceData_S12.xlsx,e,100,allo,Allo N vs Allo S,hcDQN,full,21,0.0237838423063724
+SourceData_S12.xlsx,e,101,allo,Allo N vs Allo S,hcDQN,full,22,0.0247130038464514
+SourceData_S12.xlsx,e,102,allo,Allo N vs Allo S,hcDQN,full,23,0.0256067641773073
+SourceData_S12.xlsx,e,103,allo,Allo N vs Allo S,hcDQN,full,24,0.0258976360882363
+SourceData_S12.xlsx,e,104,allo,Allo N vs Allo S,hcDQN,full,25,0.022817101227068
+SourceData_S12.xlsx,e,105,allo,Allo N vs Allo S,hcDQN,full,26,0.0224213168987876
+SourceData_S12.xlsx,e,106,allo,Allo N vs Allo S,hcDQN,full,27,0.0233667985871951
+SourceData_S12.xlsx,e,107,allo,Allo N vs Allo S,hcDQN,full,28,0.0234121455796699
+SourceData_S12.xlsx,e,108,allo,Allo N vs Allo S,hcDQN,full,29,0.0220514300915171
+SourceData_S12.xlsx,e,109,allo,Allo N vs Allo S,hcDQN,full,30,0.0222308678698647
+SourceData_S12.xlsx,e,110,allo,Allo N vs Allo S,hcDQN,full,31,0.0244926385715729
+SourceData_S12.xlsx,e,111,allo,Allo N vs Allo S,hcDQN,full,32,0.0257996586610611
+SourceData_S12.xlsx,e,112,allo,Allo N vs Allo S,hcDQN,full,33,0.0228523712431244
+SourceData_S12.xlsx,e,113,allo,Allo N vs Allo S,hcDQN,full,34,0.0221875019100511
+SourceData_S12.xlsx,e,114,allo,Allo N vs Allo S,hcDQN,full,35,0.0227626569979548
+SourceData_S12.xlsx,e,115,allo,Allo N vs Allo S,hcDQN,full,36,0.0216398396486403
+SourceData_S12.xlsx,e,116,allo,Allo N vs Allo S,hcDQN,full,37,0.0227792200912676
+SourceData_S12.xlsx,e,117,allo,Allo N vs Allo S,hcDQN,full,38,0.0238760962857889
+SourceData_S12.xlsx,e,118,allo,Allo N vs Allo S,hcDQN,full,39,0.0230813610129384
+SourceData_S12.xlsx,e,119,allo,Allo N vs Allo S,hcDQN,full,40,0.0251572547344784
+SourceData_S12.xlsx,e,120,allo,Allo N vs Allo S,hcDQN,full,41,0.023447710530641
+SourceData_S12.xlsx,e,121,allo,Allo N vs Allo S,hcDQN,full,42,0.0239686580018655
+SourceData_S12.xlsx,e,122,allo,Allo N vs Allo S,hcDQN,full,43,0.0229750130397376
+SourceData_S12.xlsx,e,123,allo,Allo N vs Allo S,hcDQN,full,44,0.0252851730166979
+SourceData_S12.xlsx,e,124,allo,Allo N vs Allo S,hcDQN,full,45,0.0212814041672562
+SourceData_S12.xlsx,e,125,allo,Allo N vs Allo S,hcDQN,full,46,0.0227307592908547
+SourceData_S12.xlsx,e,126,allo,Allo N vs Allo S,hcDQN,full,47,0.0213581615426323
+SourceData_S12.xlsx,e,127,allo,Allo N vs Allo S,hcDQN,full,48,0.0245131460218045
+SourceData_S12.xlsx,e,128,allo,Allo N vs Allo S,hcDQN,full,49,0.0245510835070922
+SourceData_S12.xlsx,e,129,ego,Ego N vs Ego S,Animal,animal,0,0.0005331140155935572
+SourceData_S12.xlsx,e,130,ego,Ego N vs Ego S,Animal,animal,1,0.003631610787456399
+SourceData_S12.xlsx,e,131,ego,Ego N vs Ego S,Animal,animal,2,0.01008344593073616
+SourceData_S12.xlsx,e,132,ego,Ego N vs Ego S,Animal,animal,3,0.000469847887504691
+SourceData_S12.xlsx,e,133,ego,Ego N vs Ego S,Animal,animal,4,0.01219144476117059
+SourceData_S12.xlsx,e,134,ego,Ego N vs Ego S,Animal,animal,5,0.004437981013325106
+SourceData_S12.xlsx,e,135,ego,Ego N vs Ego S,Animal,animal,6,2.050684626495837E-20
+SourceData_S12.xlsx,e,136,ego,Ego N vs Ego S,hcDRQN,full,0,0.0050044688903524
+SourceData_S12.xlsx,e,137,ego,Ego N vs Ego S,hcDRQN,full,1,0.0057802041054248
+SourceData_S12.xlsx,e,138,ego,Ego N vs Ego S,hcDRQN,full,2,0.0050824409725626
+SourceData_S12.xlsx,e,139,ego,Ego N vs Ego S,hcDRQN,full,3,0.0046948680932378
+SourceData_S12.xlsx,e,140,ego,Ego N vs Ego S,hcDRQN,full,4,0.0050881711974603
+SourceData_S12.xlsx,e,141,ego,Ego N vs Ego S,hcDRQN,full,5,0.0053169881589409
+SourceData_S12.xlsx,e,142,ego,Ego N vs Ego S,hcDRQN,full,6,0.0051048759289563
+SourceData_S12.xlsx,e,143,ego,Ego N vs Ego S,hcDRQN,full,7,0.0059969534295241
+SourceData_S12.xlsx,e,144,ego,Ego N vs Ego S,hcDRQN,full,8,0.0054937563332244
+SourceData_S12.xlsx,e,145,ego,Ego N vs Ego S,hcDRQN,full,9,0.0058063129579677
+SourceData_S12.xlsx,e,146,ego,Ego N vs Ego S,hcDRQN,full,10,0.0056830613648876
+SourceData_S12.xlsx,e,147,ego,Ego N vs Ego S,hcDRQN,full,11,0.0045869559297198
+SourceData_S12.xlsx,e,148,ego,Ego N vs Ego S,hcDRQN,full,12,0.0050537164963962
+SourceData_S12.xlsx,e,149,ego,Ego N vs Ego S,hcDRQN,full,13,0.0042148748801658
+SourceData_S12.xlsx,e,150,ego,Ego N vs Ego S,hcDRQN,full,14,0.0049578547332798
+SourceData_S12.xlsx,e,151,ego,Ego N vs Ego S,hcDRQN,full,15,0.0055864348654875
+SourceData_S12.xlsx,e,152,ego,Ego N vs Ego S,hcDRQN,full,16,0.004887622813438
+SourceData_S12.xlsx,e,153,ego,Ego N vs Ego S,hcDRQN,full,17,0.0049613190760374
+SourceData_S12.xlsx,e,154,ego,Ego N vs Ego S,hcDRQN,full,18,0.005304896038814
+SourceData_S12.xlsx,e,155,ego,Ego N vs Ego S,hcDRQN,full,19,0.0054694659446125
+SourceData_S12.xlsx,e,156,ego,Ego N vs Ego S,hcDRQN,full,20,0.005061369084092
+SourceData_S12.xlsx,e,157,ego,Ego N vs Ego S,hcDRQN,full,21,0.0050972322844788
+SourceData_S12.xlsx,e,158,ego,Ego N vs Ego S,hcDRQN,full,22,0.0054771970302998
+SourceData_S12.xlsx,e,159,ego,Ego N vs Ego S,hcDRQN,full,23,0.0052791763732365
+SourceData_S12.xlsx,e,160,ego,Ego N vs Ego S,hcDRQN,full,24,0.0050867144673826
+SourceData_S12.xlsx,e,161,ego,Ego N vs Ego S,hcDRQN,full,25,0.0053007457082526
+SourceData_S12.xlsx,e,162,ego,Ego N vs Ego S,hcDRQN,full,26,0.0052156806530575
+SourceData_S12.xlsx,e,163,ego,Ego N vs Ego S,hcDRQN,full,27,0.0052793812865455
+SourceData_S12.xlsx,e,164,ego,Ego N vs Ego S,hcDRQN,full,28,0.0059026434756088
+SourceData_S12.xlsx,e,165,ego,Ego N vs Ego S,hcDRQN,full,29,0.0050796057341092
+SourceData_S12.xlsx,e,166,ego,Ego N vs Ego S,hcDRQN,full,30,0.0049959063366694
+SourceData_S12.xlsx,e,167,ego,Ego N vs Ego S,hcDRQN,full,31,0.0056929621123149
+SourceData_S12.xlsx,e,168,ego,Ego N vs Ego S,hcDRQN,full,32,0.0049366925207038
+SourceData_S12.xlsx,e,169,ego,Ego N vs Ego S,hcDRQN,full,33,0.0058022485239931
+SourceData_S12.xlsx,e,170,ego,Ego N vs Ego S,hcDRQN,full,34,0.0051192189700033
+SourceData_S12.xlsx,e,171,ego,Ego N vs Ego S,hcDRQN,full,35,0.0052148663397819
+SourceData_S12.xlsx,e,172,ego,Ego N vs Ego S,hcDRQN,full,36,0.0054503076536913
+SourceData_S12.xlsx,e,173,ego,Ego N vs Ego S,hcDRQN,full,37,0.0056214074669733
+SourceData_S12.xlsx,e,174,ego,Ego N vs Ego S,hcDRQN,full,38,0.0055442896514911
+SourceData_S12.xlsx,e,175,ego,Ego N vs Ego S,hcDRQN,full,39,0.0051158512422224
+SourceData_S12.xlsx,e,176,ego,Ego N vs Ego S,hcDRQN,full,40,0.005057759451292
+SourceData_S12.xlsx,e,177,ego,Ego N vs Ego S,hcDRQN,full,41,0.0053125105356085
+SourceData_S12.xlsx,e,178,ego,Ego N vs Ego S,hcDRQN,full,42,0.0052365908113548
+SourceData_S12.xlsx,e,179,ego,Ego N vs Ego S,hcDRQN,full,43,0.0049593262232596
+SourceData_S12.xlsx,e,180,ego,Ego N vs Ego S,hcDRQN,full,44,0.0053350828225254
+SourceData_S12.xlsx,e,181,ego,Ego N vs Ego S,hcDRQN,full,45,0.0055432622878885
+SourceData_S12.xlsx,e,182,ego,Ego N vs Ego S,hcDRQN,full,46,0.0052479340206326
+SourceData_S12.xlsx,e,183,ego,Ego N vs Ego S,hcDRQN,full,47,0.0057466202810631
+SourceData_S12.xlsx,e,184,ego,Ego N vs Ego S,hcDRQN,full,48,0.0053349308266301
+SourceData_S12.xlsx,e,185,ego,Ego N vs Ego S,hcDRQN,full,49,0.0051329163372886
+SourceData_S12.xlsx,e,186,ego,Ego N vs Ego S,hcDQN,full,0,0.0013779871906565
+SourceData_S12.xlsx,e,187,ego,Ego N vs Ego S,hcDQN,full,1,0.0013055349230173
+SourceData_S12.xlsx,e,188,ego,Ego N vs Ego S,hcDQN,full,2,0.0012538351403997
+SourceData_S12.xlsx,e,189,ego,Ego N vs Ego S,hcDQN,full,3,0.0014192771391567
+SourceData_S12.xlsx,e,190,ego,Ego N vs Ego S,hcDQN,full,4,0.0012733709156264
+SourceData_S12.xlsx,e,191,ego,Ego N vs Ego S,hcDQN,full,5,0.0013276788211129
+SourceData_S12.xlsx,e,192,ego,Ego N vs Ego S,hcDQN,full,6,0.001357204171326
+SourceData_S12.xlsx,e,193,ego,Ego N vs Ego S,hcDQN,full,7,0.0014092458621634
+SourceData_S12.xlsx,e,194,ego,Ego N vs Ego S,hcDQN,full,8,0.0014175910906633
+SourceData_S12.xlsx,e,195,ego,Ego N vs Ego S,hcDQN,full,9,0.0013729409200849
+SourceData_S12.xlsx,e,196,ego,Ego N vs Ego S,hcDQN,full,10,0.0011550841213881
+SourceData_S12.xlsx,e,197,ego,Ego N vs Ego S,hcDQN,full,11,0.0013443235951905
+SourceData_S12.xlsx,e,198,ego,Ego N vs Ego S,hcDQN,full,12,0.0012818975253276
+SourceData_S12.xlsx,e,199,ego,Ego N vs Ego S,hcDQN,full,13,0.0013547740996657
+SourceData_S12.xlsx,e,200,ego,Ego N vs Ego S,hcDQN,full,14,0.0014757618564321
+SourceData_S12.xlsx,e,201,ego,Ego N vs Ego S,hcDQN,full,15,0.0014552984657197
+SourceData_S12.xlsx,e,202,ego,Ego N vs Ego S,hcDQN,full,16,0.0013911665110285
+SourceData_S12.xlsx,e,203,ego,Ego N vs Ego S,hcDQN,full,17,0.0014224844594028
+SourceData_S12.xlsx,e,204,ego,Ego N vs Ego S,hcDQN,full,18,0.0012036800120974
+SourceData_S12.xlsx,e,205,ego,Ego N vs Ego S,hcDQN,full,19,0.001388372677007
+SourceData_S12.xlsx,e,206,ego,Ego N vs Ego S,hcDQN,full,20,0.0014355140752156
+SourceData_S12.xlsx,e,207,ego,Ego N vs Ego S,hcDQN,full,21,0.0012895135744283
+SourceData_S12.xlsx,e,208,ego,Ego N vs Ego S,hcDQN,full,22,0.0014114275150725
+SourceData_S12.xlsx,e,209,ego,Ego N vs Ego S,hcDQN,full,23,0.0013252063110425
+SourceData_S12.xlsx,e,210,ego,Ego N vs Ego S,hcDQN,full,24,0.0014767691705778
+SourceData_S12.xlsx,e,211,ego,Ego N vs Ego S,hcDQN,full,25,0.0014886095135846
+SourceData_S12.xlsx,e,212,ego,Ego N vs Ego S,hcDQN,full,26,0.0013083138316575
+SourceData_S12.xlsx,e,213,ego,Ego N vs Ego S,hcDQN,full,27,0.0015275064414128
+SourceData_S12.xlsx,e,214,ego,Ego N vs Ego S,hcDQN,full,28,0.0013461353717828
+SourceData_S12.xlsx,e,215,ego,Ego N vs Ego S,hcDQN,full,29,0.0015932324338956
+SourceData_S12.xlsx,e,216,ego,Ego N vs Ego S,hcDQN,full,30,0.0013130569982015
+SourceData_S12.xlsx,e,217,ego,Ego N vs Ego S,hcDQN,full,31,0.0013739868764629
+SourceData_S12.xlsx,e,218,ego,Ego N vs Ego S,hcDQN,full,32,0.0013903830014665
+SourceData_S12.xlsx,e,219,ego,Ego N vs Ego S,hcDQN,full,33,0.0012846124207933
+SourceData_S12.xlsx,e,220,ego,Ego N vs Ego S,hcDQN,full,34,0.0011776790029563
+SourceData_S12.xlsx,e,221,ego,Ego N vs Ego S,hcDQN,full,35,0.0012792571120423
+SourceData_S12.xlsx,e,222,ego,Ego N vs Ego S,hcDQN,full,36,0.0014854480758002
+SourceData_S12.xlsx,e,223,ego,Ego N vs Ego S,hcDQN,full,37,0.0013309293805331
+SourceData_S12.xlsx,e,224,ego,Ego N vs Ego S,hcDQN,full,38,0.001331144436055
+SourceData_S12.xlsx,e,225,ego,Ego N vs Ego S,hcDQN,full,39,0.0015334181968903
+SourceData_S12.xlsx,e,226,ego,Ego N vs Ego S,hcDQN,full,40,0.0014211434344242
+SourceData_S12.xlsx,e,227,ego,Ego N vs Ego S,hcDQN,full,41,0.0014440501947582
+SourceData_S12.xlsx,e,228,ego,Ego N vs Ego S,hcDQN,full,42,0.0014601947483851
+SourceData_S12.xlsx,e,229,ego,Ego N vs Ego S,hcDQN,full,43,0.0012674275231528
+SourceData_S12.xlsx,e,230,ego,Ego N vs Ego S,hcDQN,full,44,0.0013806766239087
+SourceData_S12.xlsx,e,231,ego,Ego N vs Ego S,hcDQN,full,45,0.0013834735189488
+SourceData_S12.xlsx,e,232,ego,Ego N vs Ego S,hcDQN,full,46,0.0013495602050054
+SourceData_S12.xlsx,e,233,ego,Ego N vs Ego S,hcDQN,full,47,0.0012470615691235
+SourceData_S12.xlsx,e,234,ego,Ego N vs Ego S,hcDQN,full,48,0.0014178783179236
+SourceData_S12.xlsx,e,235,ego,Ego N vs Ego S,hcDQN,full,49,0.0011850212485663
+SourceData_S12.xlsx,e,236,a1e1,Allo N vs Ego N,Animal,animal,0,2.194371369159228E-05
+SourceData_S12.xlsx,e,237,a1e1,Allo N vs Ego N,Animal,animal,1,0.001447474473189431
+SourceData_S12.xlsx,e,238,a1e1,Allo N vs Ego N,Animal,animal,2,1.641585775592292E-05
+SourceData_S12.xlsx,e,239,a1e1,Allo N vs Ego N,Animal,animal,3,0.03504960526253488
+SourceData_S12.xlsx,e,240,a1e1,Allo N vs Ego N,Animal,animal,4,0.002568727516277991
+SourceData_S12.xlsx,e,241,a1e1,Allo N vs Ego N,Animal,animal,5,0.0003866884192480471
+SourceData_S12.xlsx,e,242,a1e1,Allo N vs Ego N,Animal,animal,6,2.664315790062404E-19
+SourceData_S12.xlsx,e,243,a1e1,Allo N vs Ego N,hcDRQN,full,0,0.0042585414936427
+SourceData_S12.xlsx,e,244,a1e1,Allo N vs Ego N,hcDRQN,full,1,0.004291268132792
+SourceData_S12.xlsx,e,245,a1e1,Allo N vs Ego N,hcDRQN,full,2,0.0043930404085802
+SourceData_S12.xlsx,e,246,a1e1,Allo N vs Ego N,hcDRQN,full,3,0.0047141416525153
+SourceData_S12.xlsx,e,247,a1e1,Allo N vs Ego N,hcDRQN,full,4,0.0049231116444494
+SourceData_S12.xlsx,e,248,a1e1,Allo N vs Ego N,hcDRQN,full,5,0.0049399234984577
+SourceData_S12.xlsx,e,249,a1e1,Allo N vs Ego N,hcDRQN,full,6,0.0047052166821723
+SourceData_S12.xlsx,e,250,a1e1,Allo N vs Ego N,hcDRQN,full,7,0.0046112952325318
+SourceData_S12.xlsx,e,251,a1e1,Allo N vs Ego N,hcDRQN,full,8,0.0038999660579029
+SourceData_S12.xlsx,e,252,a1e1,Allo N vs Ego N,hcDRQN,full,9,0.0047881961903874
+SourceData_S12.xlsx,e,253,a1e1,Allo N vs Ego N,hcDRQN,full,10,0.0051722257650563
+SourceData_S12.xlsx,e,254,a1e1,Allo N vs Ego N,hcDRQN,full,11,0.0046146728705528
+SourceData_S12.xlsx,e,255,a1e1,Allo N vs Ego N,hcDRQN,full,12,0.0045586024036184
+SourceData_S12.xlsx,e,256,a1e1,Allo N vs Ego N,hcDRQN,full,13,0.0046776567388587
+SourceData_S12.xlsx,e,257,a1e1,Allo N vs Ego N,hcDRQN,full,14,0.0046853261130883
+SourceData_S12.xlsx,e,258,a1e1,Allo N vs Ego N,hcDRQN,full,15,0.0045332051043793
+SourceData_S12.xlsx,e,259,a1e1,Allo N vs Ego N,hcDRQN,full,16,0.004402857692007
+SourceData_S12.xlsx,e,260,a1e1,Allo N vs Ego N,hcDRQN,full,17,0.0045913268071065
+SourceData_S12.xlsx,e,261,a1e1,Allo N vs Ego N,hcDRQN,full,18,0.0041471568680512
+SourceData_S12.xlsx,e,262,a1e1,Allo N vs Ego N,hcDRQN,full,19,0.0040163213223594
+SourceData_S12.xlsx,e,263,a1e1,Allo N vs Ego N,hcDRQN,full,20,0.0048473366549289
+SourceData_S12.xlsx,e,264,a1e1,Allo N vs Ego N,hcDRQN,full,21,0.0043812723112215
+SourceData_S12.xlsx,e,265,a1e1,Allo N vs Ego N,hcDRQN,full,22,0.0046820790078999
+SourceData_S12.xlsx,e,266,a1e1,Allo N vs Ego N,hcDRQN,full,23,0.0048969550465982
+SourceData_S12.xlsx,e,267,a1e1,Allo N vs Ego N,hcDRQN,full,24,0.0048112971743473
+SourceData_S12.xlsx,e,268,a1e1,Allo N vs Ego N,hcDRQN,full,25,0.0043568464964995
+SourceData_S12.xlsx,e,269,a1e1,Allo N vs Ego N,hcDRQN,full,26,0.004581845336365
+SourceData_S12.xlsx,e,270,a1e1,Allo N vs Ego N,hcDRQN,full,27,0.0041998619131711
+SourceData_S12.xlsx,e,271,a1e1,Allo N vs Ego N,hcDRQN,full,28,0.0044718430984895
+SourceData_S12.xlsx,e,272,a1e1,Allo N vs Ego N,hcDRQN,full,29,0.0047666473899642
+SourceData_S12.xlsx,e,273,a1e1,Allo N vs Ego N,hcDRQN,full,30,0.0045068425946911
+SourceData_S12.xlsx,e,274,a1e1,Allo N vs Ego N,hcDRQN,full,31,0.0037680587186653
+SourceData_S12.xlsx,e,275,a1e1,Allo N vs Ego N,hcDRQN,full,32,0.0039218179064314
+SourceData_S12.xlsx,e,276,a1e1,Allo N vs Ego N,hcDRQN,full,33,0.0042932544980716
+SourceData_S12.xlsx,e,277,a1e1,Allo N vs Ego N,hcDRQN,full,34,0.0048402401317432
+SourceData_S12.xlsx,e,278,a1e1,Allo N vs Ego N,hcDRQN,full,35,0.0045496464727167
+SourceData_S12.xlsx,e,279,a1e1,Allo N vs Ego N,hcDRQN,full,36,0.0045348338414972
+SourceData_S12.xlsx,e,280,a1e1,Allo N vs Ego N,hcDRQN,full,37,0.004161459592798
+SourceData_S12.xlsx,e,281,a1e1,Allo N vs Ego N,hcDRQN,full,38,0.0045361555598873
+SourceData_S12.xlsx,e,282,a1e1,Allo N vs Ego N,hcDRQN,full,39,0.0039156919646098
+SourceData_S12.xlsx,e,283,a1e1,Allo N vs Ego N,hcDRQN,full,40,0.0045862211025322
+SourceData_S12.xlsx,e,284,a1e1,Allo N vs Ego N,hcDRQN,full,41,0.004800781907326
+SourceData_S12.xlsx,e,285,a1e1,Allo N vs Ego N,hcDRQN,full,42,0.0042891545265338
+SourceData_S12.xlsx,e,286,a1e1,Allo N vs Ego N,hcDRQN,full,43,0.0047764808934145
+SourceData_S12.xlsx,e,287,a1e1,Allo N vs Ego N,hcDRQN,full,44,0.0043141851659477
+SourceData_S12.xlsx,e,288,a1e1,Allo N vs Ego N,hcDRQN,full,45,0.0045363972015152
+SourceData_S12.xlsx,e,289,a1e1,Allo N vs Ego N,hcDRQN,full,46,0.0044638072543976
+SourceData_S12.xlsx,e,290,a1e1,Allo N vs Ego N,hcDRQN,full,47,0.004522687573559
+SourceData_S12.xlsx,e,291,a1e1,Allo N vs Ego N,hcDRQN,full,48,0.0048898730580372
+SourceData_S12.xlsx,e,292,a1e1,Allo N vs Ego N,hcDRQN,full,49,0.0047244220666092
+SourceData_S12.xlsx,e,293,a1e1,Allo N vs Ego N,hcDQN,full,0,0.0175903302533713
+SourceData_S12.xlsx,e,294,a1e1,Allo N vs Ego N,hcDQN,full,1,0.0147301115478467
+SourceData_S12.xlsx,e,295,a1e1,Allo N vs Ego N,hcDQN,full,2,0.0197452157672097
+SourceData_S12.xlsx,e,296,a1e1,Allo N vs Ego N,hcDQN,full,3,0.0195658473671798
+SourceData_S12.xlsx,e,297,a1e1,Allo N vs Ego N,hcDQN,full,4,0.0187458417553667
+SourceData_S12.xlsx,e,298,a1e1,Allo N vs Ego N,hcDQN,full,5,0.0177541273030416
+SourceData_S12.xlsx,e,299,a1e1,Allo N vs Ego N,hcDQN,full,6,0.0207093894564097
+SourceData_S12.xlsx,e,300,a1e1,Allo N vs Ego N,hcDQN,full,7,0.0160699569075249
+SourceData_S12.xlsx,e,301,a1e1,Allo N vs Ego N,hcDQN,full,8,0.0174441745972168
+SourceData_S12.xlsx,e,302,a1e1,Allo N vs Ego N,hcDQN,full,9,0.0165096515509575
+SourceData_S12.xlsx,e,303,a1e1,Allo N vs Ego N,hcDQN,full,10,0.0190278505835366
+SourceData_S12.xlsx,e,304,a1e1,Allo N vs Ego N,hcDQN,full,11,0.0178797160914708
+SourceData_S12.xlsx,e,305,a1e1,Allo N vs Ego N,hcDQN,full,12,0.02141207322365
+SourceData_S12.xlsx,e,306,a1e1,Allo N vs Ego N,hcDQN,full,13,0.018543436320918
+SourceData_S12.xlsx,e,307,a1e1,Allo N vs Ego N,hcDQN,full,14,0.01819178999449
+SourceData_S12.xlsx,e,308,a1e1,Allo N vs Ego N,hcDQN,full,15,0.0193038268439269
+SourceData_S12.xlsx,e,309,a1e1,Allo N vs Ego N,hcDQN,full,16,0.0175156807658038
+SourceData_S12.xlsx,e,310,a1e1,Allo N vs Ego N,hcDQN,full,17,0.017033716969014
+SourceData_S12.xlsx,e,311,a1e1,Allo N vs Ego N,hcDQN,full,18,0.0192521728579897
+SourceData_S12.xlsx,e,312,a1e1,Allo N vs Ego N,hcDQN,full,19,0.0178489166158217
+SourceData_S12.xlsx,e,313,a1e1,Allo N vs Ego N,hcDQN,full,20,0.0198564474426172
+SourceData_S12.xlsx,e,314,a1e1,Allo N vs Ego N,hcDQN,full,21,0.0189777961808214
+SourceData_S12.xlsx,e,315,a1e1,Allo N vs Ego N,hcDQN,full,22,0.0186785713373259
+SourceData_S12.xlsx,e,316,a1e1,Allo N vs Ego N,hcDQN,full,23,0.0186128354674649
+SourceData_S12.xlsx,e,317,a1e1,Allo N vs Ego N,hcDQN,full,24,0.0184007615151684
+SourceData_S12.xlsx,e,318,a1e1,Allo N vs Ego N,hcDQN,full,25,0.019077486069025
+SourceData_S12.xlsx,e,319,a1e1,Allo N vs Ego N,hcDQN,full,26,0.0179747029520908
+SourceData_S12.xlsx,e,320,a1e1,Allo N vs Ego N,hcDQN,full,27,0.015836324639763
+SourceData_S12.xlsx,e,321,a1e1,Allo N vs Ego N,hcDQN,full,28,0.0186256477270577
+SourceData_S12.xlsx,e,322,a1e1,Allo N vs Ego N,hcDQN,full,29,0.0178878632628843
+SourceData_S12.xlsx,e,323,a1e1,Allo N vs Ego N,hcDQN,full,30,0.016632193325826
+SourceData_S12.xlsx,e,324,a1e1,Allo N vs Ego N,hcDQN,full,31,0.0195888353244068
+SourceData_S12.xlsx,e,325,a1e1,Allo N vs Ego N,hcDQN,full,32,0.0179979713096712
+SourceData_S12.xlsx,e,326,a1e1,Allo N vs Ego N,hcDQN,full,33,0.0161274799544192
+SourceData_S12.xlsx,e,327,a1e1,Allo N vs Ego N,hcDQN,full,34,0.0184165818122285
+SourceData_S12.xlsx,e,328,a1e1,Allo N vs Ego N,hcDQN,full,35,0.0175943805683701
+SourceData_S12.xlsx,e,329,a1e1,Allo N vs Ego N,hcDQN,full,36,0.0161873461370712
+SourceData_S12.xlsx,e,330,a1e1,Allo N vs Ego N,hcDQN,full,37,0.0189468357859447
+SourceData_S12.xlsx,e,331,a1e1,Allo N vs Ego N,hcDQN,full,38,0.0170794178501757
+SourceData_S12.xlsx,e,332,a1e1,Allo N vs Ego N,hcDQN,full,39,0.0195034440627792
+SourceData_S12.xlsx,e,333,a1e1,Allo N vs Ego N,hcDQN,full,40,0.0172891745204798
+SourceData_S12.xlsx,e,334,a1e1,Allo N vs Ego N,hcDQN,full,41,0.0198579162311692
+SourceData_S12.xlsx,e,335,a1e1,Allo N vs Ego N,hcDQN,full,42,0.0191020081704642
+SourceData_S12.xlsx,e,336,a1e1,Allo N vs Ego N,hcDQN,full,43,0.0186678674691162
+SourceData_S12.xlsx,e,337,a1e1,Allo N vs Ego N,hcDQN,full,44,0.0174832880029466
+SourceData_S12.xlsx,e,338,a1e1,Allo N vs Ego N,hcDQN,full,45,0.0197589290580414
+SourceData_S12.xlsx,e,339,a1e1,Allo N vs Ego N,hcDQN,full,46,0.0192090752144786
+SourceData_S12.xlsx,e,340,a1e1,Allo N vs Ego N,hcDQN,full,47,0.0180224272243446
+SourceData_S12.xlsx,e,341,a1e1,Allo N vs Ego N,hcDQN,full,48,0.0193147030541128
+SourceData_S12.xlsx,e,342,a1e1,Allo N vs Ego N,hcDQN,full,49,0.017113644650455
+SourceData_S12.xlsx,e,343,a1e2,Allo N vs Ego S,Animal,animal,0,0.0007713769500969865
+SourceData_S12.xlsx,e,344,a1e2,Allo N vs Ego S,Animal,animal,1,0.000493602118641051
+SourceData_S12.xlsx,e,345,a1e2,Allo N vs Ego S,Animal,animal,2,0.009286158122312546
+SourceData_S12.xlsx,e,346,a1e2,Allo N vs Ego S,Animal,animal,3,0.02740330061562394
+SourceData_S12.xlsx,e,347,a1e2,Allo N vs Ego S,Animal,animal,4,0.003567942897883124
+SourceData_S12.xlsx,e,348,a1e2,Allo N vs Ego S,Animal,animal,5,0.002204657323673249
+SourceData_S12.xlsx,e,349,a1e2,Allo N vs Ego S,Animal,animal,6,1.391051214345994E-19
+SourceData_S12.xlsx,e,350,a1e2,Allo N vs Ego S,hcDRQN,full,0,0.0012560580874678
+SourceData_S12.xlsx,e,351,a1e2,Allo N vs Ego S,hcDRQN,full,1,0.0013757676082627
+SourceData_S12.xlsx,e,352,a1e2,Allo N vs Ego S,hcDRQN,full,2,0.0013926174489234
+SourceData_S12.xlsx,e,353,a1e2,Allo N vs Ego S,hcDRQN,full,3,0.001428684971378
+SourceData_S12.xlsx,e,354,a1e2,Allo N vs Ego S,hcDRQN,full,4,0.0013920038433366
+SourceData_S12.xlsx,e,355,a1e2,Allo N vs Ego S,hcDRQN,full,5,0.0015108507981137
+SourceData_S12.xlsx,e,356,a1e2,Allo N vs Ego S,hcDRQN,full,6,0.0012549726144151
+SourceData_S12.xlsx,e,357,a1e2,Allo N vs Ego S,hcDRQN,full,7,0.0014428798542554
+SourceData_S12.xlsx,e,358,a1e2,Allo N vs Ego S,hcDRQN,full,8,0.001408238352652
+SourceData_S12.xlsx,e,359,a1e2,Allo N vs Ego S,hcDRQN,full,9,0.001522526323076
+SourceData_S12.xlsx,e,360,a1e2,Allo N vs Ego S,hcDRQN,full,10,0.0013980559511282
+SourceData_S12.xlsx,e,361,a1e2,Allo N vs Ego S,hcDRQN,full,11,0.0014174031553449
+SourceData_S12.xlsx,e,362,a1e2,Allo N vs Ego S,hcDRQN,full,12,0.0015634747427493
+SourceData_S12.xlsx,e,363,a1e2,Allo N vs Ego S,hcDRQN,full,13,0.0014659245749136
+SourceData_S12.xlsx,e,364,a1e2,Allo N vs Ego S,hcDRQN,full,14,0.0014469466103862
+SourceData_S12.xlsx,e,365,a1e2,Allo N vs Ego S,hcDRQN,full,15,0.0013459901640445
+SourceData_S12.xlsx,e,366,a1e2,Allo N vs Ego S,hcDRQN,full,16,0.0013994746414454
+SourceData_S12.xlsx,e,367,a1e2,Allo N vs Ego S,hcDRQN,full,17,0.0012183875845096
+SourceData_S12.xlsx,e,368,a1e2,Allo N vs Ego S,hcDRQN,full,18,0.001300136977383
+SourceData_S12.xlsx,e,369,a1e2,Allo N vs Ego S,hcDRQN,full,19,0.0014508322299095
+SourceData_S12.xlsx,e,370,a1e2,Allo N vs Ego S,hcDRQN,full,20,0.0012055739686613
+SourceData_S12.xlsx,e,371,a1e2,Allo N vs Ego S,hcDRQN,full,21,0.0013948186819359
+SourceData_S12.xlsx,e,372,a1e2,Allo N vs Ego S,hcDRQN,full,22,0.0013872311758186
+SourceData_S12.xlsx,e,373,a1e2,Allo N vs Ego S,hcDRQN,full,23,0.0014247619292116
+SourceData_S12.xlsx,e,374,a1e2,Allo N vs Ego S,hcDRQN,full,24,0.0012139513084525
+SourceData_S12.xlsx,e,375,a1e2,Allo N vs Ego S,hcDRQN,full,25,0.0011801306380691
+SourceData_S12.xlsx,e,376,a1e2,Allo N vs Ego S,hcDRQN,full,26,0.0014975928377629
+SourceData_S12.xlsx,e,377,a1e2,Allo N vs Ego S,hcDRQN,full,27,0.0013966208772244
+SourceData_S12.xlsx,e,378,a1e2,Allo N vs Ego S,hcDRQN,full,28,0.0014268911962983
+SourceData_S12.xlsx,e,379,a1e2,Allo N vs Ego S,hcDRQN,full,29,0.0015488519741051
+SourceData_S12.xlsx,e,380,a1e2,Allo N vs Ego S,hcDRQN,full,30,0.001403001438629
+SourceData_S12.xlsx,e,381,a1e2,Allo N vs Ego S,hcDRQN,full,31,0.0011868744977494
+SourceData_S12.xlsx,e,382,a1e2,Allo N vs Ego S,hcDRQN,full,32,0.0013538796284342
+SourceData_S12.xlsx,e,383,a1e2,Allo N vs Ego S,hcDRQN,full,33,0.0014681569616888
+SourceData_S12.xlsx,e,384,a1e2,Allo N vs Ego S,hcDRQN,full,34,0.0013424239758773
+SourceData_S12.xlsx,e,385,a1e2,Allo N vs Ego S,hcDRQN,full,35,0.0013548113121719
+SourceData_S12.xlsx,e,386,a1e2,Allo N vs Ego S,hcDRQN,full,36,0.001324617489032
+SourceData_S12.xlsx,e,387,a1e2,Allo N vs Ego S,hcDRQN,full,37,0.0015338143837028
+SourceData_S12.xlsx,e,388,a1e2,Allo N vs Ego S,hcDRQN,full,38,0.001511112493865
+SourceData_S12.xlsx,e,389,a1e2,Allo N vs Ego S,hcDRQN,full,39,0.0012024772258693
+SourceData_S12.xlsx,e,390,a1e2,Allo N vs Ego S,hcDRQN,full,40,0.0015779307620524
+SourceData_S12.xlsx,e,391,a1e2,Allo N vs Ego S,hcDRQN,full,41,0.001307177109568
+SourceData_S12.xlsx,e,392,a1e2,Allo N vs Ego S,hcDRQN,full,42,0.0015904003116662
+SourceData_S12.xlsx,e,393,a1e2,Allo N vs Ego S,hcDRQN,full,43,0.0012526040320458
+SourceData_S12.xlsx,e,394,a1e2,Allo N vs Ego S,hcDRQN,full,44,0.0014967896551273
+SourceData_S12.xlsx,e,395,a1e2,Allo N vs Ego S,hcDRQN,full,45,0.0013281684913384
+SourceData_S12.xlsx,e,396,a1e2,Allo N vs Ego S,hcDRQN,full,46,0.0013696866465008
+SourceData_S12.xlsx,e,397,a1e2,Allo N vs Ego S,hcDRQN,full,47,0.0014747277231134
+SourceData_S12.xlsx,e,398,a1e2,Allo N vs Ego S,hcDRQN,full,48,0.0013106572121833
+SourceData_S12.xlsx,e,399,a1e2,Allo N vs Ego S,hcDRQN,full,49,0.0014173029664477
+SourceData_S12.xlsx,e,400,a1e2,Allo N vs Ego S,hcDQN,full,0,0.0203340805206028
+SourceData_S12.xlsx,e,401,a1e2,Allo N vs Ego S,hcDQN,full,1,0.0214392650693928
+SourceData_S12.xlsx,e,402,a1e2,Allo N vs Ego S,hcDQN,full,2,0.0216585897222682
+SourceData_S12.xlsx,e,403,a1e2,Allo N vs Ego S,hcDQN,full,3,0.0222992867825801
+SourceData_S12.xlsx,e,404,a1e2,Allo N vs Ego S,hcDQN,full,4,0.0203295862002757
+SourceData_S12.xlsx,e,405,a1e2,Allo N vs Ego S,hcDQN,full,5,0.0204607018712371
+SourceData_S12.xlsx,e,406,a1e2,Allo N vs Ego S,hcDQN,full,6,0.0192385794853524
+SourceData_S12.xlsx,e,407,a1e2,Allo N vs Ego S,hcDQN,full,7,0.018990622579215
+SourceData_S12.xlsx,e,408,a1e2,Allo N vs Ego S,hcDQN,full,8,0.0182974913605995
+SourceData_S12.xlsx,e,409,a1e2,Allo N vs Ego S,hcDQN,full,9,0.0196666348774367
+SourceData_S12.xlsx,e,410,a1e2,Allo N vs Ego S,hcDQN,full,10,0.0201451793656805
+SourceData_S12.xlsx,e,411,a1e2,Allo N vs Ego S,hcDQN,full,11,0.0199748810812386
+SourceData_S12.xlsx,e,412,a1e2,Allo N vs Ego S,hcDQN,full,12,0.0206665329189297
+SourceData_S12.xlsx,e,413,a1e2,Allo N vs Ego S,hcDQN,full,13,0.0182536917020081
+SourceData_S12.xlsx,e,414,a1e2,Allo N vs Ego S,hcDQN,full,14,0.0221162023716001
+SourceData_S12.xlsx,e,415,a1e2,Allo N vs Ego S,hcDQN,full,15,0.0203336364946473
+SourceData_S12.xlsx,e,416,a1e2,Allo N vs Ego S,hcDQN,full,16,0.0213166391062463
+SourceData_S12.xlsx,e,417,a1e2,Allo N vs Ego S,hcDQN,full,17,0.0203813281393465
+SourceData_S12.xlsx,e,418,a1e2,Allo N vs Ego S,hcDQN,full,18,0.0188535277005697
+SourceData_S12.xlsx,e,419,a1e2,Allo N vs Ego S,hcDQN,full,19,0.0195421089205085
+SourceData_S12.xlsx,e,420,a1e2,Allo N vs Ego S,hcDQN,full,20,0.0158251351916954
+SourceData_S12.xlsx,e,421,a1e2,Allo N vs Ego S,hcDQN,full,21,0.020217019094914
+SourceData_S12.xlsx,e,422,a1e2,Allo N vs Ego S,hcDQN,full,22,0.019862933420867
+SourceData_S12.xlsx,e,423,a1e2,Allo N vs Ego S,hcDQN,full,23,0.0214664612411713
+SourceData_S12.xlsx,e,424,a1e2,Allo N vs Ego S,hcDQN,full,24,0.017753790845744
+SourceData_S12.xlsx,e,425,a1e2,Allo N vs Ego S,hcDQN,full,25,0.0198513298914819
+SourceData_S12.xlsx,e,426,a1e2,Allo N vs Ego S,hcDQN,full,26,0.0195676910883383
+SourceData_S12.xlsx,e,427,a1e2,Allo N vs Ego S,hcDQN,full,27,0.0183699978578609
+SourceData_S12.xlsx,e,428,a1e2,Allo N vs Ego S,hcDQN,full,28,0.0181136824143344
+SourceData_S12.xlsx,e,429,a1e2,Allo N vs Ego S,hcDQN,full,29,0.0184796422407737
+SourceData_S12.xlsx,e,430,a1e2,Allo N vs Ego S,hcDQN,full,30,0.0211799406872375
+SourceData_S12.xlsx,e,431,a1e2,Allo N vs Ego S,hcDQN,full,31,0.0211817005458289
+SourceData_S12.xlsx,e,432,a1e2,Allo N vs Ego S,hcDQN,full,32,0.0181489631845999
+SourceData_S12.xlsx,e,433,a1e2,Allo N vs Ego S,hcDQN,full,33,0.0197411037172562
+SourceData_S12.xlsx,e,434,a1e2,Allo N vs Ego S,hcDQN,full,34,0.0205415665469442
+SourceData_S12.xlsx,e,435,a1e2,Allo N vs Ego S,hcDQN,full,35,0.0203568340185471
+SourceData_S12.xlsx,e,436,a1e2,Allo N vs Ego S,hcDQN,full,36,0.0180507606385556
+SourceData_S12.xlsx,e,437,a1e2,Allo N vs Ego S,hcDQN,full,37,0.0191972126835164
+SourceData_S12.xlsx,e,438,a1e2,Allo N vs Ego S,hcDQN,full,38,0.01815422826101
+SourceData_S12.xlsx,e,439,a1e2,Allo N vs Ego S,hcDQN,full,39,0.0212206108035536
+SourceData_S12.xlsx,e,440,a1e2,Allo N vs Ego S,hcDQN,full,40,0.0231950013333327
+SourceData_S12.xlsx,e,441,a1e2,Allo N vs Ego S,hcDQN,full,41,0.0198872367644279
+SourceData_S12.xlsx,e,442,a1e2,Allo N vs Ego S,hcDQN,full,42,0.017266447515879
+SourceData_S12.xlsx,e,443,a1e2,Allo N vs Ego S,hcDQN,full,43,0.0209732038503942
+SourceData_S12.xlsx,e,444,a1e2,Allo N vs Ego S,hcDQN,full,44,0.0218964062860601
+SourceData_S12.xlsx,e,445,a1e2,Allo N vs Ego S,hcDQN,full,45,0.0217986633217992
+SourceData_S12.xlsx,e,446,a1e2,Allo N vs Ego S,hcDQN,full,46,0.020155480824224
+SourceData_S12.xlsx,e,447,a1e2,Allo N vs Ego S,hcDQN,full,47,0.0206121279543679
+SourceData_S12.xlsx,e,448,a1e2,Allo N vs Ego S,hcDQN,full,48,0.020068213058841
+SourceData_S12.xlsx,e,449,a1e2,Allo N vs Ego S,hcDQN,full,49,0.0208506470673281
+SourceData_S12.xlsx,e,450,a2e1,Allo S vs Ego N,Animal,animal,0,2.804949987545448E-05
+SourceData_S12.xlsx,e,451,a2e1,Allo S vs Ego N,Animal,animal,1,1.166451296761525E-05
+SourceData_S12.xlsx,e,452,a2e1,Allo S vs Ego N,Animal,animal,2,0.01342804509515519
+SourceData_S12.xlsx,e,453,a2e1,Allo S vs Ego N,Animal,animal,3,0.00912549968665423
+SourceData_S12.xlsx,e,454,a2e1,Allo S vs Ego N,Animal,animal,4,0.006134104557008147
+SourceData_S12.xlsx,e,455,a2e1,Allo S vs Ego N,Animal,animal,5,0.0006427741156032632
+SourceData_S12.xlsx,e,456,a2e1,Allo S vs Ego N,Animal,animal,6,1.993431686929873E-19
+SourceData_S12.xlsx,e,457,a2e1,Allo S vs Ego N,hcDRQN,full,0,0.0059043517652148
+SourceData_S12.xlsx,e,458,a2e1,Allo S vs Ego N,hcDRQN,full,1,0.0053174009262326
+SourceData_S12.xlsx,e,459,a2e1,Allo S vs Ego N,hcDRQN,full,2,0.0053752547043203
+SourceData_S12.xlsx,e,460,a2e1,Allo S vs Ego N,hcDRQN,full,3,0.005460038660946
+SourceData_S12.xlsx,e,461,a2e1,Allo S vs Ego N,hcDRQN,full,4,0.0054986044344804
+SourceData_S12.xlsx,e,462,a2e1,Allo S vs Ego N,hcDRQN,full,5,0.0056447472999693
+SourceData_S12.xlsx,e,463,a2e1,Allo S vs Ego N,hcDRQN,full,6,0.0059657290479004
+SourceData_S12.xlsx,e,464,a2e1,Allo S vs Ego N,hcDRQN,full,7,0.0051259077333316
+SourceData_S12.xlsx,e,465,a2e1,Allo S vs Ego N,hcDRQN,full,8,0.0058964189709255
+SourceData_S12.xlsx,e,466,a2e1,Allo S vs Ego N,hcDRQN,full,9,0.0055101317265029
+SourceData_S12.xlsx,e,467,a2e1,Allo S vs Ego N,hcDRQN,full,10,0.0045858582965722
+SourceData_S12.xlsx,e,468,a2e1,Allo S vs Ego N,hcDRQN,full,11,0.0054402865518514
+SourceData_S12.xlsx,e,469,a2e1,Allo S vs Ego N,hcDRQN,full,12,0.0054838572226837
+SourceData_S12.xlsx,e,470,a2e1,Allo S vs Ego N,hcDRQN,full,13,0.0057681909229595
+SourceData_S12.xlsx,e,471,a2e1,Allo S vs Ego N,hcDRQN,full,14,0.0057825095749208
+SourceData_S12.xlsx,e,472,a2e1,Allo S vs Ego N,hcDRQN,full,15,0.0055761494898975
+SourceData_S12.xlsx,e,473,a2e1,Allo S vs Ego N,hcDRQN,full,16,0.0052963237374272
+SourceData_S12.xlsx,e,474,a2e1,Allo S vs Ego N,hcDRQN,full,17,0.0059082830925428
+SourceData_S12.xlsx,e,475,a2e1,Allo S vs Ego N,hcDRQN,full,18,0.0053438734724739
+SourceData_S12.xlsx,e,476,a2e1,Allo S vs Ego N,hcDRQN,full,19,0.0051668118900775
+SourceData_S12.xlsx,e,477,a2e1,Allo S vs Ego N,hcDRQN,full,20,0.0053562143433806
+SourceData_S12.xlsx,e,478,a2e1,Allo S vs Ego N,hcDRQN,full,21,0.0053918430010016
+SourceData_S12.xlsx,e,479,a2e1,Allo S vs Ego N,hcDRQN,full,22,0.0055388382896258
+SourceData_S12.xlsx,e,480,a2e1,Allo S vs Ego N,hcDRQN,full,23,0.0054232340851245
+SourceData_S12.xlsx,e,481,a2e1,Allo S vs Ego N,hcDRQN,full,24,0.0054521774440723
+SourceData_S12.xlsx,e,482,a2e1,Allo S vs Ego N,hcDRQN,full,25,0.0058351672677454
+SourceData_S12.xlsx,e,483,a2e1,Allo S vs Ego N,hcDRQN,full,26,0.0058541703279045
+SourceData_S12.xlsx,e,484,a2e1,Allo S vs Ego N,hcDRQN,full,27,0.0057628728076928
+SourceData_S12.xlsx,e,485,a2e1,Allo S vs Ego N,hcDRQN,full,28,0.0054711976666673
+SourceData_S12.xlsx,e,486,a2e1,Allo S vs Ego N,hcDRQN,full,29,0.0053472923301573
+SourceData_S12.xlsx,e,487,a2e1,Allo S vs Ego N,hcDRQN,full,30,0.0054980938701307
+SourceData_S12.xlsx,e,488,a2e1,Allo S vs Ego N,hcDRQN,full,31,0.0055275555113937
+SourceData_S12.xlsx,e,489,a2e1,Allo S vs Ego N,hcDRQN,full,32,0.005869734583784
+SourceData_S12.xlsx,e,490,a2e1,Allo S vs Ego N,hcDRQN,full,33,0.0054813184710761
+SourceData_S12.xlsx,e,491,a2e1,Allo S vs Ego N,hcDRQN,full,34,0.0051611758179865
+SourceData_S12.xlsx,e,492,a2e1,Allo S vs Ego N,hcDRQN,full,35,0.0052884178698186
+SourceData_S12.xlsx,e,493,a2e1,Allo S vs Ego N,hcDRQN,full,36,0.0061892653504253
+SourceData_S12.xlsx,e,494,a2e1,Allo S vs Ego N,hcDRQN,full,37,0.0052553870294923
+SourceData_S12.xlsx,e,495,a2e1,Allo S vs Ego N,hcDRQN,full,38,0.005140719479415
+SourceData_S12.xlsx,e,496,a2e1,Allo S vs Ego N,hcDRQN,full,39,0.0054773529176927
+SourceData_S12.xlsx,e,497,a2e1,Allo S vs Ego N,hcDRQN,full,40,0.0061881848179283
+SourceData_S12.xlsx,e,498,a2e1,Allo S vs Ego N,hcDRQN,full,41,0.0056117498107272
+SourceData_S12.xlsx,e,499,a2e1,Allo S vs Ego N,hcDRQN,full,42,0.005679693711057
+SourceData_S12.xlsx,e,500,a2e1,Allo S vs Ego N,hcDRQN,full,43,0.0050324132299508
+SourceData_S12.xlsx,e,501,a2e1,Allo S vs Ego N,hcDRQN,full,44,0.0050593321617981
+SourceData_S12.xlsx,e,502,a2e1,Allo S vs Ego N,hcDRQN,full,45,0.0055775328461221
+SourceData_S12.xlsx,e,503,a2e1,Allo S vs Ego N,hcDRQN,full,46,0.0054198896100485
+SourceData_S12.xlsx,e,504,a2e1,Allo S vs Ego N,hcDRQN,full,47,0.0057132876474408
+SourceData_S12.xlsx,e,505,a2e1,Allo S vs Ego N,hcDRQN,full,48,0.0051965826638876
+SourceData_S12.xlsx,e,506,a2e1,Allo S vs Ego N,hcDRQN,full,49,0.0059430092285655
+SourceData_S12.xlsx,e,507,a2e1,Allo S vs Ego N,hcDQN,full,0,0.0004311080832084
+SourceData_S12.xlsx,e,508,a2e1,Allo S vs Ego N,hcDQN,full,1,0.0003953615433568
+SourceData_S12.xlsx,e,509,a2e1,Allo S vs Ego N,hcDQN,full,2,0.0004174176621108
+SourceData_S12.xlsx,e,510,a2e1,Allo S vs Ego N,hcDQN,full,3,0.00041096392613
+SourceData_S12.xlsx,e,511,a2e1,Allo S vs Ego N,hcDQN,full,4,0.0004321558791942
+SourceData_S12.xlsx,e,512,a2e1,Allo S vs Ego N,hcDQN,full,5,0.0004171800212408
+SourceData_S12.xlsx,e,513,a2e1,Allo S vs Ego N,hcDQN,full,6,0.0004261329981564
+SourceData_S12.xlsx,e,514,a2e1,Allo S vs Ego N,hcDQN,full,7,0.0004134618364529
+SourceData_S12.xlsx,e,515,a2e1,Allo S vs Ego N,hcDQN,full,8,0.0004182675367081
+SourceData_S12.xlsx,e,516,a2e1,Allo S vs Ego N,hcDQN,full,9,0.0004406509781739
+SourceData_S12.xlsx,e,517,a2e1,Allo S vs Ego N,hcDQN,full,10,0.0004399560083687
+SourceData_S12.xlsx,e,518,a2e1,Allo S vs Ego N,hcDQN,full,11,0.0003935211707208
+SourceData_S12.xlsx,e,519,a2e1,Allo S vs Ego N,hcDQN,full,12,0.0004190928307551
+SourceData_S12.xlsx,e,520,a2e1,Allo S vs Ego N,hcDQN,full,13,0.0004173702974009
+SourceData_S12.xlsx,e,521,a2e1,Allo S vs Ego N,hcDQN,full,14,0.0004011846177874
+SourceData_S12.xlsx,e,522,a2e1,Allo S vs Ego N,hcDQN,full,15,0.0004049480807145
+SourceData_S12.xlsx,e,523,a2e1,Allo S vs Ego N,hcDQN,full,16,0.0004166767393274
+SourceData_S12.xlsx,e,524,a2e1,Allo S vs Ego N,hcDQN,full,17,0.0004261668553612
+SourceData_S12.xlsx,e,525,a2e1,Allo S vs Ego N,hcDQN,full,18,0.0004208389317918
+SourceData_S12.xlsx,e,526,a2e1,Allo S vs Ego N,hcDQN,full,19,0.0004092468528956
+SourceData_S12.xlsx,e,527,a2e1,Allo S vs Ego N,hcDQN,full,20,0.0004013399352849
+SourceData_S12.xlsx,e,528,a2e1,Allo S vs Ego N,hcDQN,full,21,0.0003886367315751
+SourceData_S12.xlsx,e,529,a2e1,Allo S vs Ego N,hcDQN,full,22,0.0004333547136275
+SourceData_S12.xlsx,e,530,a2e1,Allo S vs Ego N,hcDQN,full,23,0.0004075482352873
+SourceData_S12.xlsx,e,531,a2e1,Allo S vs Ego N,hcDQN,full,24,0.0004038228432657
+SourceData_S12.xlsx,e,532,a2e1,Allo S vs Ego N,hcDQN,full,25,0.0004185560070918
+SourceData_S12.xlsx,e,533,a2e1,Allo S vs Ego N,hcDQN,full,26,0.0004133433718447
+SourceData_S12.xlsx,e,534,a2e1,Allo S vs Ego N,hcDQN,full,27,0.0004141955306665
+SourceData_S12.xlsx,e,535,a2e1,Allo S vs Ego N,hcDQN,full,28,0.000422488872143
+SourceData_S12.xlsx,e,536,a2e1,Allo S vs Ego N,hcDQN,full,29,0.0004084162832715
+SourceData_S12.xlsx,e,537,a2e1,Allo S vs Ego N,hcDQN,full,30,0.0004013827050065
+SourceData_S12.xlsx,e,538,a2e1,Allo S vs Ego N,hcDQN,full,31,0.0004126462085859
+SourceData_S12.xlsx,e,539,a2e1,Allo S vs Ego N,hcDQN,full,32,0.0004152077763305
+SourceData_S12.xlsx,e,540,a2e1,Allo S vs Ego N,hcDQN,full,33,0.0004010043217693
+SourceData_S12.xlsx,e,541,a2e1,Allo S vs Ego N,hcDQN,full,34,0.0004007988089425
+SourceData_S12.xlsx,e,542,a2e1,Allo S vs Ego N,hcDQN,full,35,0.0004015095712931
+SourceData_S12.xlsx,e,543,a2e1,Allo S vs Ego N,hcDQN,full,36,0.0004244415272739
+SourceData_S12.xlsx,e,544,a2e1,Allo S vs Ego N,hcDQN,full,37,0.0004314396322384
+SourceData_S12.xlsx,e,545,a2e1,Allo S vs Ego N,hcDQN,full,38,0.0004300743076374
+SourceData_S12.xlsx,e,546,a2e1,Allo S vs Ego N,hcDQN,full,39,0.000403162010016
+SourceData_S12.xlsx,e,547,a2e1,Allo S vs Ego N,hcDQN,full,40,0.0004058626106891
+SourceData_S12.xlsx,e,548,a2e1,Allo S vs Ego N,hcDQN,full,41,0.0003986808294722
+SourceData_S12.xlsx,e,549,a2e1,Allo S vs Ego N,hcDQN,full,42,0.000437005657976
+SourceData_S12.xlsx,e,550,a2e1,Allo S vs Ego N,hcDQN,full,43,0.0004084407792805
+SourceData_S12.xlsx,e,551,a2e1,Allo S vs Ego N,hcDQN,full,44,0.0004139384287235
+SourceData_S12.xlsx,e,552,a2e1,Allo S vs Ego N,hcDQN,full,45,0.000408542868303
+SourceData_S12.xlsx,e,553,a2e1,Allo S vs Ego N,hcDQN,full,46,0.0004164619458803
+SourceData_S12.xlsx,e,554,a2e1,Allo S vs Ego N,hcDQN,full,47,0.000401494357206
+SourceData_S12.xlsx,e,555,a2e1,Allo S vs Ego N,hcDQN,full,48,0.0004067651024393
+SourceData_S12.xlsx,e,556,a2e1,Allo S vs Ego N,hcDQN,full,49,0.0004031744622852
+SourceData_S12.xlsx,e,557,a2e2,Allo S vs Ego S,Animal,animal,0,0.0008057331907273684
+SourceData_S12.xlsx,e,558,a2e2,Allo S vs Ego S,Animal,animal,1,0.003231639679401651
+SourceData_S12.xlsx,e,559,a2e2,Allo S vs Ego S,Animal,animal,2,0.0002391068186396786
+SourceData_S12.xlsx,e,560,a2e2,Allo S vs Ego S,Animal,animal,3,0.005454045001199921
+SourceData_S12.xlsx,e,561,a2e2,Allo S vs Ego S,Animal,animal,4,0.001030047375071147
+SourceData_S12.xlsx,e,562,a2e2,Allo S vs Ego S,Animal,animal,5,0.001702815330232058
+SourceData_S12.xlsx,e,563,a2e2,Allo S vs Ego S,Animal,animal,6,9.197664455805742E-20
+SourceData_S12.xlsx,e,564,a2e2,Allo S vs Ego S,hcDRQN,full,0,0.0006392221261642
+SourceData_S12.xlsx,e,565,a2e2,Allo S vs Ego S,hcDRQN,full,1,0.0007284032308370999
+SourceData_S12.xlsx,e,566,a2e2,Allo S vs Ego S,hcDRQN,full,2,0.0007448649039178
+SourceData_S12.xlsx,e,567,a2e2,Allo S vs Ego S,hcDRQN,full,3,0.000752761750184
+SourceData_S12.xlsx,e,568,a2e2,Allo S vs Ego S,hcDRQN,full,4,0.0007728163004998
+SourceData_S12.xlsx,e,569,a2e2,Allo S vs Ego S,hcDRQN,full,5,0.0007520726593852999
+SourceData_S12.xlsx,e,570,a2e2,Allo S vs Ego S,hcDRQN,full,6,0.0007172803646887
+SourceData_S12.xlsx,e,571,a2e2,Allo S vs Ego S,hcDRQN,full,7,0.0007382250551242
+SourceData_S12.xlsx,e,572,a2e2,Allo S vs Ego S,hcDRQN,full,8,0.0007016588506581
+SourceData_S12.xlsx,e,573,a2e2,Allo S vs Ego S,hcDRQN,full,9,0.0007467252000137
+SourceData_S12.xlsx,e,574,a2e2,Allo S vs Ego S,hcDRQN,full,10,0.00070995952251
+SourceData_S12.xlsx,e,575,a2e2,Allo S vs Ego S,hcDRQN,full,11,0.0006405868658001
+SourceData_S12.xlsx,e,576,a2e2,Allo S vs Ego S,hcDRQN,full,12,0.0007186662859601
+SourceData_S12.xlsx,e,577,a2e2,Allo S vs Ego S,hcDRQN,full,13,0.0007218240804072
+SourceData_S12.xlsx,e,578,a2e2,Allo S vs Ego S,hcDRQN,full,14,0.0006797357032845
+SourceData_S12.xlsx,e,579,a2e2,Allo S vs Ego S,hcDRQN,full,15,0.0007358827998779
+SourceData_S12.xlsx,e,580,a2e2,Allo S vs Ego S,hcDRQN,full,16,0.0007601497684854
+SourceData_S12.xlsx,e,581,a2e2,Allo S vs Ego S,hcDRQN,full,17,0.0006803825425959
+SourceData_S12.xlsx,e,582,a2e2,Allo S vs Ego S,hcDRQN,full,18,0.0007454758672517
+SourceData_S12.xlsx,e,583,a2e2,Allo S vs Ego S,hcDRQN,full,19,0.0007492691631535
+SourceData_S12.xlsx,e,584,a2e2,Allo S vs Ego S,hcDRQN,full,20,0.0006873858334061999
+SourceData_S12.xlsx,e,585,a2e2,Allo S vs Ego S,hcDRQN,full,21,0.0007046558180163999
+SourceData_S12.xlsx,e,586,a2e2,Allo S vs Ego S,hcDRQN,full,22,0.0006825238804388
+SourceData_S12.xlsx,e,587,a2e2,Allo S vs Ego S,hcDRQN,full,23,0.0007000387831712
+SourceData_S12.xlsx,e,588,a2e2,Allo S vs Ego S,hcDRQN,full,24,0.0007180379482312
+SourceData_S12.xlsx,e,589,a2e2,Allo S vs Ego S,hcDRQN,full,25,0.0007594425247684
+SourceData_S12.xlsx,e,590,a2e2,Allo S vs Ego S,hcDRQN,full,26,0.0006979893042119
+SourceData_S12.xlsx,e,591,a2e2,Allo S vs Ego S,hcDRQN,full,27,0.0006668137084254
+SourceData_S12.xlsx,e,592,a2e2,Allo S vs Ego S,hcDRQN,full,28,0.0006126919274183999
+SourceData_S12.xlsx,e,593,a2e2,Allo S vs Ego S,hcDRQN,full,29,0.0006969496431352
+SourceData_S12.xlsx,e,594,a2e2,Allo S vs Ego S,hcDRQN,full,30,0.0006750257544808
+SourceData_S12.xlsx,e,595,a2e2,Allo S vs Ego S,hcDRQN,full,31,0.0007260579982563
+SourceData_S12.xlsx,e,596,a2e2,Allo S vs Ego S,hcDRQN,full,32,0.0007275501937564
+SourceData_S12.xlsx,e,597,a2e2,Allo S vs Ego S,hcDRQN,full,33,0.0006657150943846
+SourceData_S12.xlsx,e,598,a2e2,Allo S vs Ego S,hcDRQN,full,34,0.0007320738478753
+SourceData_S12.xlsx,e,599,a2e2,Allo S vs Ego S,hcDRQN,full,35,0.0007125370212988
+SourceData_S12.xlsx,e,600,a2e2,Allo S vs Ego S,hcDRQN,full,36,0.0007111208304213
+SourceData_S12.xlsx,e,601,a2e2,Allo S vs Ego S,hcDRQN,full,37,0.0007020177940185
+SourceData_S12.xlsx,e,602,a2e2,Allo S vs Ego S,hcDRQN,full,38,0.0007524360037775
+SourceData_S12.xlsx,e,603,a2e2,Allo S vs Ego S,hcDRQN,full,39,0.0007399817407594
+SourceData_S12.xlsx,e,604,a2e2,Allo S vs Ego S,hcDRQN,full,40,0.0007261137929179
+SourceData_S12.xlsx,e,605,a2e2,Allo S vs Ego S,hcDRQN,full,41,0.0007589219043836999
+SourceData_S12.xlsx,e,606,a2e2,Allo S vs Ego S,hcDRQN,full,42,0.0007209225546379
+SourceData_S12.xlsx,e,607,a2e2,Allo S vs Ego S,hcDRQN,full,43,0.0007244616057321
+SourceData_S12.xlsx,e,608,a2e2,Allo S vs Ego S,hcDRQN,full,44,0.0007379639256672
+SourceData_S12.xlsx,e,609,a2e2,Allo S vs Ego S,hcDRQN,full,45,0.0007105346302242001
+SourceData_S12.xlsx,e,610,a2e2,Allo S vs Ego S,hcDRQN,full,46,0.0006788194891197
+SourceData_S12.xlsx,e,611,a2e2,Allo S vs Ego S,hcDRQN,full,47,0.0007797400943287
+SourceData_S12.xlsx,e,612,a2e2,Allo S vs Ego S,hcDRQN,full,48,0.0007518439249506
+SourceData_S12.xlsx,e,613,a2e2,Allo S vs Ego S,hcDRQN,full,49,0.0006755025707871
+SourceData_S12.xlsx,e,614,a2e2,Allo S vs Ego S,hcDQN,full,0,0.0010208459905854
+SourceData_S12.xlsx,e,615,a2e2,Allo S vs Ego S,hcDQN,full,1,0.0010151041162379
+SourceData_S12.xlsx,e,616,a2e2,Allo S vs Ego S,hcDQN,full,2,0.0009832027335593
+SourceData_S12.xlsx,e,617,a2e2,Allo S vs Ego S,hcDQN,full,3,0.0011145471745311
+SourceData_S12.xlsx,e,618,a2e2,Allo S vs Ego S,hcDQN,full,4,0.0011939536694616
+SourceData_S12.xlsx,e,619,a2e2,Allo S vs Ego S,hcDQN,full,5,0.0011162926428409
+SourceData_S12.xlsx,e,620,a2e2,Allo S vs Ego S,hcDQN,full,6,0.0011979266292316
+SourceData_S12.xlsx,e,621,a2e2,Allo S vs Ego S,hcDQN,full,7,0.0010601941562159
+SourceData_S12.xlsx,e,622,a2e2,Allo S vs Ego S,hcDQN,full,8,0.0011076428163049
+SourceData_S12.xlsx,e,623,a2e2,Allo S vs Ego S,hcDQN,full,9,0.0010247883821615
+SourceData_S12.xlsx,e,624,a2e2,Allo S vs Ego S,hcDQN,full,10,0.0010908246663331
+SourceData_S12.xlsx,e,625,a2e2,Allo S vs Ego S,hcDQN,full,11,0.0011641392024945
+SourceData_S12.xlsx,e,626,a2e2,Allo S vs Ego S,hcDQN,full,12,0.0011390269844923
+SourceData_S12.xlsx,e,627,a2e2,Allo S vs Ego S,hcDQN,full,13,0.0011603956202932
+SourceData_S12.xlsx,e,628,a2e2,Allo S vs Ego S,hcDQN,full,14,0.0010609297555979
+SourceData_S12.xlsx,e,629,a2e2,Allo S vs Ego S,hcDQN,full,15,0.0011528951086041
+SourceData_S12.xlsx,e,630,a2e2,Allo S vs Ego S,hcDQN,full,16,0.0011903371122751
+SourceData_S12.xlsx,e,631,a2e2,Allo S vs Ego S,hcDQN,full,17,0.0011285807716031
+SourceData_S12.xlsx,e,632,a2e2,Allo S vs Ego S,hcDQN,full,18,0.0009925053839836
+SourceData_S12.xlsx,e,633,a2e2,Allo S vs Ego S,hcDQN,full,19,0.0011089927248399
+SourceData_S12.xlsx,e,634,a2e2,Allo S vs Ego S,hcDQN,full,20,0.0011063419935449
+SourceData_S12.xlsx,e,635,a2e2,Allo S vs Ego S,hcDQN,full,21,0.0010425170820897
+SourceData_S12.xlsx,e,636,a2e2,Allo S vs Ego S,hcDQN,full,22,0.0010175319614493
+SourceData_S12.xlsx,e,637,a2e2,Allo S vs Ego S,hcDQN,full,23,0.0010327466942315
+SourceData_S12.xlsx,e,638,a2e2,Allo S vs Ego S,hcDQN,full,24,0.0011693504251137
+SourceData_S12.xlsx,e,639,a2e2,Allo S vs Ego S,hcDQN,full,25,0.0010985916523443
+SourceData_S12.xlsx,e,640,a2e2,Allo S vs Ego S,hcDQN,full,26,0.0012057094255963
+SourceData_S12.xlsx,e,641,a2e2,Allo S vs Ego S,hcDQN,full,27,0.0009641657204582001
+SourceData_S12.xlsx,e,642,a2e2,Allo S vs Ego S,hcDQN,full,28,0.001118755026011
+SourceData_S12.xlsx,e,643,a2e2,Allo S vs Ego S,hcDQN,full,29,0.0012007816786174
+SourceData_S12.xlsx,e,644,a2e2,Allo S vs Ego S,hcDQN,full,30,0.0012168868365827
+SourceData_S12.xlsx,e,645,a2e2,Allo S vs Ego S,hcDQN,full,31,0.0010517771587194
+SourceData_S12.xlsx,e,646,a2e2,Allo S vs Ego S,hcDQN,full,32,0.0012001669806028
+SourceData_S12.xlsx,e,647,a2e2,Allo S vs Ego S,hcDQN,full,33,0.0011655229710313
+SourceData_S12.xlsx,e,648,a2e2,Allo S vs Ego S,hcDQN,full,34,0.001171679748362
+SourceData_S12.xlsx,e,649,a2e2,Allo S vs Ego S,hcDQN,full,35,0.0011042399448756
+SourceData_S12.xlsx,e,650,a2e2,Allo S vs Ego S,hcDQN,full,36,0.0011596873962628
+SourceData_S12.xlsx,e,651,a2e2,Allo S vs Ego S,hcDQN,full,37,0.0011530687770938
+SourceData_S12.xlsx,e,652,a2e2,Allo S vs Ego S,hcDQN,full,38,0.0010473704073985
+SourceData_S12.xlsx,e,653,a2e2,Allo S vs Ego S,hcDQN,full,39,0.0009011320069668999
+SourceData_S12.xlsx,e,654,a2e2,Allo S vs Ego S,hcDQN,full,40,0.0011688733211704
+SourceData_S12.xlsx,e,655,a2e2,Allo S vs Ego S,hcDQN,full,41,0.0011636182099474
+SourceData_S12.xlsx,e,656,a2e2,Allo S vs Ego S,hcDQN,full,42,0.0011417420937831
+SourceData_S12.xlsx,e,657,a2e2,Allo S vs Ego S,hcDQN,full,43,0.0010618673362752
+SourceData_S12.xlsx,e,658,a2e2,Allo S vs Ego S,hcDQN,full,44,0.0010617525334764
+SourceData_S12.xlsx,e,659,a2e2,Allo S vs Ego S,hcDQN,full,45,0.0009804316917821001
+SourceData_S12.xlsx,e,660,a2e2,Allo S vs Ego S,hcDQN,full,46,0.0012031145362223
+SourceData_S12.xlsx,e,661,a2e2,Allo S vs Ego S,hcDQN,full,47,0.0010842447711633
+SourceData_S12.xlsx,e,662,a2e2,Allo S vs Ego S,hcDQN,full,48,0.0011489735915548
+SourceData_S12.xlsx,e,663,a2e2,Allo S vs Ego S,hcDQN,full,49,0.0010660178863979
+SourceData_S13.xlsx,panel_data,2,allo,Allo N vs Allo S,Animal,,0,3.742577352549581E-07
+SourceData_S13.xlsx,panel_data,3,allo,Allo N vs Allo S,Animal,,1,0.001199261439894887
+SourceData_S13.xlsx,panel_data,4,allo,Allo N vs Allo S,Animal,,2,0.01250545535501047
+SourceData_S13.xlsx,panel_data,5,allo,Allo N vs Allo S,Animal,,3,0.00840667407275191
+SourceData_S13.xlsx,panel_data,6,allo,Allo N vs Allo S,Animal,,4,0.0007638540122727322
+SourceData_S13.xlsx,panel_data,7,allo,Allo N vs Allo S,Animal,,5,3.23601194572098E-05
+SourceData_S13.xlsx,panel_data,8,allo,Allo N vs Allo S,Animal,,6,4.856901661650408E-21
+SourceData_S13.xlsx,panel_data,9,allo,Allo N vs Allo S,hcDRQN,,0,0.0009596993046106
+SourceData_S13.xlsx,panel_data,10,allo,Allo N vs Allo S,hcDRQN,,1,0.0009981088602503999
+SourceData_S13.xlsx,panel_data,11,allo,Allo N vs Allo S,hcDRQN,,2,0.0011004613587526
+SourceData_S13.xlsx,panel_data,12,allo,Allo N vs Allo S,hcDRQN,,3,0.0010328357041501
+SourceData_S13.xlsx,panel_data,13,allo,Allo N vs Allo S,hcDRQN,,4,0.0010777312954426
+SourceData_S13.xlsx,panel_data,14,allo,Allo N vs Allo S,hcDRQN,,5,0.0010565199261361
+SourceData_S13.xlsx,panel_data,15,allo,Allo N vs Allo S,hcDRQN,,6,0.0009814998345457999
+SourceData_S13.xlsx,panel_data,16,allo,Allo N vs Allo S,hcDRQN,,7,0.0010543469327096
+SourceData_S13.xlsx,panel_data,17,allo,Allo N vs Allo S,hcDRQN,,8,0.0010012733885792
+SourceData_S13.xlsx,panel_data,18,allo,Allo N vs Allo S,hcDRQN,,9,0.0010009152368482
+SourceData_S13.xlsx,panel_data,19,allo,Allo N vs Allo S,hcDRQN,,10,0.0010268513003847
+SourceData_S13.xlsx,panel_data,20,allo,Allo N vs Allo S,hcDRQN,,11,0.0009265149398099
+SourceData_S13.xlsx,panel_data,21,allo,Allo N vs Allo S,hcDRQN,,12,0.0010945417365544
+SourceData_S13.xlsx,panel_data,22,allo,Allo N vs Allo S,hcDRQN,,13,0.000979359328982
+SourceData_S13.xlsx,panel_data,23,allo,Allo N vs Allo S,hcDRQN,,14,0.0010826791021458
+SourceData_S13.xlsx,panel_data,24,allo,Allo N vs Allo S,hcDRQN,,15,0.0010292717032069
+SourceData_S13.xlsx,panel_data,25,allo,Allo N vs Allo S,hcDRQN,,16,0.0011155515715598
+SourceData_S13.xlsx,panel_data,26,allo,Allo N vs Allo S,hcDRQN,,17,0.0009800467592818
+SourceData_S13.xlsx,panel_data,27,allo,Allo N vs Allo S,hcDRQN,,18,0.0010015701508707
+SourceData_S13.xlsx,panel_data,28,allo,Allo N vs Allo S,hcDRQN,,19,0.0010417247792743
+SourceData_S13.xlsx,panel_data,29,allo,Allo N vs Allo S,hcDRQN,,20,0.0008843835810349
+SourceData_S13.xlsx,panel_data,30,allo,Allo N vs Allo S,hcDRQN,,21,0.0010720249261176
+SourceData_S13.xlsx,panel_data,31,allo,Allo N vs Allo S,hcDRQN,,22,0.0011161448566403
+SourceData_S13.xlsx,panel_data,32,allo,Allo N vs Allo S,hcDRQN,,23,0.0010905013665401
+SourceData_S13.xlsx,panel_data,33,allo,Allo N vs Allo S,hcDRQN,,24,0.0010675028415929
+SourceData_S13.xlsx,panel_data,34,allo,Allo N vs Allo S,hcDRQN,,25,0.0010118205938147
+SourceData_S13.xlsx,panel_data,35,allo,Allo N vs Allo S,hcDRQN,,26,0.0011000890279158
+SourceData_S13.xlsx,panel_data,36,allo,Allo N vs Allo S,hcDRQN,,27,0.0010872388587623
+SourceData_S13.xlsx,panel_data,37,allo,Allo N vs Allo S,hcDRQN,,28,0.0010451155928228
+SourceData_S13.xlsx,panel_data,38,allo,Allo N vs Allo S,hcDRQN,,29,0.0010211607843777
+SourceData_S13.xlsx,panel_data,39,allo,Allo N vs Allo S,hcDRQN,,30,0.0009984809898749001
+SourceData_S13.xlsx,panel_data,40,allo,Allo N vs Allo S,hcDRQN,,31,0.0009447943581485
+SourceData_S13.xlsx,panel_data,41,allo,Allo N vs Allo S,hcDRQN,,32,0.001096647448572
+SourceData_S13.xlsx,panel_data,42,allo,Allo N vs Allo S,hcDRQN,,33,0.0008865736139660999
+SourceData_S13.xlsx,panel_data,43,allo,Allo N vs Allo S,hcDRQN,,34,0.0009979629272734
+SourceData_S13.xlsx,panel_data,44,allo,Allo N vs Allo S,hcDRQN,,35,0.0010310062460268
+SourceData_S13.xlsx,panel_data,45,allo,Allo N vs Allo S,hcDRQN,,36,0.0010740006077129
+SourceData_S13.xlsx,panel_data,46,allo,Allo N vs Allo S,hcDRQN,,37,0.0011297466832833
+SourceData_S13.xlsx,panel_data,47,allo,Allo N vs Allo S,hcDRQN,,38,0.0010822497376037
+SourceData_S13.xlsx,panel_data,48,allo,Allo N vs Allo S,hcDRQN,,39,0.0010028234101097
+SourceData_S13.xlsx,panel_data,49,allo,Allo N vs Allo S,hcDRQN,,40,0.0010658558859301
+SourceData_S13.xlsx,panel_data,50,allo,Allo N vs Allo S,hcDRQN,,41,0.0009428552493115
+SourceData_S13.xlsx,panel_data,51,allo,Allo N vs Allo S,hcDRQN,,42,0.0011092403090169
+SourceData_S13.xlsx,panel_data,52,allo,Allo N vs Allo S,hcDRQN,,43,0.0010111716654864
+SourceData_S13.xlsx,panel_data,53,allo,Allo N vs Allo S,hcDRQN,,44,0.0009791943078726001
+SourceData_S13.xlsx,panel_data,54,allo,Allo N vs Allo S,hcDRQN,,45,0.0009813393274198999
+SourceData_S13.xlsx,panel_data,55,allo,Allo N vs Allo S,hcDRQN,,46,0.0010170514053021
+SourceData_S13.xlsx,panel_data,56,allo,Allo N vs Allo S,hcDRQN,,47,0.0009965635216646999
+SourceData_S13.xlsx,panel_data,57,allo,Allo N vs Allo S,hcDRQN,,48,0.0011624018662077
+SourceData_S13.xlsx,panel_data,58,allo,Allo N vs Allo S,hcDRQN,,49,0.0009764482368696
+SourceData_S13.xlsx,panel_data,59,allo,Allo N vs Allo S,hcDQN,,0,0.2655626919159601
+SourceData_S13.xlsx,panel_data,60,allo,Allo N vs Allo S,hcDQN,,1,0.2654938614664555
+SourceData_S13.xlsx,panel_data,61,allo,Allo N vs Allo S,hcDQN,,2,0.2654972174354011
+SourceData_S13.xlsx,panel_data,62,allo,Allo N vs Allo S,hcDQN,,3,0.265906072187702
+SourceData_S13.xlsx,panel_data,63,allo,Allo N vs Allo S,hcDQN,,4,0.2577979316735564
+SourceData_S13.xlsx,panel_data,64,allo,Allo N vs Allo S,hcDQN,,5,0.2562599222518573
+SourceData_S13.xlsx,panel_data,65,allo,Allo N vs Allo S,hcDQN,,6,0.2520503268011255
+SourceData_S13.xlsx,panel_data,66,allo,Allo N vs Allo S,hcDQN,,7,0.2425965589875962
+SourceData_S13.xlsx,panel_data,67,allo,Allo N vs Allo S,hcDQN,,8,0.268336828333893
+SourceData_S13.xlsx,panel_data,68,allo,Allo N vs Allo S,hcDQN,,9,0.2799358494329915
+SourceData_S13.xlsx,panel_data,69,allo,Allo N vs Allo S,hcDQN,,10,0.256868866476768
+SourceData_S13.xlsx,panel_data,70,allo,Allo N vs Allo S,hcDQN,,11,0.2566343262303104
+SourceData_S13.xlsx,panel_data,71,allo,Allo N vs Allo S,hcDQN,,12,0.2602908918731592
+SourceData_S13.xlsx,panel_data,72,allo,Allo N vs Allo S,hcDQN,,13,0.2581139026493825
+SourceData_S13.xlsx,panel_data,73,allo,Allo N vs Allo S,hcDQN,,14,0.2433804015975755
+SourceData_S13.xlsx,panel_data,74,allo,Allo N vs Allo S,hcDQN,,15,0.2856854784754847
+SourceData_S13.xlsx,panel_data,75,allo,Allo N vs Allo S,hcDQN,,16,0.2716998330854473
+SourceData_S13.xlsx,panel_data,76,allo,Allo N vs Allo S,hcDQN,,17,0.2543225849467481
+SourceData_S13.xlsx,panel_data,77,allo,Allo N vs Allo S,hcDQN,,18,0.2695580120803736
+SourceData_S13.xlsx,panel_data,78,allo,Allo N vs Allo S,hcDQN,,19,0.258448891756096
+SourceData_S13.xlsx,panel_data,79,allo,Allo N vs Allo S,hcDQN,,20,0.261874217251785
+SourceData_S13.xlsx,panel_data,80,allo,Allo N vs Allo S,hcDQN,,21,0.270566674202615
+SourceData_S13.xlsx,panel_data,81,allo,Allo N vs Allo S,hcDQN,,22,0.2794614824600441
+SourceData_S13.xlsx,panel_data,82,allo,Allo N vs Allo S,hcDQN,,23,0.2880173970434048
+SourceData_S13.xlsx,panel_data,83,allo,Allo N vs Allo S,hcDQN,,24,0.2908018965772156
+SourceData_S13.xlsx,panel_data,84,allo,Allo N vs Allo S,hcDQN,,25,0.2613121192473355
+SourceData_S13.xlsx,panel_data,85,allo,Allo N vs Allo S,hcDQN,,26,0.2575232993710304
+SourceData_S13.xlsx,panel_data,86,allo,Allo N vs Allo S,hcDQN,,27,0.2665743394394561
+SourceData_S13.xlsx,panel_data,87,allo,Allo N vs Allo S,hcDQN,,28,0.267008443506097
+SourceData_S13.xlsx,panel_data,88,allo,Allo N vs Allo S,hcDQN,,29,0.2539823949257778
+SourceData_S13.xlsx,panel_data,89,allo,Allo N vs Allo S,hcDQN,,30,0.2557001421244027
+SourceData_S13.xlsx,panel_data,90,allo,Allo N vs Allo S,hcDQN,,31,0.277351938767057
+SourceData_S13.xlsx,panel_data,91,allo,Allo N vs Allo S,hcDQN,,32,0.289863964483938
+SourceData_S13.xlsx,panel_data,92,allo,Allo N vs Allo S,hcDQN,,33,0.261649757017009
+SourceData_S13.xlsx,panel_data,93,allo,Allo N vs Allo S,hcDQN,,34,0.2552850023658111
+SourceData_S13.xlsx,panel_data,94,allo,Allo N vs Allo S,hcDQN,,35,0.2607909278744726
+SourceData_S13.xlsx,panel_data,95,allo,Allo N vs Allo S,hcDQN,,36,0.2500422640528744
+SourceData_S13.xlsx,panel_data,96,allo,Allo N vs Allo S,hcDQN,,37,0.2609494853833803
+SourceData_S13.xlsx,panel_data,97,allo,Allo N vs Allo S,hcDQN,,38,0.2714498160703088
+SourceData_S13.xlsx,panel_data,98,allo,Allo N vs Allo S,hcDQN,,39,0.2638418624879642
+SourceData_S13.xlsx,panel_data,99,allo,Allo N vs Allo S,hcDQN,,40,0.283714269835269
+SourceData_S13.xlsx,panel_data,100,allo,Allo N vs Allo S,hcDQN,,41,0.267348904670198
+SourceData_S13.xlsx,panel_data,101,allo,Allo N vs Allo S,hcDQN,,42,0.2723359038827784
+SourceData_S13.xlsx,panel_data,102,allo,Allo N vs Allo S,hcDQN,,43,0.2628237996545551
+SourceData_S13.xlsx,panel_data,103,allo,Allo N vs Allo S,hcDQN,,44,0.2849388239562517
+SourceData_S13.xlsx,panel_data,104,allo,Allo N vs Allo S,hcDQN,,45,0.2466109824704494
+SourceData_S13.xlsx,panel_data,105,allo,Allo N vs Allo S,hcDQN,,46,0.2604855730182197
+SourceData_S13.xlsx,panel_data,106,allo,Allo N vs Allo S,hcDQN,,47,0.2473457762677219
+SourceData_S13.xlsx,panel_data,107,allo,Allo N vs Allo S,hcDQN,,48,0.2775482553705654
+SourceData_S13.xlsx,panel_data,108,allo,Allo N vs Allo S,hcDQN,,49,0.2779114286648175
+SourceData_S13.xlsx,panel_data,109,ego,Ego N vs Ego S,Animal,,0,0.0005331140155935572
+SourceData_S13.xlsx,panel_data,110,ego,Ego N vs Ego S,Animal,,1,0.003631610787456399
+SourceData_S13.xlsx,panel_data,111,ego,Ego N vs Ego S,Animal,,2,0.01008344593073616
+SourceData_S13.xlsx,panel_data,112,ego,Ego N vs Ego S,Animal,,3,0.000469847887504691
+SourceData_S13.xlsx,panel_data,113,ego,Ego N vs Ego S,Animal,,4,0.01219144476117059
+SourceData_S13.xlsx,panel_data,114,ego,Ego N vs Ego S,Animal,,5,0.004437981013325106
+SourceData_S13.xlsx,panel_data,115,ego,Ego N vs Ego S,Animal,,6,2.050684626495837E-20
+SourceData_S13.xlsx,panel_data,116,ego,Ego N vs Ego S,hcDRQN,,0,0.0007475012510598
+SourceData_S13.xlsx,panel_data,117,ego,Ego N vs Ego S,hcDRQN,,1,0.0008158889387774
+SourceData_S13.xlsx,panel_data,118,ego,Ego N vs Ego S,hcDRQN,,2,0.0007543751563632
+SourceData_S13.xlsx,panel_data,119,ego,Ego N vs Ego S,hcDRQN,,3,0.0007202072953146
+SourceData_S13.xlsx,panel_data,120,ego,Ego N vs Ego S,hcDRQN,,4,0.0007548803246516
+SourceData_S13.xlsx,panel_data,121,ego,Ego N vs Ego S,hcDRQN,,5,0.0007750524950032
+SourceData_S13.xlsx,panel_data,122,ego,Ego N vs Ego S,hcDRQN,,6,0.0007563529894717
+SourceData_S13.xlsx,panel_data,123,ego,Ego N vs Ego S,hcDRQN,,7,0.0008349972437783
+SourceData_S13.xlsx,panel_data,124,ego,Ego N vs Ego S,hcDRQN,,8,0.0007906361200166
+SourceData_S13.xlsx,panel_data,125,ego,Ego N vs Ego S,hcDRQN,,9,0.0008181906572242
+SourceData_S13.xlsx,panel_data,126,ego,Ego N vs Ego S,hcDRQN,,10,0.0008073249761329999
+SourceData_S13.xlsx,panel_data,127,ego,Ego N vs Ego S,hcDRQN,,11,0.0007106939160117
+SourceData_S13.xlsx,panel_data,128,ego,Ego N vs Ego S,hcDRQN,,12,0.0007518428483439
+SourceData_S13.xlsx,panel_data,129,ego,Ego N vs Ego S,hcDRQN,,13,0.0006778917921320999
+SourceData_S13.xlsx,panel_data,130,ego,Ego N vs Ego S,hcDRQN,,14,0.0007433918148048
+SourceData_S13.xlsx,panel_data,131,ego,Ego N vs Ego S,hcDRQN,,15,0.0007988065245559
+SourceData_S13.xlsx,panel_data,132,ego,Ego N vs Ego S,hcDRQN,,16,0.0007372002709524
+SourceData_S13.xlsx,panel_data,133,ego,Ego N vs Ego S,hcDRQN,,17,0.000743697226221
+SourceData_S13.xlsx,panel_data,134,ego,Ego N vs Ego S,hcDRQN,,18,0.0007739864712892
+SourceData_S13.xlsx,panel_data,135,ego,Ego N vs Ego S,hcDRQN,,19,0.0007884947147037
+SourceData_S13.xlsx,panel_data,136,ego,Ego N vs Ego S,hcDRQN,,20,0.0007525174893392
+SourceData_S13.xlsx,panel_data,137,ego,Ego N vs Ego S,hcDRQN,,21,0.0007556791368975
+SourceData_S13.xlsx,panel_data,138,ego,Ego N vs Ego S,hcDRQN,,22,0.0007891762759677
+SourceData_S13.xlsx,panel_data,139,ego,Ego N vs Ego S,hcDRQN,,23,0.0007717190629989
+SourceData_S13.xlsx,panel_data,140,ego,Ego N vs Ego S,hcDRQN,,24,0.0007547519014477
+SourceData_S13.xlsx,panel_data,141,ego,Ego N vs Ego S,hcDRQN,,25,0.0007736205841864
+SourceData_S13.xlsx,panel_data,142,ego,Ego N vs Ego S,hcDRQN,,26,0.0007661213727064
+SourceData_S13.xlsx,panel_data,143,ego,Ego N vs Ego S,hcDRQN,,27,0.0007717371278581
+SourceData_S13.xlsx,panel_data,144,ego,Ego N vs Ego S,hcDRQN,,28,0.0008266830154802
+SourceData_S13.xlsx,panel_data,145,ego,Ego N vs Ego S,hcDRQN,,29,0.0007541252058669
+SourceData_S13.xlsx,panel_data,146,ego,Ego N vs Ego S,hcDRQN,,30,0.0007467463887873001
+SourceData_S13.xlsx,panel_data,147,ego,Ego N vs Ego S,hcDRQN,,31,0.0008081978116187
+SourceData_S13.xlsx,panel_data,148,ego,Ego N vs Ego S,hcDRQN,,32,0.0007415261849392
+SourceData_S13.xlsx,panel_data,149,ego,Ego N vs Ego S,hcDRQN,,33,0.0008178323426396
+SourceData_S13.xlsx,panel_data,150,ego,Ego N vs Ego S,hcDRQN,,34,0.0007576174510985
+SourceData_S13.xlsx,panel_data,151,ego,Ego N vs Ego S,hcDRQN,,35,0.000766049584033
+SourceData_S13.xlsx,panel_data,152,ego,Ego N vs Ego S,hcDRQN,,36,0.0007868057476551
+SourceData_S13.xlsx,panel_data,153,ego,Ego N vs Ego S,hcDRQN,,37,0.000801889658211
+SourceData_S13.xlsx,panel_data,154,ego,Ego N vs Ego S,hcDRQN,,38,0.0007950910638193
+SourceData_S13.xlsx,panel_data,155,ego,Ego N vs Ego S,hcDRQN,,39,0.000757320557118
+SourceData_S13.xlsx,panel_data,156,ego,Ego N vs Ego S,hcDRQN,,40,0.0007521992693643
+SourceData_S13.xlsx,panel_data,157,ego,Ego N vs Ego S,hcDRQN,,41,0.000774657754246
+SourceData_S13.xlsx,panel_data,158,ego,Ego N vs Ego S,hcDRQN,,42,0.0007679647818336
+SourceData_S13.xlsx,panel_data,159,ego,Ego N vs Ego S,hcDRQN,,43,0.0007435215392201
+SourceData_S13.xlsx,panel_data,160,ego,Ego N vs Ego S,hcDRQN,,44,0.0007766476942136
+SourceData_S13.xlsx,panel_data,161,ego,Ego N vs Ego S,hcDRQN,,45,0.0007950004929391
+SourceData_S13.xlsx,panel_data,162,ego,Ego N vs Ego S,hcDRQN,,46,0.000768964782657
+SourceData_S13.xlsx,panel_data,163,ego,Ego N vs Ego S,hcDRQN,,47,0.0008129282376926
+SourceData_S13.xlsx,panel_data,164,ego,Ego N vs Ego S,hcDRQN,,48,0.0007766342944767
+SourceData_S13.xlsx,panel_data,165,ego,Ego N vs Ego S,hcDRQN,,49,0.0007588249910661
+SourceData_S13.xlsx,panel_data,166,ego,Ego N vs Ego S,hcDQN,,0,0.0005926110600832
+SourceData_S13.xlsx,panel_data,167,ego,Ego N vs Ego S,hcDQN,,1,0.0005737522534677
+SourceData_S13.xlsx,panel_data,168,ego,Ego N vs Ego S,hcDQN,,2,0.0005602951701462
+SourceData_S13.xlsx,panel_data,169,ego,Ego N vs Ego S,hcDQN,,3,0.0006033585381029
+SourceData_S13.xlsx,panel_data,170,ego,Ego N vs Ego S,hcDQN,,4,0.0005653801925905
+SourceData_S13.xlsx,panel_data,171,ego,Ego N vs Ego S,hcDQN,,5,0.0005795161516245
+SourceData_S13.xlsx,panel_data,172,ego,Ego N vs Ego S,hcDQN,,6,0.0005872013889271
+SourceData_S13.xlsx,panel_data,173,ego,Ego N vs Ego S,hcDQN,,7,0.0006007474685107
+SourceData_S13.xlsx,panel_data,174,ego,Ego N vs Ego S,hcDQN,,8,0.0006029196717497
+SourceData_S13.xlsx,panel_data,175,ego,Ego N vs Ego S,hcDQN,,9,0.0005912975519773
+SourceData_S13.xlsx,panel_data,176,ego,Ego N vs Ego S,hcDQN,,10,0.0005345909868085
+SourceData_S13.xlsx,panel_data,177,ego,Ego N vs Ego S,hcDQN,,11,0.0005838486671649
+SourceData_S13.xlsx,panel_data,178,ego,Ego N vs Ego S,hcDQN,,12,0.0005675996080578
+SourceData_S13.xlsx,panel_data,179,ego,Ego N vs Ego S,hcDQN,,13,0.0005865688586697
+SourceData_S13.xlsx,panel_data,180,ego,Ego N vs Ego S,hcDQN,,14,0.0006180611056628
+SourceData_S13.xlsx,panel_data,181,ego,Ego N vs Ego S,hcDQN,,15,0.0006127346315479
+SourceData_S13.xlsx,panel_data,182,ego,Ego N vs Ego S,hcDQN,,16,0.0005960415428317
+SourceData_S13.xlsx,panel_data,183,ego,Ego N vs Ego S,hcDQN,,17,0.0006041933806033
+SourceData_S13.xlsx,panel_data,184,ego,Ego N vs Ego S,hcDQN,,18,0.0005472401492856
+SourceData_S13.xlsx,panel_data,185,ego,Ego N vs Ego S,hcDQN,,19,0.0005953143278356
+SourceData_S13.xlsx,panel_data,186,ego,Ego N vs Ego S,hcDQN,,20,0.0006075848963267
+SourceData_S13.xlsx,panel_data,187,ego,Ego N vs Ego S,hcDQN,,21,0.0005695820111191
+SourceData_S13.xlsx,panel_data,188,ego,Ego N vs Ego S,hcDQN,,22,0.0006013153371455
+SourceData_S13.xlsx,panel_data,189,ego,Ego N vs Ego S,hcDQN,,23,0.0005788725749526
+SourceData_S13.xlsx,panel_data,190,ego,Ego N vs Ego S,hcDQN,,24,0.000618323302324
+SourceData_S13.xlsx,panel_data,191,ego,Ego N vs Ego S,hcDQN,,25,0.0006214052588494
+SourceData_S13.xlsx,panel_data,192,ego,Ego N vs Ego S,hcDQN,,26,0.0005744755834939
+SourceData_S13.xlsx,panel_data,193,ego,Ego N vs Ego S,hcDQN,,27,0.0006315298507187001
+SourceData_S13.xlsx,panel_data,194,ego,Ego N vs Ego S,hcDQN,,28,0.0005843202596423
+SourceData_S13.xlsx,panel_data,195,ego,Ego N vs Ego S,hcDQN,,29,0.0006486378560612
+SourceData_S13.xlsx,panel_data,196,ego,Ego N vs Ego S,hcDQN,,30,0.0005757101957912
+SourceData_S13.xlsx,panel_data,197,ego,Ego N vs Ego S,hcDQN,,31,0.000591569806935
+SourceData_S13.xlsx,panel_data,198,ego,Ego N vs Ego S,hcDQN,,32,0.0005958376009014
+SourceData_S13.xlsx,panel_data,199,ego,Ego N vs Ego S,hcDQN,,33,0.0005683062759129
+SourceData_S13.xlsx,panel_data,200,ego,Ego N vs Ego S,hcDQN,,34,0.0005404722727349001
+SourceData_S13.xlsx,panel_data,201,ego,Ego N vs Ego S,hcDQN,,35,0.0005669123273811
+SourceData_S13.xlsx,panel_data,202,ego,Ego N vs Ego S,hcDQN,,36,0.0006205823592253
+SourceData_S13.xlsx,panel_data,203,ego,Ego N vs Ego S,hcDQN,,37,0.0005803622489724001
+SourceData_S13.xlsx,panel_data,204,ego,Ego N vs Ego S,hcDQN,,38,0.0005804182263852001
+SourceData_S13.xlsx,panel_data,205,ego,Ego N vs Ego S,hcDQN,,39,0.0006330686383501
+SourceData_S13.xlsx,panel_data,206,ego,Ego N vs Ego S,hcDQN,,40,0.0006038443214012
+SourceData_S13.xlsx,panel_data,207,ego,Ego N vs Ego S,hcDQN,,41,0.0006098067871376
+SourceData_S13.xlsx,panel_data,208,ego,Ego N vs Ego S,hcDQN,,42,0.0006140090988756
+SourceData_S13.xlsx,panel_data,209,ego,Ego N vs Ego S,hcDQN,,43,0.0005638331700755
+SourceData_S13.xlsx,panel_data,210,ego,Ego N vs Ego S,hcDQN,,44,0.0005933111003064
+SourceData_S13.xlsx,panel_data,211,ego,Ego N vs Ego S,hcDQN,,45,0.0005940391120637
+SourceData_S13.xlsx,panel_data,212,ego,Ego N vs Ego S,hcDQN,,46,0.0005852117192134
+SourceData_S13.xlsx,panel_data,213,ego,Ego N vs Ego S,hcDQN,,47,0.0005585320580318
+SourceData_S13.xlsx,panel_data,214,ego,Ego N vs Ego S,hcDQN,,48,0.0006029944349495
+SourceData_S13.xlsx,panel_data,215,ego,Ego N vs Ego S,hcDQN,,49,0.0005423834067075
+SourceData_S13.xlsx,panel_data,216,a1e1,Allo N vs Ego N,Animal,,0,2.194371369159228E-05
+SourceData_S13.xlsx,panel_data,217,a1e1,Allo N vs Ego N,Animal,,1,0.001447474473189431
+SourceData_S13.xlsx,panel_data,218,a1e1,Allo N vs Ego N,Animal,,2,1.641585775592292E-05
+SourceData_S13.xlsx,panel_data,219,a1e1,Allo N vs Ego N,Animal,,3,0.03504960526253488
+SourceData_S13.xlsx,panel_data,220,a1e1,Allo N vs Ego N,Animal,,4,0.002568727516277991
+SourceData_S13.xlsx,panel_data,221,a1e1,Allo N vs Ego N,Animal,,5,0.0003866884192480471
+SourceData_S13.xlsx,panel_data,222,a1e1,Allo N vs Ego N,Animal,,6,2.664315790062404E-19
+SourceData_S13.xlsx,panel_data,223,a1e1,Allo N vs Ego N,hcDRQN,,0,0.0008160784498188
+SourceData_S13.xlsx,panel_data,224,a1e1,Allo N vs Ego N,hcDRQN,,1,0.0008212189241146
+SourceData_S13.xlsx,panel_data,225,a1e1,Allo N vs Ego N,hcDRQN,,2,0.0008372046098222
+SourceData_S13.xlsx,panel_data,226,a1e1,Allo N vs Ego N,hcDRQN,,3,0.0008876409740098999
+SourceData_S13.xlsx,panel_data,227,a1e1,Allo N vs Ego N,hcDRQN,,4,0.0009204645360999
+SourceData_S13.xlsx,panel_data,228,a1e1,Allo N vs Ego N,hcDRQN,,5,0.0009231052259367
+SourceData_S13.xlsx,panel_data,229,a1e1,Allo N vs Ego N,hcDRQN,,6,0.0008862391013511
+SourceData_S13.xlsx,panel_data,230,a1e1,Allo N vs Ego N,hcDRQN,,7,0.0008714865691557999
+SourceData_S13.xlsx,panel_data,231,a1e1,Allo N vs Ego N,hcDRQN,,8,0.0007597558985758
+SourceData_S13.xlsx,panel_data,232,a1e1,Allo N vs Ego N,hcDRQN,,9,0.0008992729490097
+SourceData_S13.xlsx,panel_data,233,a1e1,Allo N vs Ego N,hcDRQN,,10,0.0009595936604759
+SourceData_S13.xlsx,panel_data,234,a1e1,Allo N vs Ego N,hcDRQN,,11,0.0008720171051924
+SourceData_S13.xlsx,panel_data,235,a1e1,Allo N vs Ego N,hcDRQN,,12,0.0008632099437631
+SourceData_S13.xlsx,panel_data,236,a1e1,Allo N vs Ego N,hcDRQN,,13,0.0008819101759289
+SourceData_S13.xlsx,panel_data,237,a1e1,Allo N vs Ego N,hcDRQN,,14,0.000883114828228
+SourceData_S13.xlsx,panel_data,238,a1e1,Allo N vs Ego N,hcDRQN,,15,0.0008592207115256
+SourceData_S13.xlsx,panel_data,239,a1e1,Allo N vs Ego N,hcDRQN,,16,0.0008387466408532
+SourceData_S13.xlsx,panel_data,240,a1e1,Allo N vs Ego N,hcDRQN,,17,0.0008683500668967
+SourceData_S13.xlsx,panel_data,241,a1e1,Allo N vs Ego N,hcDRQN,,18,0.0007985829226374
+SourceData_S13.xlsx,panel_data,242,a1e1,Allo N vs Ego N,hcDRQN,,19,0.0007780321793568
+SourceData_S13.xlsx,panel_data,243,a1e1,Allo N vs Ego N,hcDRQN,,20,0.0009085623244456
+SourceData_S13.xlsx,panel_data,244,a1e1,Allo N vs Ego N,hcDRQN,,21,0.0008353561584213
+SourceData_S13.xlsx,panel_data,245,a1e1,Allo N vs Ego N,hcDRQN,,22,0.0008826047953865
+SourceData_S13.xlsx,panel_data,246,a1e1,Allo N vs Ego N,hcDRQN,,23,0.0009163560384841
+SourceData_S13.xlsx,panel_data,247,a1e1,Allo N vs Ego N,hcDRQN,,24,0.0009029014919136
+SourceData_S13.xlsx,panel_data,248,a1e1,Allo N vs Ego N,hcDRQN,,25,0.0008315195202576
+SourceData_S13.xlsx,panel_data,249,a1e1,Allo N vs Ego N,hcDRQN,,26,0.0008668607830014001
+SourceData_S13.xlsx,panel_data,250,a1e1,Allo N vs Ego N,hcDRQN,,27,0.0008068614668674
+SourceData_S13.xlsx,panel_data,251,a1e1,Allo N vs Ego N,hcDRQN,,28,0.0008495823917284
+SourceData_S13.xlsx,panel_data,252,a1e1,Allo N vs Ego N,hcDRQN,,29,0.0008958882123683
+SourceData_S13.xlsx,panel_data,253,a1e1,Allo N vs Ego N,hcDRQN,,30,0.0008550798707016
+SourceData_S13.xlsx,panel_data,254,a1e1,Allo N vs Ego N,hcDRQN,,31,0.0007390368053724001
+SourceData_S13.xlsx,panel_data,255,a1e1,Allo N vs Ego N,hcDRQN,,32,0.0007631882359192
+SourceData_S13.xlsx,panel_data,256,a1e1,Allo N vs Ego N,hcDRQN,,33,0.0008215309286444
+SourceData_S13.xlsx,panel_data,257,a1e1,Allo N vs Ego N,hcDRQN,,34,0.0009074476516294
+SourceData_S13.xlsx,panel_data,258,a1e1,Allo N vs Ego N,hcDRQN,,35,0.0008618032080337
+SourceData_S13.xlsx,panel_data,259,a1e1,Allo N vs Ego N,hcDRQN,,36,0.0008594765422955
+SourceData_S13.xlsx,panel_data,260,a1e1,Allo N vs Ego N,hcDRQN,,37,0.000800829495791
+SourceData_S13.xlsx,panel_data,261,a1e1,Allo N vs Ego N,hcDRQN,,38,0.0008596841486855
+SourceData_S13.xlsx,panel_data,262,a1e1,Allo N vs Ego N,hcDRQN,,39,0.0007622260153157
+SourceData_S13.xlsx,panel_data,263,a1e1,Allo N vs Ego N,hcDRQN,,40,0.0008675480981089
+SourceData_S13.xlsx,panel_data,264,a1e1,Allo N vs Ego N,hcDRQN,,41,0.0009012498264435
+SourceData_S13.xlsx,panel_data,265,a1e1,Allo N vs Ego N,hcDRQN,,42,0.0008208869334512
+SourceData_S13.xlsx,panel_data,266,a1e1,Allo N vs Ego N,hcDRQN,,43,0.0008974327911285
+SourceData_S13.xlsx,panel_data,267,a1e1,Allo N vs Ego N,hcDRQN,,44,0.0008248185732974
+SourceData_S13.xlsx,panel_data,268,a1e1,Allo N vs Ego N,hcDRQN,,45,0.0008597221040824
+SourceData_S13.xlsx,panel_data,269,a1e1,Allo N vs Ego N,hcDRQN,,46,0.0008483201768761
+SourceData_S13.xlsx,panel_data,270,a1e1,Allo N vs Ego N,hcDRQN,,47,0.0008575686904736
+SourceData_S13.xlsx,panel_data,271,a1e1,Allo N vs Ego N,hcDRQN,,48,0.0009152436486663
+SourceData_S13.xlsx,panel_data,272,a1e1,Allo N vs Ego N,hcDRQN,,49,0.0008892557504053
+SourceData_S13.xlsx,panel_data,273,a1e1,Allo N vs Ego N,hcDQN,,0,0.2360848506509734
+SourceData_S13.xlsx,panel_data,274,a1e1,Allo N vs Ego N,hcDQN,,1,0.2071026540939627
+SourceData_S13.xlsx,panel_data,275,a1e1,Allo N vs Ego N,hcDQN,,2,0.2579200045150076
+SourceData_S13.xlsx,panel_data,276,a1e1,Allo N vs Ego N,hcDQN,,3,0.2561024895761175
+SourceData_S13.xlsx,panel_data,277,a1e1,Allo N vs Ego N,hcDQN,,4,0.2477934872702747
+SourceData_S13.xlsx,panel_data,278,a1e1,Allo N vs Ego N,hcDQN,,5,0.2377445832720605
+SourceData_S13.xlsx,panel_data,279,a1e1,Allo N vs Ego N,hcDQN,,6,0.2676898418080504
+SourceData_S13.xlsx,panel_data,280,a1e1,Allo N vs Ego N,hcDQN,,7,0.2206791199408531
+SourceData_S13.xlsx,panel_data,281,a1e1,Allo N vs Ego N,hcDQN,,8,0.2346038758057951
+SourceData_S13.xlsx,panel_data,282,a1e1,Allo N vs Ego N,hcDQN,,9,0.2251344843353355
+SourceData_S13.xlsx,panel_data,283,a1e1,Allo N vs Ego N,hcDQN,,10,0.2506510433281542
+SourceData_S13.xlsx,panel_data,284,a1e1,Allo N vs Ego N,hcDQN,,11,0.2390171569198663
+SourceData_S13.xlsx,panel_data,285,a1e1,Allo N vs Ego N,hcDQN,,12,0.2748100382532538
+SourceData_S13.xlsx,panel_data,286,a1e1,Allo N vs Ego N,hcDQN,,13,0.2457425412800023
+SourceData_S13.xlsx,panel_data,287,a1e1,Allo N vs Ego N,hcDQN,,14,0.2421793581809606
+SourceData_S13.xlsx,panel_data,288,a1e1,Allo N vs Ego N,hcDQN,,15,0.2534474722195013
+SourceData_S13.xlsx,panel_data,289,a1e1,Allo N vs Ego N,hcDQN,,16,0.2353284378223377
+SourceData_S13.xlsx,panel_data,290,a1e1,Allo N vs Ego N,hcDQN,,17,0.2304447660020869
+SourceData_S13.xlsx,panel_data,291,a1e1,Allo N vs Ego N,hcDQN,,18,0.2529240695963055
+SourceData_S13.xlsx,panel_data,292,a1e1,Allo N vs Ego N,hcDQN,,19,0.2387050701359461
+SourceData_S13.xlsx,panel_data,293,a1e1,Allo N vs Ego N,hcDQN,,20,0.2590470995423214
+SourceData_S13.xlsx,panel_data,294,a1e1,Allo N vs Ego N,hcDQN,,21,0.2501438490582777
+SourceData_S13.xlsx,panel_data,295,a1e1,Allo N vs Ego N,hcDQN,,22,0.2471118455222623
+SourceData_S13.xlsx,panel_data,296,a1e1,Allo N vs Ego N,hcDQN,,23,0.2464457531365725
+SourceData_S13.xlsx,panel_data,297,a1e1,Allo N vs Ego N,hcDQN,,24,0.2442968374056857
+SourceData_S13.xlsx,panel_data,298,a1e1,Allo N vs Ego N,hcDQN,,25,0.2511539927682961
+SourceData_S13.xlsx,panel_data,299,a1e1,Allo N vs Ego N,hcDQN,,26,0.2399796455084156
+SourceData_S13.xlsx,panel_data,300,a1e1,Allo N vs Ego N,hcDQN,,27,0.2183117568111536
+SourceData_S13.xlsx,panel_data,301,a1e1,Allo N vs Ego N,hcDQN,,28,0.2465755779730937
+SourceData_S13.xlsx,panel_data,302,a1e1,Allo N vs Ego N,hcDQN,,29,0.2390997110696006
+SourceData_S13.xlsx,panel_data,303,a1e1,Allo N vs Ego N,hcDQN,,30,0.2263761830204132
+SourceData_S13.xlsx,panel_data,304,a1e1,Allo N vs Ego N,hcDQN,,31,0.2563354233351733
+SourceData_S13.xlsx,panel_data,305,a1e1,Allo N vs Ego N,hcDQN,,32,0.2402154205250775
+SourceData_S13.xlsx,panel_data,306,a1e1,Allo N vs Ego N,hcDQN,,33,0.2212619929387914
+SourceData_S13.xlsx,panel_data,307,a1e1,Allo N vs Ego N,hcDQN,,34,0.2444571422656254
+SourceData_S13.xlsx,panel_data,308,a1e1,Allo N vs Ego N,hcDQN,,35,0.236125891927008
+SourceData_S13.xlsx,panel_data,309,a1e1,Allo N vs Ego N,hcDQN,,36,0.2218686086040156
+SourceData_S13.xlsx,panel_data,310,a1e1,Allo N vs Ego N,hcDQN,,37,0.2498301317023054
+SourceData_S13.xlsx,panel_data,311,a1e1,Allo N vs Ego N,hcDQN,,38,0.2309078466462696
+SourceData_S13.xlsx,panel_data,312,a1e1,Allo N vs Ego N,hcDQN,,39,0.2554701656106629
+SourceData_S13.xlsx,panel_data,313,a1e1,Allo N vs Ego N,hcDQN,,40,0.2330332816824621
+SourceData_S13.xlsx,panel_data,314,a1e1,Allo N vs Ego N,hcDQN,,41,0.2590619825715216
+SourceData_S13.xlsx,panel_data,315,a1e1,Allo N vs Ego N,hcDQN,,42,0.2514024717963265
+SourceData_S13.xlsx,panel_data,316,a1e1,Allo N vs Ego N,hcDQN,,43,0.2470033847210744
+SourceData_S13.xlsx,panel_data,317,a1e1,Allo N vs Ego N,hcDQN,,44,0.2350002064817281
+SourceData_S13.xlsx,panel_data,318,a1e1,Allo N vs Ego N,hcDQN,,45,0.2580589593751941
+SourceData_S13.xlsx,panel_data,319,a1e1,Allo N vs Ego N,hcDQN,,46,0.2524873671955528
+SourceData_S13.xlsx,panel_data,320,a1e1,Allo N vs Ego N,hcDQN,,47,0.2404632288918565
+SourceData_S13.xlsx,panel_data,321,a1e1,Allo N vs Ego N,hcDQN,,48,0.2535576793378569
+SourceData_S13.xlsx,panel_data,322,a1e1,Allo N vs Ego N,hcDQN,,49,0.2312546620318539
+SourceData_S13.xlsx,panel_data,323,a1e2,Allo N vs Ego S,Animal,,0,0.0007713769500969865
+SourceData_S13.xlsx,panel_data,324,a1e2,Allo N vs Ego S,Animal,,1,0.000493602118641051
+SourceData_S13.xlsx,panel_data,325,a1e2,Allo N vs Ego S,Animal,,2,0.009286158122312546
+SourceData_S13.xlsx,panel_data,326,a1e2,Allo N vs Ego S,Animal,,3,0.02740330061562394
+SourceData_S13.xlsx,panel_data,327,a1e2,Allo N vs Ego S,Animal,,4,0.003567942897883124
+SourceData_S13.xlsx,panel_data,328,a1e2,Allo N vs Ego S,Animal,,5,0.002204657323673249
+SourceData_S13.xlsx,panel_data,329,a1e2,Allo N vs Ego S,Animal,,6,1.391051214345994E-19
+SourceData_S13.xlsx,panel_data,330,a1e2,Allo N vs Ego S,hcDRQN,,0,0.0007194433167687
+SourceData_S13.xlsx,panel_data,331,a1e2,Allo N vs Ego S,hcDRQN,,1,0.0007947964586746
+SourceData_S13.xlsx,panel_data,332,a1e2,Allo N vs Ego S,hcDRQN,,2,0.0008054028701444
+SourceData_S13.xlsx,panel_data,333,a1e2,Allo N vs Ego S,hcDRQN,,3,0.0008281061699293
+SourceData_S13.xlsx,panel_data,334,a1e2,Allo N vs Ego S,hcDRQN,,4,0.000805016625938
+SourceData_S13.xlsx,panel_data,335,a1e2,Allo N vs Ego S,hcDRQN,,5,0.000879826811368
+SourceData_S13.xlsx,panel_data,336,a1e2,Allo N vs Ego S,hcDRQN,,6,0.0007187600477653
+SourceData_S13.xlsx,panel_data,337,a1e2,Allo N vs Ego S,hcDRQN,,7,0.0008370413742196
+SourceData_S13.xlsx,panel_data,338,a1e2,Allo N vs Ego S,hcDRQN,,8,0.000815235706894
+SourceData_S13.xlsx,panel_data,339,a1e2,Allo N vs Ego S,hcDRQN,,9,0.0008871761640633
+SourceData_S13.xlsx,panel_data,340,a1e2,Allo N vs Ego S,hcDRQN,,10,0.0008088262254938
+SourceData_S13.xlsx,panel_data,341,a1e2,Allo N vs Ego S,hcDRQN,,11,0.0008210046438447
+SourceData_S13.xlsx,panel_data,342,a1e2,Allo N vs Ego S,hcDRQN,,12,0.0009129518254976
+SourceData_S13.xlsx,panel_data,343,a1e2,Allo N vs Ego S,hcDRQN,,13,0.0008515472555764
+SourceData_S13.xlsx,panel_data,344,a1e2,Allo N vs Ego S,hcDRQN,,14,0.0008396012612677
+SourceData_S13.xlsx,panel_data,345,a1e2,Allo N vs Ego S,hcDRQN,,15,0.0007760525528861
+SourceData_S13.xlsx,panel_data,346,a1e2,Allo N vs Ego S,hcDRQN,,16,0.0008097192436271
+SourceData_S13.xlsx,panel_data,347,a1e2,Allo N vs Ego S,hcDRQN,,17,0.0006957309943383
+SourceData_S13.xlsx,panel_data,348,a1e2,Allo N vs Ego S,hcDRQN,,18,0.0007471895045805
+SourceData_S13.xlsx,panel_data,349,a1e2,Allo N vs Ego S,hcDRQN,,19,0.0008420471288762
+SourceData_S13.xlsx,panel_data,350,a1e2,Allo N vs Ego S,hcDRQN,,20,0.0006876652514723
+SourceData_S13.xlsx,panel_data,351,a1e2,Allo N vs Ego S,hcDRQN,,21,0.0008067884727469
+SourceData_S13.xlsx,panel_data,352,a1e2,Allo N vs Ego S,hcDRQN,,22,0.0008020123912676
+SourceData_S13.xlsx,panel_data,353,a1e2,Allo N vs Ego S,hcDRQN,,23,0.0008256367460179001
+SourceData_S13.xlsx,panel_data,354,a1e2,Allo N vs Ego S,hcDRQN,,24,0.0006929385068482
+SourceData_S13.xlsx,panel_data,355,a1e2,Allo N vs Ego S,hcDRQN,,25,0.0006716495253384
+SourceData_S13.xlsx,panel_data,356,a1e2,Allo N vs Ego S,hcDRQN,,26,0.0008714813684904
+SourceData_S13.xlsx,panel_data,357,a1e2,Allo N vs Ego S,hcDRQN,,27,0.0008079228944404
+SourceData_S13.xlsx,panel_data,358,a1e2,Allo N vs Ego S,hcDRQN,,28,0.0008269770484757
+SourceData_S13.xlsx,panel_data,359,a1e2,Allo N vs Ego S,hcDRQN,,29,0.0009037472814196
+SourceData_S13.xlsx,panel_data,360,a1e2,Allo N vs Ego S,hcDRQN,,30,0.0008119392445667
+SourceData_S13.xlsx,panel_data,361,a1e2,Allo N vs Ego S,hcDRQN,,31,0.0006758945595855
+SourceData_S13.xlsx,panel_data,362,a1e2,Allo N vs Ego S,hcDRQN,,32,0.0007810187070045001
+SourceData_S13.xlsx,panel_data,363,a1e2,Allo N vs Ego S,hcDRQN,,33,0.0008529524684313
+SourceData_S13.xlsx,panel_data,364,a1e2,Allo N vs Ego S,hcDRQN,,34,0.0007738077566389
+SourceData_S13.xlsx,panel_data,365,a1e2,Allo N vs Ego S,hcDRQN,,35,0.0007816051707748
+SourceData_S13.xlsx,panel_data,366,a1e2,Allo N vs Ego S,hcDRQN,,36,0.000762599168373
+SourceData_S13.xlsx,panel_data,367,a1e2,Allo N vs Ego S,hcDRQN,,37,0.0008942816209109
+SourceData_S13.xlsx,panel_data,368,a1e2,Allo N vs Ego S,hcDRQN,,38,0.0008799915400959
+SourceData_S13.xlsx,panel_data,369,a1e2,Allo N vs Ego S,hcDRQN,,39,0.0006857159553971
+SourceData_S13.xlsx,panel_data,370,a1e2,Allo N vs Ego S,hcDRQN,,40,0.000922051406439
+SourceData_S13.xlsx,panel_data,371,a1e2,Allo N vs Ego S,hcDRQN,,41,0.0007516210324661
+SourceData_S13.xlsx,panel_data,372,a1e2,Allo N vs Ego S,hcDRQN,,42,0.0009299005711113
+SourceData_S13.xlsx,panel_data,373,a1e2,Allo N vs Ego S,hcDRQN,,43,0.0007172691043365
+SourceData_S13.xlsx,panel_data,374,a1e2,Allo N vs Ego S,hcDRQN,,44,0.0008709757918685999
+SourceData_S13.xlsx,panel_data,375,a1e2,Allo N vs Ego S,hcDRQN,,45,0.0007648344056284001
+SourceData_S13.xlsx,panel_data,376,a1e2,Allo N vs Ego S,hcDRQN,,46,0.000790968696509
+SourceData_S13.xlsx,panel_data,377,a1e2,Allo N vs Ego S,hcDRQN,,47,0.0008570885431124
+SourceData_S13.xlsx,panel_data,378,a1e2,Allo N vs Ego S,hcDRQN,,48,0.0007538116407358
+SourceData_S13.xlsx,panel_data,379,a1e2,Allo N vs Ego S,hcDRQN,,49,0.0008209415782828
+SourceData_S13.xlsx,panel_data,380,a1e2,Allo N vs Ego S,hcDQN,,0,0.2476566060444685
+SourceData_S13.xlsx,panel_data,381,a1e2,Allo N vs Ego S,hcDQN,,1,0.2598467916357734
+SourceData_S13.xlsx,panel_data,382,a1e2,Allo N vs Ego S,hcDQN,,2,0.2622659425605908
+SourceData_S13.xlsx,panel_data,383,a1e2,Allo N vs Ego S,hcDQN,,3,0.2693328311463536
+SourceData_S13.xlsx,panel_data,384,a1e2,Allo N vs Ego S,hcDQN,,4,0.2476070336911866
+SourceData_S13.xlsx,panel_data,385,a1e2,Allo N vs Ego S,hcDQN,,5,0.2490532395440449
+SourceData_S13.xlsx,panel_data,386,a1e2,Allo N vs Ego S,hcDQN,,6,0.2355732296076648
+SourceData_S13.xlsx,panel_data,387,a1e2,Allo N vs Ego S,hcDQN,,7,0.2328382649288971
+SourceData_S13.xlsx,panel_data,388,a1e2,Allo N vs Ego S,hcDQN,,8,0.2251930275761848
+SourceData_S13.xlsx,panel_data,389,a1e2,Allo N vs Ego S,hcDQN,,9,0.2402946805893853
+SourceData_S13.xlsx,panel_data,390,a1e2,Allo N vs Ego S,hcDQN,,10,0.2455730263025732
+SourceData_S13.xlsx,panel_data,391,a1e2,Allo N vs Ego S,hcDQN,,11,0.2436946362223827
+SourceData_S13.xlsx,panel_data,392,a1e2,Allo N vs Ego S,hcDQN,,12,0.2513235560034743
+SourceData_S13.xlsx,panel_data,393,a1e2,Allo N vs Ego S,hcDQN,,13,0.2247099173412023
+SourceData_S13.xlsx,panel_data,394,a1e2,Allo N vs Ego S,hcDQN,,14,0.2673134100902366
+SourceData_S13.xlsx,panel_data,395,a1e2,Allo N vs Ego S,hcDQN,,15,0.2476517084381719
+SourceData_S13.xlsx,panel_data,396,a1e2,Allo N vs Ego S,hcDQN,,16,0.2584942272602532
+SourceData_S13.xlsx,panel_data,397,a1e2,Allo N vs Ego S,hcDQN,,17,0.248177747279987
+SourceData_S13.xlsx,panel_data,398,a1e2,Allo N vs Ego S,hcDQN,,18,0.231326108415188
+SourceData_S13.xlsx,panel_data,399,a1e2,Allo N vs Ego S,hcDQN,,19,0.2389211592824218
+SourceData_S13.xlsx,panel_data,400,a1e2,Allo N vs Ego S,hcDQN,,20,0.1979229389925678
+SourceData_S13.xlsx,panel_data,401,a1e2,Allo N vs Ego S,hcDQN,,21,0.2463654185171983
+SourceData_S13.xlsx,panel_data,402,a1e2,Allo N vs Ego S,hcDQN,,22,0.2424598535266452
+SourceData_S13.xlsx,panel_data,403,a1e2,Allo N vs Ego S,hcDQN,,23,0.2601467654109365
+SourceData_S13.xlsx,panel_data,404,a1e2,Allo N vs Ego S,hcDQN,,24,0.2191960108883993
+SourceData_S13.xlsx,panel_data,405,a1e2,Allo N vs Ego S,hcDQN,,25,0.2423318665973366
+SourceData_S13.xlsx,panel_data,406,a1e2,Allo N vs Ego S,hcDQN,,26,0.2392033305940047
+SourceData_S13.xlsx,panel_data,407,a1e2,Allo N vs Ego S,hcDQN,,27,0.2259927742421691
+SourceData_S13.xlsx,panel_data,408,a1e2,Allo N vs Ego S,hcDQN,,28,0.2231656148958619
+SourceData_S13.xlsx,panel_data,409,a1e2,Allo N vs Ego S,hcDQN,,29,0.2272021517874974
+SourceData_S13.xlsx,panel_data,410,a1e2,Allo N vs Ego S,hcDQN,,30,0.2569864436963412
+SourceData_S13.xlsx,panel_data,411,a1e2,Allo N vs Ego S,hcDQN,,31,0.2570058549366327
+SourceData_S13.xlsx,panel_data,412,a1e2,Allo N vs Ego S,hcDQN,,32,0.2235547617924702
+SourceData_S13.xlsx,panel_data,413,a1e2,Allo N vs Ego S,hcDQN,,33,0.2411160718938167
+SourceData_S13.xlsx,panel_data,414,a1e2,Allo N vs Ego S,hcDQN,,34,0.2499451769184215
+SourceData_S13.xlsx,panel_data,415,a1e2,Allo N vs Ego S,hcDQN,,35,0.2479075771271678
+SourceData_S13.xlsx,panel_data,416,a1e2,Allo N vs Ego S,hcDQN,,36,0.2224715877079888
+SourceData_S13.xlsx,panel_data,417,a1e2,Allo N vs Ego S,hcDQN,,37,0.2351169537827347
+SourceData_S13.xlsx,panel_data,418,a1e2,Allo N vs Ego S,hcDQN,,38,0.2236128355853597
+SourceData_S13.xlsx,panel_data,419,a1e2,Allo N vs Ego S,hcDQN,,39,0.2574350350799758
+SourceData_S13.xlsx,panel_data,420,a1e2,Allo N vs Ego S,hcDQN,,40,0.2792125626558654
+SourceData_S13.xlsx,panel_data,421,a1e2,Allo N vs Ego S,hcDQN,,41,0.2427279194065212
+SourceData_S13.xlsx,panel_data,422,a1e2,Allo N vs Ego S,hcDQN,,42,0.2138206139519839
+SourceData_S13.xlsx,panel_data,423,a1e2,Allo N vs Ego S,hcDQN,,43,0.2547061363825637
+SourceData_S13.xlsx,panel_data,424,a1e2,Allo N vs Ego S,hcDQN,,44,0.2648890592631209
+SourceData_S13.xlsx,panel_data,425,a1e2,Allo N vs Ego S,hcDQN,,45,0.2638109543657179
+SourceData_S13.xlsx,panel_data,426,a1e2,Allo N vs Ego S,hcDQN,,46,0.2456866513904775
+SourceData_S13.xlsx,panel_data,427,a1e2,Allo N vs Ego S,hcDQN,,47,0.2507234692434641
+SourceData_S13.xlsx,panel_data,428,a1e2,Allo N vs Ego S,hcDQN,,48,0.2447240879368697
+SourceData_S13.xlsx,panel_data,429,a1e2,Allo N vs Ego S,hcDQN,,49,0.2533543350633321
+SourceData_S13.xlsx,panel_data,430,a2e1,Allo S vs Ego N,Animal,,0,2.804949987545448E-05
+SourceData_S13.xlsx,panel_data,431,a2e1,Allo S vs Ego N,Animal,,1,1.166451296761525E-05
+SourceData_S13.xlsx,panel_data,432,a2e1,Allo S vs Ego N,Animal,,2,0.01342804509515519
+SourceData_S13.xlsx,panel_data,433,a2e1,Allo S vs Ego N,Animal,,3,0.00912549968665423
+SourceData_S13.xlsx,panel_data,434,a2e1,Allo S vs Ego N,Animal,,4,0.006134104557008147
+SourceData_S13.xlsx,panel_data,435,a2e1,Allo S vs Ego N,Animal,,5,0.0006427741156032632
+SourceData_S13.xlsx,panel_data,436,a2e1,Allo S vs Ego N,Animal,,6,1.993431686929873E-19
+SourceData_S13.xlsx,panel_data,437,a2e1,Allo S vs Ego N,hcDRQN,,0,0.0012469204941485
+SourceData_S13.xlsx,panel_data,438,a2e1,Allo S vs Ego N,hcDRQN,,1,0.0011175544889807
+SourceData_S13.xlsx,panel_data,439,a2e1,Allo S vs Ego N,hcDRQN,,2,0.0011303056627724
+SourceData_S13.xlsx,panel_data,440,a2e1,Allo S vs Ego N,hcDRQN,,3,0.0011489923415239
+SourceData_S13.xlsx,panel_data,441,a2e1,Allo S vs Ego N,hcDRQN,,4,0.0011574923720665
+SourceData_S13.xlsx,panel_data,442,a2e1,Allo S vs Ego N,hcDRQN,,5,0.0011897027676166
+SourceData_S13.xlsx,panel_data,443,a2e1,Allo S vs Ego N,hcDRQN,,6,0.0012604482606014
+SourceData_S13.xlsx,panel_data,444,a2e1,Allo S vs Ego N,hcDRQN,,7,0.00107534872363
+SourceData_S13.xlsx,panel_data,445,a2e1,Allo S vs Ego N,hcDRQN,,8,0.0012451720787125
+SourceData_S13.xlsx,panel_data,446,a2e1,Allo S vs Ego N,hcDRQN,,9,0.0011600330272974
+SourceData_S13.xlsx,panel_data,447,a2e1,Allo S vs Ego N,hcDRQN,,10,0.0009563199505425
+SourceData_S13.xlsx,panel_data,448,a2e1,Allo S vs Ego N,hcDRQN,,11,0.0011446389080206
+SourceData_S13.xlsx,panel_data,449,a2e1,Allo S vs Ego N,hcDRQN,,12,0.0011542420353248
+SourceData_S13.xlsx,panel_data,450,a2e1,Allo S vs Ego N,hcDRQN,,13,0.0012169101712169
+SourceData_S13.xlsx,panel_data,451,a2e1,Allo S vs Ego N,hcDRQN,,14,0.0012200660518811
+SourceData_S13.xlsx,panel_data,452,a2e1,Allo S vs Ego N,hcDRQN,,15,0.0011745835718291
+SourceData_S13.xlsx,panel_data,453,a2e1,Allo S vs Ego N,hcDRQN,,16,0.0011129090033031
+SourceData_S13.xlsx,panel_data,454,a2e1,Allo S vs Ego N,hcDRQN,,17,0.001247786972357
+SourceData_S13.xlsx,panel_data,455,a2e1,Allo S vs Ego N,hcDRQN,,18,0.0011233891301915
+SourceData_S13.xlsx,panel_data,456,a2e1,Allo S vs Ego N,hcDRQN,,19,0.0010843641419607
+SourceData_S13.xlsx,panel_data,457,a2e1,Allo S vs Ego N,hcDRQN,,20,0.0011261091010365
+SourceData_S13.xlsx,panel_data,458,a2e1,Allo S vs Ego N,hcDRQN,,21,0.0011339617810223
+SourceData_S13.xlsx,panel_data,459,a2e1,Allo S vs Ego N,hcDRQN,,22,0.0011663600535945
+SourceData_S13.xlsx,panel_data,460,a2e1,Allo S vs Ego N,hcDRQN,,23,0.0011408804850792
+SourceData_S13.xlsx,panel_data,461,a2e1,Allo S vs Ego N,hcDRQN,,24,0.0011472597019992
+SourceData_S13.xlsx,panel_data,462,a2e1,Allo S vs Ego N,hcDRQN,,25,0.0012316719904192
+SourceData_S13.xlsx,panel_data,463,a2e1,Allo S vs Ego N,hcDRQN,,26,0.0012358603309334
+SourceData_S13.xlsx,panel_data,464,a2e1,Allo S vs Ego N,hcDRQN,,27,0.0012157380401262
+SourceData_S13.xlsx,panel_data,465,a2e1,Allo S vs Ego N,hcDRQN,,28,0.0011514518251739
+SourceData_S13.xlsx,panel_data,466,a2e1,Allo S vs Ego N,hcDRQN,,29,0.0011241426583089
+SourceData_S13.xlsx,panel_data,467,a2e1,Allo S vs Ego N,hcDRQN,,30,0.0011573798419091
+SourceData_S13.xlsx,panel_data,468,a2e1,Allo S vs Ego N,hcDRQN,,31,0.0011638732900529
+SourceData_S13.xlsx,panel_data,469,a2e1,Allo S vs Ego N,hcDRQN,,32,0.001239290747031
+SourceData_S13.xlsx,panel_data,470,a2e1,Allo S vs Ego N,hcDRQN,,33,0.0011536824856458
+SourceData_S13.xlsx,panel_data,471,a2e1,Allo S vs Ego N,hcDRQN,,34,0.0010831219320807
+SourceData_S13.xlsx,panel_data,472,a2e1,Allo S vs Ego N,hcDRQN,,35,0.0011111665226012
+SourceData_S13.xlsx,panel_data,473,a2e1,Allo S vs Ego N,hcDRQN,,36,0.0013097164386958
+SourceData_S13.xlsx,panel_data,474,a2e1,Allo S vs Ego N,hcDRQN,,37,0.0011038864105772
+SourceData_S13.xlsx,panel_data,475,a2e1,Allo S vs Ego N,hcDRQN,,38,0.0010786132839528
+SourceData_S13.xlsx,panel_data,476,a2e1,Allo S vs Ego N,hcDRQN,,39,0.0011528084638957
+SourceData_S13.xlsx,panel_data,477,a2e1,Allo S vs Ego N,hcDRQN,,40,0.0013094782855775
+SourceData_S13.xlsx,panel_data,478,a2e1,Allo S vs Ego N,hcDRQN,,41,0.0011824300062875
+SourceData_S13.xlsx,panel_data,479,a2e1,Allo S vs Ego N,hcDRQN,,42,0.001197405078095
+SourceData_S13.xlsx,panel_data,480,a2e1,Allo S vs Ego N,hcDRQN,,43,0.0010547422100956
+SourceData_S13.xlsx,panel_data,481,a2e1,Allo S vs Ego N,hcDRQN,,44,0.0010606752362456
+SourceData_S13.xlsx,panel_data,482,a2e1,Allo S vs Ego N,hcDRQN,,45,0.0011748884683495
+SourceData_S13.xlsx,panel_data,483,a2e1,Allo S vs Ego N,hcDRQN,,46,0.001140143351147
+SourceData_S13.xlsx,panel_data,484,a2e1,Allo S vs Ego N,hcDRQN,,47,0.0012048092984473
+SourceData_S13.xlsx,panel_data,485,a2e1,Allo S vs Ego N,hcDRQN,,48,0.0010909257239924
+SourceData_S13.xlsx,panel_data,486,a2e1,Allo S vs Ego N,hcDRQN,,49,0.0012554407334453
+SourceData_S13.xlsx,panel_data,487,a2e1,Allo S vs Ego N,hcDQN,,0,0.0182097525594697
+SourceData_S13.xlsx,panel_data,488,a2e1,Allo S vs Ego N,hcDQN,,1,0.0157544903280159
+SourceData_S13.xlsx,panel_data,489,a2e1,Allo S vs Ego N,hcDQN,,2,0.0172694217192518
+SourceData_S13.xlsx,panel_data,490,a2e1,Allo S vs Ego N,hcDQN,,3,0.0168261448518573
+SourceData_S13.xlsx,panel_data,491,a2e1,Allo S vs Ego N,hcDQN,,4,0.0182817207533397
+SourceData_S13.xlsx,panel_data,492,a2e1,Allo S vs Ego N,hcDQN,,5,0.0172530992820222
+SourceData_S13.xlsx,panel_data,493,a2e1,Allo S vs Ego N,hcDQN,,6,0.0178680372920042
+SourceData_S13.xlsx,panel_data,494,a2e1,Allo S vs Ego N,hcDQN,,7,0.0169977146009553
+SourceData_S13.xlsx,panel_data,495,a2e1,Allo S vs Ego N,hcDQN,,8,0.0173277956208577
+SourceData_S13.xlsx,panel_data,496,a2e1,Allo S vs Ego N,hcDQN,,9,0.018865209274578
+SourceData_S13.xlsx,panel_data,497,a2e1,Allo S vs Ego N,hcDQN,,10,0.0188174750568948
+SourceData_S13.xlsx,panel_data,498,a2e1,Allo S vs Ego N,hcDQN,,11,0.0156280837598924
+SourceData_S13.xlsx,panel_data,499,a2e1,Allo S vs Ego N,hcDQN,,12,0.0173844811997122
+SourceData_S13.xlsx,panel_data,500,a2e1,Allo S vs Ego N,hcDQN,,13,0.0172661684593842
+SourceData_S13.xlsx,panel_data,501,a2e1,Allo S vs Ego N,hcDQN,,14,0.0161544500102606
+SourceData_S13.xlsx,panel_data,502,a2e1,Allo S vs Ego N,hcDQN,,15,0.0164129446344349
+SourceData_S13.xlsx,panel_data,503,a2e1,Allo S vs Ego N,hcDQN,,16,0.0172185312069372
+SourceData_S13.xlsx,panel_data,504,a2e1,Allo S vs Ego N,hcDQN,,17,0.0178703627846691
+SourceData_S13.xlsx,panel_data,505,a2e1,Allo S vs Ego N,hcDQN,,18,0.0175044126936544
+SourceData_S13.xlsx,panel_data,506,a2e1,Allo S vs Ego N,hcDQN,,19,0.0167082071415636
+SourceData_S13.xlsx,panel_data,507,a2e1,Allo S vs Ego N,hcDQN,,20,0.0161651180409849
+SourceData_S13.xlsx,panel_data,508,a2e1,Allo S vs Ego N,hcDQN,,21,0.0152925945347486
+SourceData_S13.xlsx,panel_data,509,a2e1,Allo S vs Ego N,hcDQN,,22,0.0183640630700547
+SourceData_S13.xlsx,panel_data,510,a2e1,Allo S vs Ego N,hcDQN,,23,0.0165915370617012
+SourceData_S13.xlsx,panel_data,511,a2e1,Allo S vs Ego N,hcDQN,,24,0.0163356573495421
+SourceData_S13.xlsx,panel_data,512,a2e1,Allo S vs Ego N,hcDQN,,25,0.0173476092990795
+SourceData_S13.xlsx,panel_data,513,a2e1,Allo S vs Ego N,hcDQN,,26,0.0169895778224191
+SourceData_S13.xlsx,panel_data,514,a2e1,Allo S vs Ego N,hcDQN,,27,0.0170481086166979
+SourceData_S13.xlsx,panel_data,515,a2e1,Allo S vs Ego N,hcDQN,,28,0.017617739360942
+SourceData_S13.xlsx,panel_data,516,a2e1,Allo S vs Ego N,hcDQN,,29,0.0166511592080536
+SourceData_S13.xlsx,panel_data,517,a2e1,Allo S vs Ego N,hcDQN,,30,0.0161680556926444
+SourceData_S13.xlsx,panel_data,518,a2e1,Allo S vs Ego N,hcDQN,,31,0.0169416929466876
+SourceData_S13.xlsx,panel_data,519,a2e1,Allo S vs Ego N,hcDQN,,32,0.0171176350256351
+SourceData_S13.xlsx,panel_data,520,a2e1,Allo S vs Ego N,hcDQN,,33,0.0161420663220578
+SourceData_S13.xlsx,panel_data,521,a2e1,Allo S vs Ego N,hcDQN,,34,0.0161279506094983
+SourceData_S13.xlsx,panel_data,522,a2e1,Allo S vs Ego N,hcDQN,,35,0.0161767695430855
+SourceData_S13.xlsx,panel_data,523,a2e1,Allo S vs Ego N,hcDQN,,36,0.0177518580872288
+SourceData_S13.xlsx,panel_data,524,a2e1,Allo S vs Ego N,hcDQN,,37,0.0182325251079384
+SourceData_S13.xlsx,panel_data,525,a2e1,Allo S vs Ego N,hcDQN,,38,0.0181387473621639
+SourceData_S13.xlsx,panel_data,526,a2e1,Allo S vs Ego N,hcDQN,,39,0.0162902678118094
+SourceData_S13.xlsx,panel_data,527,a2e1,Allo S vs Ego N,hcDQN,,40,0.0164757594107876
+SourceData_S13.xlsx,panel_data,528,a2e1,Allo S vs Ego N,hcDQN,,41,0.0159824765294329
+SourceData_S13.xlsx,panel_data,529,a2e1,Allo S vs Ego N,hcDQN,,42,0.018614829320586
+SourceData_S13.xlsx,panel_data,530,a2e1,Allo S vs Ego N,hcDQN,,43,0.0166528417240707
+SourceData_S13.xlsx,panel_data,531,a2e1,Allo S vs Ego N,hcDQN,,44,0.0170304494896089
+SourceData_S13.xlsx,panel_data,532,a2e1,Allo S vs Ego N,hcDQN,,45,0.0166598537403994
+SourceData_S13.xlsx,panel_data,533,a2e1,Allo S vs Ego N,hcDQN,,46,0.0172037780520723
+SourceData_S13.xlsx,panel_data,534,a2e1,Allo S vs Ego N,hcDQN,,47,0.0161757245587657
+SourceData_S13.xlsx,panel_data,535,a2e1,Allo S vs Ego N,hcDQN,,48,0.0165377473379442
+SourceData_S13.xlsx,panel_data,536,a2e1,Allo S vs Ego N,hcDQN,,49,0.0162911230998033
+SourceData_S13.xlsx,panel_data,537,a2e2,Allo S vs Ego S,Animal,,0,0.0008057331907273684
+SourceData_S13.xlsx,panel_data,538,a2e2,Allo S vs Ego S,Animal,,1,0.003231639679401651
+SourceData_S13.xlsx,panel_data,539,a2e2,Allo S vs Ego S,Animal,,2,0.0002391068186396786
+SourceData_S13.xlsx,panel_data,540,a2e2,Allo S vs Ego S,Animal,,3,0.005454045001199921
+SourceData_S13.xlsx,panel_data,541,a2e2,Allo S vs Ego S,Animal,,4,0.001030047375071147
+SourceData_S13.xlsx,panel_data,542,a2e2,Allo S vs Ego S,Animal,,5,0.001702815330232058
+SourceData_S13.xlsx,panel_data,543,a2e2,Allo S vs Ego S,Animal,,6,9.197664455805742E-20
+SourceData_S13.xlsx,panel_data,544,a2e2,Allo S vs Ego S,hcDRQN,,0,0.0002627535894511
+SourceData_S13.xlsx,panel_data,545,a2e2,Allo S vs Ego S,hcDRQN,,1,0.0003112465759022
+SourceData_S13.xlsx,panel_data,546,a2e2,Allo S vs Ego S,hcDRQN,,2,0.000320197751071
+SourceData_S13.xlsx,panel_data,547,a2e2,Allo S vs Ego S,hcDRQN,,3,0.0003244917285946
+SourceData_S13.xlsx,panel_data,548,a2e2,Allo S vs Ego S,hcDRQN,,4,0.0003353965614099
+SourceData_S13.xlsx,panel_data,549,a2e2,Allo S vs Ego S,hcDRQN,,5,0.0003241170295943
+SourceData_S13.xlsx,panel_data,550,a2e2,Allo S vs Ego S,hcDRQN,,6,0.0003051984225472
+SourceData_S13.xlsx,panel_data,551,a2e2,Allo S vs Ego S,hcDRQN,,7,0.0003165872766463
+SourceData_S13.xlsx,panel_data,552,a2e2,Allo S vs Ego S,hcDRQN,,8,0.0002967040910292
+SourceData_S13.xlsx,panel_data,553,a2e2,Allo S vs Ego S,hcDRQN,,9,0.0003212093029429
+SourceData_S13.xlsx,panel_data,554,a2e2,Allo S vs Ego S,hcDRQN,,10,0.00030121765216
+SourceData_S13.xlsx,panel_data,555,a2e2,Allo S vs Ego S,hcDRQN,,11,0.0002634956782704
+SourceData_S13.xlsx,panel_data,556,a2e2,Allo S vs Ego S,hcDRQN,,12,0.0003059520290615
+SourceData_S13.xlsx,panel_data,557,a2e2,Allo S vs Ego S,hcDRQN,,13,0.0003076691067307
+SourceData_S13.xlsx,panel_data,558,a2e2,Allo S vs Ego S,hcDRQN,,14,0.0002847831926231
+SourceData_S13.xlsx,panel_data,559,a2e2,Allo S vs Ego S,hcDRQN,,15,0.0003153136553748
+SourceData_S13.xlsx,panel_data,560,a2e2,Allo S vs Ego S,hcDRQN,,16,0.0003285090265716
+SourceData_S13.xlsx,panel_data,561,a2e2,Allo S vs Ego S,hcDRQN,,17,0.0002851349170167
+SourceData_S13.xlsx,panel_data,562,a2e2,Allo S vs Ego S,hcDRQN,,18,0.0003205299675958
+SourceData_S13.xlsx,panel_data,563,a2e2,Allo S vs Ego S,hcDRQN,,19,0.0003225926046022
+SourceData_S13.xlsx,panel_data,564,a2e2,Allo S vs Ego S,hcDRQN,,20,0.0002889430161384
+SourceData_S13.xlsx,panel_data,565,a2e2,Allo S vs Ego S,hcDRQN,,21,0.0002983337175968
+SourceData_S13.xlsx,panel_data,566,a2e2,Allo S vs Ego S,hcDRQN,,22,0.0002862992877361
+SourceData_S13.xlsx,panel_data,567,a2e2,Allo S vs Ego S,hcDRQN,,23,0.0002958231655128
+SourceData_S13.xlsx,panel_data,568,a2e2,Allo S vs Ego S,hcDRQN,,24,0.0003056103650612
+SourceData_S13.xlsx,panel_data,569,a2e2,Allo S vs Ego S,hcDRQN,,25,0.0003281244567671
+SourceData_S13.xlsx,panel_data,570,a2e2,Allo S vs Ego S,hcDRQN,,26,0.000294708743845
+SourceData_S13.xlsx,panel_data,571,a2e2,Allo S vs Ego S,hcDRQN,,27,0.0002777567476836
+SourceData_S13.xlsx,panel_data,572,a2e2,Allo S vs Ego S,hcDRQN,,28,0.0002483275675595
+SourceData_S13.xlsx,panel_data,573,a2e2,Allo S vs Ego S,hcDRQN,,29,0.0002941434192654
+SourceData_S13.xlsx,panel_data,574,a2e2,Allo S vs Ego S,hcDRQN,,30,0.0002822221177814
+SourceData_S13.xlsx,panel_data,575,a2e2,Allo S vs Ego S,hcDRQN,,31,0.0003099713356798
+SourceData_S13.xlsx,panel_data,576,a2e2,Allo S vs Ego S,hcDRQN,,32,0.0003107827297125
+SourceData_S13.xlsx,panel_data,577,a2e2,Allo S vs Ego S,hcDRQN,,33,0.0002771593669269
+SourceData_S13.xlsx,panel_data,578,a2e2,Allo S vs Ego S,hcDRQN,,34,0.00031324250523
+SourceData_S13.xlsx,panel_data,579,a2e2,Allo S vs Ego S,hcDRQN,,35,0.0003026191891145
+SourceData_S13.xlsx,panel_data,580,a2e2,Allo S vs Ego S,hcDRQN,,36,0.0003018491232436
+SourceData_S13.xlsx,panel_data,581,a2e2,Allo S vs Ego S,hcDRQN,,37,0.0002968992695435
+SourceData_S13.xlsx,panel_data,582,a2e2,Allo S vs Ego S,hcDRQN,,38,0.0003243146012071
+SourceData_S13.xlsx,panel_data,583,a2e2,Allo S vs Ego S,hcDRQN,,39,0.0003175424894464
+SourceData_S13.xlsx,panel_data,584,a2e2,Allo S vs Ego S,hcDRQN,,40,0.000310001674503
+SourceData_S13.xlsx,panel_data,585,a2e2,Allo S vs Ego S,hcDRQN,,41,0.0003278413649916
+SourceData_S13.xlsx,panel_data,586,a2e2,Allo S vs Ego S,hcDRQN,,42,0.0003071788944028
+SourceData_S13.xlsx,panel_data,587,a2e2,Allo S vs Ego S,hcDRQN,,43,0.0003091032836262
+SourceData_S13.xlsx,panel_data,588,a2e2,Allo S vs Ego S,hcDRQN,,44,0.0003164452852764
+SourceData_S13.xlsx,panel_data,589,a2e2,Allo S vs Ego S,hcDRQN,,45,0.0003015303718857
+SourceData_S13.xlsx,panel_data,590,a2e2,Allo S vs Ego S,hcDRQN,,46,0.0002842849933549
+SourceData_S13.xlsx,panel_data,591,a2e2,Allo S vs Ego S,hcDRQN,,47,0.0003391614333698
+SourceData_S13.xlsx,panel_data,592,a2e2,Allo S vs Ego S,hcDRQN,,48,0.0003239926532941
+SourceData_S13.xlsx,panel_data,593,a2e2,Allo S vs Ego S,hcDRQN,,49,0.0002824813907157
+SourceData_S13.xlsx,panel_data,594,a2e2,Allo S vs Ego S,hcDQN,,0,0.0150461413689284
+SourceData_S13.xlsx,panel_data,595,a2e2,Allo S vs Ego S,hcDQN,,1,0.0149802275405888
+SourceData_S13.xlsx,panel_data,596,a2e2,Allo S vs Ego S,hcDQN,,2,0.0146140157194255
+SourceData_S13.xlsx,panel_data,597,a2e2,Allo S vs Ego S,hcDQN,,3,0.0161217838125051
+SourceData_S13.xlsx,panel_data,598,a2e2,Allo S vs Ego S,hcDQN,,4,0.0170333304189225
+SourceData_S13.xlsx,panel_data,599,a2e2,Allo S vs Ego S,hcDQN,,5,0.0161418209104255
+SourceData_S13.xlsx,panel_data,600,a2e2,Allo S vs Ego S,hcDQN,,6,0.017078937997987
+SourceData_S13.xlsx,panel_data,601,a2e2,Allo S vs Ego S,hcDQN,,7,0.0154978385113427
+SourceData_S13.xlsx,panel_data,602,a2e2,Allo S vs Ego S,hcDQN,,8,0.0160425252541712
+SourceData_S13.xlsx,panel_data,603,a2e2,Allo S vs Ego S,hcDQN,,9,0.0150913980405085
+SourceData_S13.xlsx,panel_data,604,a2e2,Allo S vs Ego S,hcDQN,,10,0.0158494613549718
+SourceData_S13.xlsx,panel_data,605,a2e2,Allo S vs Ego S,hcDQN,,11,0.0166910753400426
+SourceData_S13.xlsx,panel_data,606,a2e2,Allo S vs Ego S,hcDQN,,12,0.0164027997132249
+SourceData_S13.xlsx,panel_data,607,a2e2,Allo S vs Ego S,hcDQN,,13,0.0166481009000496
+SourceData_S13.xlsx,panel_data,608,a2e2,Allo S vs Ego S,hcDQN,,14,0.0155062828221117
+SourceData_S13.xlsx,panel_data,609,a2e2,Allo S vs Ego S,hcDQN,,15,0.0165619987999308
+SourceData_S13.xlsx,panel_data,610,a2e2,Allo S vs Ego S,hcDQN,,16,0.0169918141621836
+SourceData_S13.xlsx,panel_data,611,a2e2,Allo S vs Ego S,hcDQN,,17,0.0162828824455326
+SourceData_S13.xlsx,panel_data,612,a2e2,Allo S vs Ego S,hcDQN,,18,0.0147208054654322
+SourceData_S13.xlsx,panel_data,613,a2e2,Allo S vs Ego S,hcDQN,,19,0.0160580215249118
+SourceData_S13.xlsx,panel_data,614,a2e2,Allo S vs Ego S,hcDQN,,20,0.016027592463428
+SourceData_S13.xlsx,panel_data,615,a2e2,Allo S vs Ego S,hcDQN,,21,0.0152949145950405
+SourceData_S13.xlsx,panel_data,616,a2e2,Allo S vs Ego S,hcDQN,,22,0.0150080979819831
+SourceData_S13.xlsx,panel_data,617,a2e2,Allo S vs Ego S,hcDQN,,23,0.0151827554586461
+SourceData_S13.xlsx,panel_data,618,a2e2,Allo S vs Ego S,hcDQN,,24,0.0167508975535525
+SourceData_S13.xlsx,panel_data,619,a2e2,Allo S vs Ego S,hcDQN,,25,0.0159386224462249
+SourceData_S13.xlsx,panel_data,620,a2e2,Allo S vs Ego S,hcDQN,,26,0.0171682805841422
+SourceData_S13.xlsx,panel_data,621,a2e2,Allo S vs Ego S,hcDQN,,27,0.0143954803879789
+SourceData_S13.xlsx,panel_data,622,a2e2,Allo S vs Ego S,hcDQN,,28,0.0161700878302084
+SourceData_S13.xlsx,panel_data,623,a2e2,Allo S vs Ego S,hcDQN,,29,0.0171117125283457
+SourceData_S13.xlsx,panel_data,624,a2e2,Allo S vs Ego S,hcDQN,,30,0.0172965916380695
+SourceData_S13.xlsx,panel_data,625,a2e2,Allo S vs Ego S,hcDQN,,31,0.0154012156153077
+SourceData_S13.xlsx,panel_data,626,a2e2,Allo S vs Ego S,hcDQN,,32,0.0171046561044387
+SourceData_S13.xlsx,panel_data,627,a2e2,Allo S vs Ego S,hcDQN,,33,0.0167069603065667
+SourceData_S13.xlsx,panel_data,628,a2e2,Allo S vs Ego S,hcDQN,,34,0.0167776370123847
+SourceData_S13.xlsx,panel_data,629,a2e2,Allo S vs Ego S,hcDQN,,35,0.0160034620024031
+SourceData_S13.xlsx,panel_data,630,a2e2,Allo S vs Ego S,hcDQN,,36,0.0166399708445414
+SourceData_S13.xlsx,panel_data,631,a2e2,Allo S vs Ego S,hcDQN,,37,0.0165639924268067
+SourceData_S13.xlsx,panel_data,632,a2e2,Allo S vs Ego S,hcDQN,,38,0.0153506283275116
+SourceData_S13.xlsx,panel_data,633,a2e2,Allo S vs Ego S,hcDQN,,39,0.0136718850741053
+SourceData_S13.xlsx,panel_data,634,a2e2,Allo S vs Ego S,hcDQN,,40,0.0167454206403504
+SourceData_S13.xlsx,panel_data,635,a2e2,Allo S vs Ego S,hcDQN,,41,0.0166850946077524
+SourceData_S13.xlsx,panel_data,636,a2e2,Allo S vs Ego S,hcDQN,,42,0.016433967801707
+SourceData_S13.xlsx,panel_data,637,a2e2,Allo S vs Ego S,hcDQN,,43,0.0155170457765204
+SourceData_S13.xlsx,panel_data,638,a2e2,Allo S vs Ego S,hcDQN,,44,0.0155157278981561
+SourceData_S13.xlsx,panel_data,639,a2e2,Allo S vs Ego S,hcDQN,,45,0.0145822055541424
+SourceData_S13.xlsx,panel_data,640,a2e2,Allo S vs Ego S,hcDQN,,46,0.0171384925598133
+SourceData_S13.xlsx,panel_data,641,a2e2,Allo S vs Ego S,hcDQN,,47,0.0157739274692631
+SourceData_S13.xlsx,panel_data,642,a2e2,Allo S vs Ego S,hcDQN,,48,0.0165169817574157
+SourceData_S13.xlsx,panel_data,643,a2e2,Allo S vs Ego S,hcDQN,,49,0.0155646920034739
